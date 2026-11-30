@@ -1,17 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T16:46:05.654805+00:00",
-  "market_date": "2026-11-27",
+  "generated_at": "2026-11-30T21:02:01.334430+00:00",
+  "market_date": "2026-11-30",
   "health": {
     "status": "PARTIAL",
-    "expected_market_date": "2026-11-27",
-    "tracked": 322,
-    "verified_prices": 321,
-    "fresh_history": 322,
+    "expected_market_date": "2026-11-30",
+    "tracked": 319,
+    "verified_prices": 314,
+    "fresh_history": 314,
     "unverified_tickers": [
-      "ISATR"
+      "ALKLC",
+      "BIENY",
+      "CGCAM",
+      "ISATR",
+      "ONCSM"
     ],
-    "stale_history_tickers": [],
+    "stale_history_tickers": [
+      "ALKLC",
+      "BIENY",
+      "CGCAM",
+      "ISATR",
+      "ONCSM"
+    ],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
     "capital_refresh_status": "PARTIAL",

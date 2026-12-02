@@ -1,31 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T05:16:14.276997+00:00",
+  "generated_at": "2026-12-02T14:38:10.994910+00:00",
   "market_date": "2026-12-01",
   "health": {
     "status": "PARTIAL",
     "expected_market_date": "2026-12-01",
     "tracked": 319,
-    "verified_prices": 312,
-    "fresh_history": 312,
+    "verified_prices": 318,
+    "fresh_history": 319,
     "unverified_tickers": [
-      "ALKLC",
-      "BIENY",
-      "CGCAM",
-      "DGNMO",
-      "EPLAS",
-      "ISATR",
-      "ONCSM"
+      "ISATR"
     ],
-    "stale_history_tickers": [
-      "ALKLC",
-      "BIENY",
-      "CGCAM",
-      "DGNMO",
-      "EPLAS",
-      "ISATR",
-      "ONCSM"
-    ],
+    "stale_history_tickers": [],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
     "capital_refresh_status": "PARTIAL",

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T14:38:10.994910+00:00",
-  "market_date": "2026-12-01",
+  "generated_at": "2026-12-03T09:50:53.401435+00:00",
+  "market_date": "2026-12-02",
   "health": {
     "status": "PARTIAL",
-    "expected_market_date": "2026-12-01",
+    "expected_market_date": "2026-12-02",
     "tracked": 319,
     "verified_prices": 318,
     "fresh_history": 319,

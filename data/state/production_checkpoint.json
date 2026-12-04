@@ -1,25 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T19:05:53.463150+00:00",
+  "generated_at": "2026-12-04T10:48:22.208914+00:00",
   "market_date": "2026-12-03",
   "health": {
     "status": "PARTIAL",
     "expected_market_date": "2026-12-03",
     "tracked": 319,
-    "verified_prices": 315,
-    "fresh_history": 315,
+    "verified_prices": 318,
+    "fresh_history": 319,
     "unverified_tickers": [
-      "BINHO",
-      "DMRGD",
-      "ISATR",
-      "KNFRT"
+      "ISATR"
     ],
-    "stale_history_tickers": [
-      "BINHO",
-      "DMRGD",
-      "ISATR",
-      "KNFRT"
-    ],
+    "stale_history_tickers": [],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
     "capital_refresh_status": "PARTIAL",

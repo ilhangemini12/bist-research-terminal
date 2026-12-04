@@ -1,17 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T10:48:22.208914+00:00",
-  "market_date": "2026-12-03",
+  "generated_at": "2026-12-04T16:23:23.034141+00:00",
+  "market_date": "2026-12-04",
   "health": {
     "status": "PARTIAL",
-    "expected_market_date": "2026-12-03",
+    "expected_market_date": "2026-12-04",
     "tracked": 319,
-    "verified_prices": 318,
-    "fresh_history": 319,
+    "verified_prices": 316,
+    "fresh_history": 316,
     "unverified_tickers": [
-      "ISATR"
+      "BINHO",
+      "ISATR",
+      "TTKOM"
     ],
-    "stale_history_tickers": [],
+    "stale_history_tickers": [
+      "BINHO",
+      "ISATR",
+      "TTKOM"
+    ],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
     "capital_refresh_status": "PARTIAL",

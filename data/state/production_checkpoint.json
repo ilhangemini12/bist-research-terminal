@@ -1,18 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T06:10:44.268936+00:00",
-  "market_date": "2026-12-07",
+  "generated_at": "2026-12-08T19:46:00.121813+00:00",
+  "market_date": "2026-12-08",
   "health": {
     "status": "PARTIAL",
-    "expected_market_date": "2026-12-07",
+    "expected_market_date": "2026-12-08",
     "tracked": 319,
-    "verified_prices": 318,
-    "fresh_history": 318,
+    "verified_prices": 315,
+    "fresh_history": 315,
     "unverified_tickers": [
-      "ISATR"
+      "ARMGD",
+      "FMIZP",
+      "ISATR",
+      "PENGD"
     ],
     "stale_history_tickers": [
-      "ISATR"
+      "ARMGD",
+      "FMIZP",
+      "ISATR",
+      "PENGD"
     ],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",

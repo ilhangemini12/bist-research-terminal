@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T21:18:20.234715+00:00",
+  "generated_at": "2026-12-08T06:10:44.268936+00:00",
   "market_date": "2026-12-07",
   "health": {
     "status": "PARTIAL",
     "expected_market_date": "2026-12-07",
     "tracked": 319,
-    "verified_prices": 316,
-    "fresh_history": 316,
+    "verified_prices": 318,
+    "fresh_history": 318,
     "unverified_tickers": [
-      "DERIM",
-      "ISATR",
-      "PRKAB"
+      "ISATR"
     ],
     "stale_history_tickers": [
-      "DERIM",
-      "ISATR",
-      "PRKAB"
+      "ISATR"
     ],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",

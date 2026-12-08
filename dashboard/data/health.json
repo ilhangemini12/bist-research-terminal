@@ -3,17 +3,13 @@
     "status": "PARTIAL",
     "expected_market_date": "2026-12-07",
     "tracked": 319,
-    "verified_prices": 316,
-    "fresh_history": 316,
+    "verified_prices": 318,
+    "fresh_history": 318,
     "unverified_tickers": [
-      "DERIM",
-      "ISATR",
-      "PRKAB"
+      "ISATR"
     ],
     "stale_history_tickers": [
-      "DERIM",
-      "ISATR",
-      "PRKAB"
+      "ISATR"
     ],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
@@ -25,351 +21,25 @@
       "status": "PARTIAL",
       "expected_date": "2026-12-07",
       "requested": 319,
-      "updated": 316,
-      "already_current": 0,
-      "current": 316,
-      "stale": 3,
-      "rows_added": 316,
-      "actions_added": 1,
+      "updated": 2,
+      "already_current": 316,
+      "current": 318,
+      "stale": 1,
+      "rows_added": 2,
+      "actions_added": 0,
       "errors": [
-        {
-          "ticker": "DERIM",
-          "type": "ValueError",
-          "message": "inconsistent OHLC at 2026-12-07"
-        },
         {
           "ticker": "ISATR",
           "type": "NoData",
           "message": "Yahoo empty trading series for ISATR"
-        },
-        {
-          "ticker": "PRKAB",
-          "type": "ValueError",
-          "message": "inconsistent OHLC at 2026-12-07"
         }
       ],
       "circuit_open": false,
       "circuit_reason": null,
       "attempted": [
-        "A1CAP",
-        "ACSEL",
-        "ADEL",
-        "AEFES",
-        "AFYON",
-        "AGESA",
-        "AGHOL",
-        "AGROT",
-        "AHGAZ",
-        "AKBNK",
-        "AKCNS",
-        "AKFYE",
-        "AKGRT",
-        "AKHAN",
-        "AKSA",
-        "AKSEN",
-        "ALARK",
-        "ALBRK",
-        "ALBTN",
-        "ALCAR",
-        "ALKA",
-        "ALKIM",
-        "ALKLC",
-        "ALTNY",
-        "ANGEN",
-        "ANHYT",
-        "ANSGR",
-        "ARCLK",
-        "ARMGD",
-        "ARTMS",
-        "ASELS",
-        "ASTOR",
-        "ASUZU",
-        "ATAKP",
-        "AVOD",
-        "AYGAZ",
-        "BAGFS",
-        "BAHKM",
-        "BAKAB",
-        "BALSU",
-        "BANVT",
-        "BAYRK",
-        "BERA",
-        "BESLR",
-        "BETAE",
-        "BFREN",
-        "BIENY",
-        "BIMAS",
-        "BINHO",
-        "BLCYT",
-        "BLUME",
-        "BMSCH",
-        "BMSTL",
-        "BNTAS",
-        "BOBET",
-        "BORSK",
-        "BOSSA",
-        "BRISA",
-        "BRKSN",
-        "BRSAN",
-        "BRYAT",
-        "BSOKE",
-        "BTCIM",
-        "BUCIM",
-        "BURCE",
-        "BURVA",
-        "BVSAN",
-        "CANTE",
-        "CCOLA",
-        "CELHA",
-        "CEMAS",
-        "CEMTS",
-        "CEMZY",
-        "CGCAM",
-        "CIMSA",
-        "CMBTN",
-        "CUSAN",
-        "CVKMD",
-        "CWENE",
-        "DARDL",
         "DERIM",
-        "DESA",
-        "DEVA",
-        "DGNMO",
-        "DITAS",
-        "DMRGD",
-        "DMSAS",
-        "DNISI",
-        "DOAS",
-        "DOFER",
-        "DOGUB",
-        "DOHOL",
-        "DOKTA",
-        "DURDO",
-        "DURKN",
-        "DYOBY",
-        "ECILC",
-        "ECZYT",
-        "EFOR",
-        "EGEEN",
-        "EGGUB",
-        "EGPRO",
-        "EGSER",
-        "EKDMR",
-        "EKGYO",
-        "EKOS",
-        "EKSUN",
-        "ELITE",
-        "EMKEL",
-        "ENERY",
-        "ENJSA",
-        "ENKAI",
-        "ENSRI",
-        "ENTRA",
-        "EPLAS",
-        "ERBOS",
-        "ERCB",
-        "EREGL",
-        "ERSU",
-        "EUPWR",
-        "EUREN",
-        "FADE",
-        "FENER",
-        "FMIZP",
-        "FORMT",
-        "FRIGO",
-        "FRMPL",
-        "FROTO",
-        "GARAN",
-        "GEDIK",
-        "GEDZA",
-        "GENKM",
-        "GENTS",
-        "GEREL",
-        "GIPTA",
-        "GLBMD",
-        "GLRMK",
-        "GLYHO",
-        "GOKNR",
-        "GOLDA",
-        "GOLTS",
-        "GOODY",
-        "GRSEL",
-        "GUBRF",
-        "GWIND",
-        "HALKB",
-        "HATEK",
-        "HATSN",
-        "HEKTS",
-        "HKTM",
-        "ICBCT",
-        "IHEVA",
-        "IMASM",
-        "INFO",
         "ISATR",
-        "ISBTR",
-        "ISCTR",
-        "ISDMR",
-        "ISKPL",
-        "ISMEN",
-        "ISSEN",
-        "ISVEA",
-        "IZFAS",
-        "IZINV",
-        "IZMDC",
-        "JANTS",
-        "KAPLM",
-        "KARCL",
-        "KARSN",
-        "KARTN",
-        "KATMR",
-        "KAYSE",
-        "KBORU",
-        "KCAER",
-        "KCHOL",
-        "KLKIM",
-        "KLMSN",
-        "KLSER",
-        "KLSYN",
-        "KMPUR",
-        "KNFRT",
-        "KOCMT",
-        "KONKA",
-        "KONYA",
-        "KOPOL",
-        "KORDS",
-        "KPEKS",
-        "KRDMA",
-        "KRDMB",
-        "KRDMD",
-        "KRPLS",
-        "KRSTL",
-        "KRTEK",
-        "KRVGD",
-        "KTSKR",
-        "KUTPO",
-        "LILAK",
-        "LMKDC",
-        "LUKSK",
-        "MAKIM",
-        "MAKTK",
-        "MARBL",
-        "MARMR",
-        "MAVI",
-        "MEDTR",
-        "MEGMT",
-        "MEKAG",
-        "MERCN",
-        "MERKO",
-        "MEYSU",
-        "MGROS",
-        "MNDRS",
-        "MNDTR",
-        "MPARK",
-        "MRSHL",
-        "NETGL",
-        "NIBAS",
-        "NUHCM",
-        "OBAMS",
-        "ODAS",
-        "OFSYM",
-        "ONCSM",
-        "ORCAY",
-        "ORZAX",
-        "OSMEN",
-        "OTKAR",
-        "OYAKC",
-        "OYLUM",
-        "OYYAT",
-        "OZATD",
-        "OZRDN",
-        "OZSUB",
-        "OZYSR",
-        "PAHOL",
-        "PARSN",
-        "PENGD",
-        "PETKM",
-        "PETUN",
-        "PGSUS",
-        "PINSU",
-        "PNLSN",
-        "PNSUT",
-        "POLTK",
-        "PRKAB",
-        "PRKME",
-        "QUAGR",
-        "QUICK",
-        "RAYSG",
-        "RGYAS",
-        "RNPOL",
-        "RODRG",
-        "RTALB",
-        "RUBNS",
-        "RUZYE",
-        "RYSAS",
-        "SAFKR",
-        "SAHOL",
-        "SAMAT",
-        "SANFM",
-        "SARAE",
-        "SARKY",
-        "SASA",
-        "SAYAS",
-        "SEGMN",
-        "SELVA",
-        "SERNT",
-        "SEYKM",
-        "SILVR",
-        "SISE",
-        "SKBNK",
-        "SKTAS",
-        "SKYMD",
-        "SNGYO",
-        "SNICA",
-        "SOHOE",
-        "SOKE",
-        "SOKM",
-        "SUNTK",
-        "TABGD",
-        "TARKM",
-        "TATGD",
-        "TAVHL",
-        "TBORG",
-        "TCELL",
-        "TCKRC",
-        "TEZOL",
-        "THYAO",
-        "TKFEN",
-        "TKNKA",
-        "TMPOL",
-        "TMSN",
-        "TOASO",
-        "TRALT",
-        "TRENJ",
-        "TRGYO",
-        "TRMET",
-        "TSKB",
-        "TTKOM",
-        "TTRAK",
-        "TUKAS",
-        "TUPRS",
-        "TURSG",
-        "ULKER",
-        "ULUSE",
-        "ULUUN",
-        "VAKBN",
-        "VANGD",
-        "VESBE",
-        "VESTL",
-        "VKING",
-        "VSNMD",
-        "YAPRK",
-        "YATAS",
-        "YIGIT",
-        "YKBNK",
-        "YKSLN",
-        "YUNSA",
-        "YYLGD",
-        "ZOREN"
+        "PRKAB"
       ],
       "corporate_action_review_tickers": [
         "MERCN"
@@ -378,7 +48,7 @@
     "financials": {
       "status": "PARTIAL",
       "expected_market_date": "2026-12-07",
-      "checked_at": "2026-12-07T20:59:06.038829+00:00",
+      "checked_at": "2026-12-08T05:49:05.866902+00:00",
       "requested": 319,
       "errors": [],
       "shards": [],
@@ -825,7 +495,7 @@
             "roic_inputs_changed": 0
           },
           "errors": [],
-          "checked_at": "2026-12-07T20:59:06.038829+00:00",
+          "checked_at": "2026-12-08T05:49:05.866902+00:00",
           "cached": false
         },
         "2026Q2": {
@@ -1269,7 +939,7 @@
             "roic_inputs_changed": 0
           },
           "errors": [],
-          "checked_at": "2026-12-07T20:59:06.038829+00:00",
+          "checked_at": "2026-12-08T05:49:05.866902+00:00",
           "cached": false
         }
       },
@@ -1292,340 +962,101 @@
       "status": "PARTIAL",
       "provider_id": "kap_capital",
       "upstream_vendor": "KAP",
-      "checked_at": "2026-12-07T21:14:45.304329+00:00",
-      "check_date": "2026-12-07",
+      "checked_at": "2026-12-08T06:07:10.840570+00:00",
+      "check_date": "2026-12-08",
       "requested": 319,
-      "refreshed": 0,
+      "refreshed": 80,
       "skipped": 0,
-      "stale": 319,
+      "stale": 239,
       "attempted": 80,
       "errors": [
-        {
-          "ticker": "TKNKA",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TMPOL",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TMSN",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TOASO",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TRALT",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TRENJ",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TRGYO",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TRMET",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TSKB",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TTKOM",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TTRAK",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TUKAS",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TUPRS",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "TURSG",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ULKER",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ULUSE",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ULUUN",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "VAKBN",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "VANGD",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "VESBE",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "VESTL",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "VKING",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "VSNMD",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "YAPRK",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "YATAS",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "YIGIT",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "YKBNK",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "YKSLN",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "YUNSA",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "YYLGD",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ZOREN",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "A1CAP",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ACSEL",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ADEL",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AEFES",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AFYON",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AGESA",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AGHOL",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AGROT",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AHGAZ",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AKBNK",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AKCNS",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AKFYE",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AKGRT",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AKHAN",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AKSA",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AKSEN",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ALARK",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ALBRK",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ALBTN",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ALCAR",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ALKA",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ALKIM",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ALKLC",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ALTNY",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ANGEN",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ANHYT",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ANSGR",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ARCLK",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ARMGD",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ARTMS",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ASELS",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ASTOR",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ASUZU",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "ATAKP",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AVOD",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "AYGAZ",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BAGFS",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BAHKM",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BAKAB",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BALSU",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BANVT",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BAYRK",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BERA",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BESLR",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BETAE",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BFREN",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BIENY",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BIMAS",
-          "reason": "explicit_finite_shares_unavailable"
-        },
-        {
-          "ticker": "BINHO",
-          "reason": "explicit_finite_shares_unavailable"
-        },
         {
           "stage": "daily_budget",
           "reason": "KAP_REQUEST_BUDGET_EXHAUSTED"
         }
       ],
-      "shards": [],
+      "shards": [
+        "data/parquet/capital/capital_zzrefresh_20261208T060721726709Z_TKNKA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060723930548Z_TMPOL.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060726239233Z_TMSN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060728449240Z_TOASO.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060730778817Z_TRALT.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060732941600Z_TRENJ.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060735142902Z_TRGYO.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060737504967Z_TRMET.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060739869854Z_TSKB.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060742109946Z_TTKOM.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060744272466Z_TTRAK.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060746456164Z_TUKAS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060748829696Z_TUPRS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060751092923Z_TURSG.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060753422984Z_ULKER.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060755626285Z_ULUSE.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060757859363Z_ULUUN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060800233651Z_VAKBN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060802420959Z_VANGD.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060804574156Z_VESBE.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060806779924Z_VESTL.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060809082169Z_VKING.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060811424243Z_VSNMD.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060813741546Z_YAPRK.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060816066250Z_YATAS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060818365305Z_YIGIT.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060820591850Z_YKBNK.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060822885604Z_YKSLN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060825207398Z_YUNSA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060827501595Z_YYLGD.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060829661018Z_ZOREN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060831867673Z_A1CAP.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060834512210Z_ACSEL.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060836708166Z_ADEL.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060838986502Z_AEFES.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060841280227Z_AFYON.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060843619734Z_AGESA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060845827785Z_AGHOL.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060848015709Z_AGROT.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060850279848Z_AHGAZ.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060852504414Z_AKBNK.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060854818801Z_AKCNS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060857289480Z_AKFYE.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060859485184Z_AKGRT.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060901762857Z_AKHAN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060904072097Z_AKSA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060906448894Z_AKSEN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060908682160Z_ALARK.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060910945169Z_ALBRK.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060913131054Z_ALBTN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060915512972Z_ALCAR.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060917810828Z_ALKA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060920039430Z_ALKIM.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060922250311Z_ALKLC.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060924552801Z_ALTNY.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060926856263Z_ANGEN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060929205790Z_ANHYT.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060931505996Z_ANSGR.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060933748737Z_ARCLK.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060935963373Z_ARMGD.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060938230823Z_ARTMS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060940519321Z_ASELS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060942715698Z_ASTOR.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060944945742Z_ASUZU.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060947274919Z_ATAKP.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060949465336Z_AVOD.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060951675138Z_AYGAZ.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060953978530Z_BAGFS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060956171742Z_BAHKM.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T060958489850Z_BAKAB.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T061000707674Z_BALSU.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T061002868298Z_BANVT.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T061005190917Z_BAYRK.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T061007544735Z_BERA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T061009912199Z_BESLR.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T061012124010Z_BETAE.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T061014519334Z_BFREN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T061016839580Z_BIENY.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T061019177499Z_BIMAS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261208T061021541016Z_BINHO.parquet"
+      ],
       "circuit_reason": null,
       "request_budget": 80,
       "budget_deferred": 239,
@@ -1634,5 +1065,5 @@
       "pause_seconds": 2.0
     }
   },
-  "generated_at": "2026-12-07T21:18:20.233289+00:00"
+  "generated_at": "2026-12-08T06:10:44.267855+00:00"
 }

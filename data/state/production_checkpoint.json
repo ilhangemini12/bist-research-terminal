@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T19:46:00.121813+00:00",
+  "generated_at": "2026-12-09T03:11:07.932092+00:00",
   "market_date": "2026-12-08",
   "health": {
     "status": "PARTIAL",
     "expected_market_date": "2026-12-08",
     "tracked": 319,
-    "verified_prices": 315,
-    "fresh_history": 315,
+    "verified_prices": 317,
+    "fresh_history": 317,
     "unverified_tickers": [
-      "ARMGD",
-      "FMIZP",
       "ISATR",
       "PENGD"
     ],
     "stale_history_tickers": [
-      "ARMGD",
-      "FMIZP",
       "ISATR",
       "PENGD"
     ],

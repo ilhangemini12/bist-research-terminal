@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T22:44:17.243167+00:00",
+  "generated_at": "2026-12-10T07:39:47.198398+00:00",
   "market_date": "2026-12-09",
   "health": {
     "status": "PARTIAL",
     "expected_market_date": "2026-12-09",
     "tracked": 319,
     "verified_prices": 0,
-    "fresh_history": 0,
+    "fresh_history": 1,
     "unverified_tickers": [
       "A1CAP",
       "ACSEL",
@@ -393,7 +393,6 @@
       "BRYAT",
       "BSOKE",
       "BTCIM",
-      "BUCIM",
       "BURCE",
       "BURVA",
       "BVSAN",

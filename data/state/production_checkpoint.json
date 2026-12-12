@@ -1,17 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T08:43:52.766477+00:00",
-  "market_date": "2026-12-10",
+  "generated_at": "2026-12-12T01:13:33.979075+00:00",
+  "market_date": "2026-12-11",
   "health": {
     "status": "PARTIAL",
-    "expected_market_date": "2026-12-10",
+    "expected_market_date": "2026-12-11",
     "tracked": 319,
-    "verified_prices": 318,
-    "fresh_history": 319,
+    "verified_prices": 317,
+    "fresh_history": 317,
     "unverified_tickers": [
+      "DYOBY",
       "ISATR"
     ],
-    "stale_history_tickers": [],
+    "stale_history_tickers": [
+      "DYOBY",
+      "ISATR"
+    ],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
     "capital_refresh_status": "PARTIAL",

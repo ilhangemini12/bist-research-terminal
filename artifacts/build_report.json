@@ -1,6 +1,6 @@
 {
   "project": "bist-research-terminal",
-  "generated_at": "2026-12-12T08:58:37.709609+00:00",
+  "generated_at": "2026-12-12T23:21:52.707983+00:00",
   "mode": "LIVE_PIPELINE",
   "production_health": {
     "status": "PARTIAL",
@@ -22,19 +22,16 @@
       "status": "PARTIAL",
       "expected_date": "2026-12-11",
       "requested": 319,
-      "updated": 2,
-      "already_current": 317,
+      "updated": 0,
+      "already_current": 319,
       "current": 319,
       "stale": 0,
-      "rows_added": 2,
+      "rows_added": 0,
       "actions_added": 0,
       "errors": [],
       "circuit_open": false,
       "circuit_reason": null,
-      "attempted": [
-        "DYOBY",
-        "ISATR"
-      ],
+      "attempted": [],
       "corporate_action_review_tickers": [
         "BUCIM",
         "MERCN",
@@ -44,7 +41,7 @@
     "financials": {
       "status": "PARTIAL",
       "expected_market_date": "2026-12-11",
-      "checked_at": "2026-12-12T08:58:09.839427+00:00",
+      "checked_at": "2026-12-12T23:21:04.697564+00:00",
       "requested": 319,
       "errors": [],
       "shards": [
@@ -1063,7 +1060,7 @@
       "status": "PARTIAL",
       "provider_id": "kap_capital",
       "upstream_vendor": "KAP",
-      "checked_at": "2026-12-12T08:58:12.252762+00:00",
+      "checked_at": "2026-12-12T23:21:08.377701+00:00",
       "check_date": "2026-12-12",
       "requested": 319,
       "refreshed": 0,
@@ -1247,7 +1244,7 @@
   "verification_evidence": {
     "basis": "CURRENT_CANONICAL_DATASET",
     "data_date": "2026-12-11",
-    "dataset_generated_at": "2026-12-12T08:58:34.862892+00:00",
+    "dataset_generated_at": "2026-12-12T23:21:48.583481+00:00",
     "status_counts": {
       "VERIFIED_2X": 318,
       "SINGLE_SOURCE": 1

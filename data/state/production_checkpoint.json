@@ -1,22 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T08:12:03.911018+00:00",
-  "market_date": "2026-12-15",
+  "generated_at": "2026-12-16T18:19:09.982508+00:00",
+  "market_date": "2026-12-16",
   "health": {
     "status": "PARTIAL",
-    "expected_market_date": "2026-12-15",
+    "expected_market_date": "2026-12-16",
     "tracked": 319,
-    "verified_prices": 316,
-    "fresh_history": 316,
+    "verified_prices": 315,
+    "fresh_history": 315,
     "unverified_tickers": [
-      "HATSN",
+      "DOHOL",
       "ISATR",
-      "SAMAT"
+      "IZFAS",
+      "LILAK"
     ],
     "stale_history_tickers": [
-      "HATSN",
+      "DOHOL",
       "ISATR",
-      "SAMAT"
+      "IZFAS",
+      "LILAK"
     ],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",

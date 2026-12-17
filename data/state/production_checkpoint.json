@@ -1,25 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T23:34:58.058819+00:00",
+  "generated_at": "2026-12-17T14:52:01.597032+00:00",
   "market_date": "2026-12-16",
   "health": {
     "status": "PARTIAL",
     "expected_market_date": "2026-12-16",
     "tracked": 319,
-    "verified_prices": 315,
-    "fresh_history": 315,
+    "verified_prices": 318,
+    "fresh_history": 319,
     "unverified_tickers": [
-      "DOHOL",
-      "ISATR",
-      "IZFAS",
-      "LILAK"
+      "ISATR"
     ],
-    "stale_history_tickers": [
-      "DOHOL",
-      "ISATR",
-      "IZFAS",
-      "LILAK"
-    ],
+    "stale_history_tickers": [],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
     "capital_refresh_status": "PARTIAL",

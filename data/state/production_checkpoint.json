@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T14:39:05.928654+00:00",
-  "market_date": "2026-12-17",
+  "generated_at": "2026-12-18T21:45:25.777182+00:00",
+  "market_date": "2026-12-18",
   "health": {
     "status": "PARTIAL",
-    "expected_market_date": "2026-12-17",
-    "tracked": 319,
-    "verified_prices": 318,
-    "fresh_history": 319,
+    "expected_market_date": "2026-12-18",
+    "tracked": 318,
+    "verified_prices": 314,
+    "fresh_history": 314,
     "unverified_tickers": [
-      "ISATR"
+      "BALSU",
+      "DGNMO",
+      "ISATR",
+      "OYLUM"
     ],
-    "stale_history_tickers": [],
+    "stale_history_tickers": [
+      "BALSU",
+      "DGNMO",
+      "ISATR",
+      "OYLUM"
+    ],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
     "capital_refresh_status": "PARTIAL",

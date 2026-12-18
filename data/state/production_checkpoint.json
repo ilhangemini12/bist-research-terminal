@@ -1,25 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T21:32:53.311401+00:00",
+  "generated_at": "2026-12-18T14:39:05.928654+00:00",
   "market_date": "2026-12-17",
   "health": {
     "status": "PARTIAL",
     "expected_market_date": "2026-12-17",
     "tracked": 319,
-    "verified_prices": 315,
-    "fresh_history": 315,
+    "verified_prices": 318,
+    "fresh_history": 319,
     "unverified_tickers": [
-      "DGNMO",
-      "DURKN",
-      "ISATR",
-      "OZATD"
+      "ISATR"
     ],
-    "stale_history_tickers": [
-      "DGNMO",
-      "DURKN",
-      "ISATR",
-      "OZATD"
-    ],
+    "stale_history_tickers": [],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
     "capital_refresh_status": "PARTIAL",

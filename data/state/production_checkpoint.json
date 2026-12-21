@@ -1,17 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:57:43.533890+00:00",
-  "market_date": "2026-12-18",
+  "generated_at": "2026-12-21T17:24:20.858054+00:00",
+  "market_date": "2026-12-21",
   "health": {
     "status": "PARTIAL",
-    "expected_market_date": "2026-12-18",
+    "expected_market_date": "2026-12-21",
     "tracked": 318,
-    "verified_prices": 317,
-    "fresh_history": 318,
+    "verified_prices": 311,
+    "fresh_history": 311,
     "unverified_tickers": [
-      "ISATR"
+      "ADEL",
+      "BANVT",
+      "ISATR",
+      "ISVEA",
+      "KAPLM",
+      "LILAK",
+      "OZYSR"
     ],
-    "stale_history_tickers": [],
+    "stale_history_tickers": [
+      "ADEL",
+      "BANVT",
+      "ISATR",
+      "ISVEA",
+      "KAPLM",
+      "LILAK",
+      "OZYSR"
+    ],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
     "capital_refresh_status": "PARTIAL",

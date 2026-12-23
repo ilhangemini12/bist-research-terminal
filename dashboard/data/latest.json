@@ -1061,7 +1061,7 @@
   "data_as_of": {
     "prices": "2026-12-22",
     "financials": "2026-09-30",
-    "targets": "2026-12-22",
+    "targets": "2026-12-23",
     "targets_basis": "BROKER_UPDATE_DATE_OR_OBSERVED_CURRENT_PUBLIC_PAGE",
     "news": "2026-12-22"
   },
@@ -8879,7 +8879,7 @@
       "target_sources": [
         "Gedik Yatırım"
       ],
-      "target_latest_date": "2026-12-22",
+      "target_latest_date": "2026-12-23",
       "target_upside": 0.5836526181353767,
       "model_portfolio_active": true,
       "model_portfolio_brokers": [
@@ -8891,7 +8891,7 @@
           "broker_name": "Gedik Yatırım",
           "target_price": 620.0,
           "portfolio_date": null,
-          "observed_date": "2026-12-22",
+          "observed_date": "2026-12-23",
           "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
           "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
         }
@@ -19175,7 +19175,7 @@
       "target_sources": [
         "Gedik Yatırım"
       ],
-      "target_latest_date": "2026-12-22",
+      "target_latest_date": "2026-12-23",
       "target_upside": 0.9551526432888724,
       "model_portfolio_active": true,
       "model_portfolio_brokers": [
@@ -19187,7 +19187,7 @@
           "broker_name": "Gedik Yatırım",
           "target_price": 204.9,
           "portfolio_date": null,
-          "observed_date": "2026-12-22",
+          "observed_date": "2026-12-23",
           "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
           "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
         }
@@ -22119,7 +22119,7 @@
       "target_sources": [
         "Gedik Yatırım"
       ],
-      "target_latest_date": "2026-12-22",
+      "target_latest_date": "2026-12-23",
       "target_upside": 0.37842857142857134,
       "model_portfolio_active": true,
       "model_portfolio_brokers": [
@@ -22131,7 +22131,7 @@
           "broker_name": "Gedik Yatırım",
           "target_price": 192.98,
           "portfolio_date": null,
-          "observed_date": "2026-12-22",
+          "observed_date": "2026-12-23",
           "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
           "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
         }
@@ -35606,7 +35606,7 @@
       "target_sources": [
         "Gedik Yatırım"
       ],
-      "target_latest_date": "2026-12-22",
+      "target_latest_date": "2026-12-23",
       "target_upside": 0.6292957746478873,
       "model_portfolio_active": true,
       "model_portfolio_brokers": [
@@ -35618,7 +35618,7 @@
           "broker_name": "Gedik Yatırım",
           "target_price": 723.0,
           "portfolio_date": null,
-          "observed_date": "2026-12-22",
+          "observed_date": "2026-12-23",
           "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
           "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
         }
@@ -41314,7 +41314,7 @@
       "target_sources": [
         "Gedik Yatırım"
       ],
-      "target_latest_date": "2026-12-22",
+      "target_latest_date": "2026-12-23",
       "target_upside": 1.23692914079043,
       "model_portfolio_active": true,
       "model_portfolio_brokers": [
@@ -41326,7 +41326,7 @@
           "broker_name": "Gedik Yatırım",
           "target_price": 338.0,
           "portfolio_date": null,
-          "observed_date": "2026-12-22",
+          "observed_date": "2026-12-23",
           "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
           "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
         }
@@ -42641,7 +42641,7 @@
       "target_sources": [
         "Gedik Yatırım"
       ],
-      "target_latest_date": "2026-12-22",
+      "target_latest_date": "2026-12-23",
       "target_upside": 1.0176032706744635,
       "model_portfolio_active": true,
       "model_portfolio_brokers": [
@@ -42653,7 +42653,7 @@
           "broker_name": "Gedik Yatırım",
           "target_price": 149.0,
           "portfolio_date": null,
-          "observed_date": "2026-12-22",
+          "observed_date": "2026-12-23",
           "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
           "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
         }
@@ -46256,7 +46256,7 @@
       "target_sources": [
         "Gedik Yatırım"
       ],
-      "target_latest_date": "2026-12-22",
+      "target_latest_date": "2026-12-23",
       "target_upside": 1.1574415339238064,
       "model_portfolio_active": true,
       "model_portfolio_brokers": [
@@ -46268,7 +46268,7 @@
           "broker_name": "Gedik Yatırım",
           "target_price": 350.8,
           "portfolio_date": null,
-          "observed_date": "2026-12-22",
+          "observed_date": "2026-12-23",
           "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
           "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
         }
@@ -47092,7 +47092,7 @@
       "target_sources": [
         "Gedik Yatırım"
       ],
-      "target_latest_date": "2026-12-22",
+      "target_latest_date": "2026-12-23",
       "target_upside": 0.9161529156832142,
       "model_portfolio_active": true,
       "model_portfolio_brokers": [
@@ -47104,7 +47104,7 @@
           "broker_name": "Gedik Yatırım",
           "target_price": 155.4,
           "portfolio_date": null,
-          "observed_date": "2026-12-22",
+          "observed_date": "2026-12-23",
           "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
           "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
         }
@@ -47600,7 +47600,7 @@
       "target_sources": [
         "Gedik Yatırım"
       ],
-      "target_latest_date": "2026-12-22",
+      "target_latest_date": "2026-12-23",
       "target_upside": 0.4482758620689655,
       "model_portfolio_active": true,
       "model_portfolio_brokers": [
@@ -47612,7 +47612,7 @@
           "broker_name": "Gedik Yatırım",
           "target_price": 483.0,
           "portfolio_date": null,
-          "observed_date": "2026-12-22",
+          "observed_date": "2026-12-23",
           "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
           "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
         }
@@ -52221,7 +52221,7 @@
       "target_sources": [
         "Gedik Yatırım"
       ],
-      "target_latest_date": "2026-12-22",
+      "target_latest_date": "2026-12-23",
       "target_upside": 0.5095480567286859,
       "model_portfolio_active": true,
       "model_portfolio_brokers": [
@@ -52233,7 +52233,7 @@
           "broker_name": "Gedik Yatırım",
           "target_price": 47.43,
           "portfolio_date": null,
-          "observed_date": "2026-12-22",
+          "observed_date": "2026-12-23",
           "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
           "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
         }
@@ -52965,21 +52965,6 @@
       "message": "DEGRADED: ConnectTimeout: HTTPSConnectionPool(host='ws.spk.gov.tr', port=443): Max retries exceeded with url: /CompanyData/api/OzelDurumAciklamalari?dateBegin=2026-12-16&dateEnd=2026-12-22 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ws.spk.gov.tr', port=443) at 0x7f1b906c1940>, 'Connection to ws.spk.gov.tr timed out. (connect timeout=30)'))"
     },
     {
-      "provider": "gedik_model_portfolio",
-      "status": "ACTIVE",
-      "upstream": "Gedik Yatirim",
-      "successes": 10,
-      "failures": 0,
-      "skipped_after_circuit": 0,
-      "latest_data_date": "2026-12-22",
-      "fields": [
-        "ticker",
-        "target_price",
-        "model_portfolio_membership"
-      ],
-      "message": "Facts-only current public broker model portfolio: 10 tickers; consensus_2plus=0"
-    },
-    {
       "provider": "kap_bulk_financials",
       "status": "PARTIAL",
       "upstream": "KAP / MKK",
@@ -52987,6 +52972,22 @@
       "failures": 11,
       "skipped_after_circuit": 0,
       "message": "Latest normalized high-confidence financial coverage: 307/318"
+    },
+    {
+      "provider": "gedik_model_portfolio",
+      "status": "ACTIVE",
+      "upstream": "Gedik Yatirim",
+      "successes": 10,
+      "failures": 0,
+      "skipped_after_circuit": 0,
+      "latest_data_date": "2026-12-23",
+      "freshness": "OBSERVED_CURRENT_PUBLIC_PAGE",
+      "fields": [
+        "ticker",
+        "target_price",
+        "model_portfolio_membership"
+      ],
+      "message": "Facts-only public model portfolio: 10 rows; single broker is not labeled consensus; BIST page market data not republished"
     }
   ],
   "summary": {
@@ -53039,5 +53040,107 @@
       "XUSIN": 243
     }
   },
-  "generated_at": "2026-12-23T15:28:40.238508+00:00"
+  "generated_at": "2026-12-23T15:28:40.238508+00:00",
+  "broker_model_portfolios": [
+    {
+      "ticker": "BIMAS",
+      "broker_id": "gedik_model_portfolio",
+      "broker_name": "Gedik Yatırım",
+      "target_price": 620.0,
+      "portfolio_date": null,
+      "observed_date": "2026-12-23",
+      "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
+      "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
+    },
+    {
+      "ticker": "ENJSA",
+      "broker_id": "gedik_model_portfolio",
+      "broker_name": "Gedik Yatırım",
+      "target_price": 204.9,
+      "portfolio_date": null,
+      "observed_date": "2026-12-23",
+      "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
+      "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
+    },
+    {
+      "ticker": "GARAN",
+      "broker_id": "gedik_model_portfolio",
+      "broker_name": "Gedik Yatırım",
+      "target_price": 192.98,
+      "portfolio_date": null,
+      "observed_date": "2026-12-23",
+      "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
+      "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
+    },
+    {
+      "ticker": "MPARK",
+      "broker_id": "gedik_model_portfolio",
+      "broker_name": "Gedik Yatırım",
+      "target_price": 723.0,
+      "portfolio_date": null,
+      "observed_date": "2026-12-23",
+      "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
+      "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
+    },
+    {
+      "ticker": "RGYAS",
+      "broker_id": "gedik_model_portfolio",
+      "broker_name": "Gedik Yatırım",
+      "target_price": 338.0,
+      "portfolio_date": null,
+      "observed_date": "2026-12-23",
+      "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
+      "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
+    },
+    {
+      "ticker": "SAHOL",
+      "broker_id": "gedik_model_portfolio",
+      "broker_name": "Gedik Yatırım",
+      "target_price": 149.0,
+      "portfolio_date": null,
+      "observed_date": "2026-12-23",
+      "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
+      "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
+    },
+    {
+      "ticker": "TABGD",
+      "broker_id": "gedik_model_portfolio",
+      "broker_name": "Gedik Yatırım",
+      "target_price": 350.8,
+      "portfolio_date": null,
+      "observed_date": "2026-12-23",
+      "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
+      "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
+    },
+    {
+      "ticker": "TCELL",
+      "broker_id": "gedik_model_portfolio",
+      "broker_name": "Gedik Yatırım",
+      "target_price": 155.4,
+      "portfolio_date": null,
+      "observed_date": "2026-12-23",
+      "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
+      "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
+    },
+    {
+      "ticker": "THYAO",
+      "broker_id": "gedik_model_portfolio",
+      "broker_name": "Gedik Yatırım",
+      "target_price": 483.0,
+      "portfolio_date": null,
+      "observed_date": "2026-12-23",
+      "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
+      "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
+    },
+    {
+      "ticker": "YKBNK",
+      "broker_id": "gedik_model_portfolio",
+      "broker_name": "Gedik Yatırım",
+      "target_price": 47.43,
+      "portfolio_date": null,
+      "observed_date": "2026-12-23",
+      "date_basis": "OBSERVED_CURRENT_PUBLIC_PAGE",
+      "source_url": "https://gedik.com/analiz/model-portfoy/hisse-model-portfoy"
+    }
+  ]
 }

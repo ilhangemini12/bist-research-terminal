@@ -1,17 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T15:35:06.138162+00:00",
-  "market_date": "2026-12-24",
+  "generated_at": "2026-12-25T22:14:13.634426+00:00",
+  "market_date": "2026-12-25",
   "health": {
     "status": "PARTIAL",
-    "expected_market_date": "2026-12-24",
+    "expected_market_date": "2026-12-25",
     "tracked": 318,
-    "verified_prices": 317,
-    "fresh_history": 318,
+    "verified_prices": 315,
+    "fresh_history": 315,
     "unverified_tickers": [
-      "ISATR"
+      "BAHKM",
+      "ISATR",
+      "RGYAS"
     ],
-    "stale_history_tickers": [],
+    "stale_history_tickers": [
+      "BAHKM",
+      "ISATR",
+      "RGYAS"
+    ],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
     "capital_refresh_status": "PARTIAL",

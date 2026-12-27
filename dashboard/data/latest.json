@@ -19,20 +19,16 @@
       "status": "PARTIAL",
       "expected_date": "2026-12-25",
       "requested": 318,
-      "updated": 3,
-      "already_current": 315,
+      "updated": 0,
+      "already_current": 318,
       "current": 318,
       "stale": 0,
-      "rows_added": 3,
+      "rows_added": 0,
       "actions_added": 0,
       "errors": [],
       "circuit_open": false,
       "circuit_reason": null,
-      "attempted": [
-        "BAHKM",
-        "ISATR",
-        "RGYAS"
-      ],
+      "attempted": [],
       "corporate_action_review_tickers": [
         "BUCIM",
         "MERCN",
@@ -42,7 +38,7 @@
     "financials": {
       "status": "PARTIAL",
       "expected_market_date": "2026-12-25",
-      "checked_at": "2026-12-26T14:26:54.161761+00:00",
+      "checked_at": "2026-12-27T14:46:46.591177+00:00",
       "requested": 318,
       "errors": [],
       "shards": [],
@@ -491,7 +487,7 @@
             "roic_inputs_changed": 0
           },
           "errors": [],
-          "checked_at": "2026-12-26T14:26:54.161761+00:00",
+          "checked_at": "2026-12-27T14:46:46.591177+00:00",
           "cached": false
         },
         "2026Q2": {
@@ -937,7 +933,7 @@
             "roic_inputs_changed": 0
           },
           "errors": [],
-          "checked_at": "2026-12-26T14:26:54.161761+00:00",
+          "checked_at": "2026-12-27T14:46:46.591177+00:00",
           "cached": false
         }
       },
@@ -960,8 +956,8 @@
       "status": "PARTIAL",
       "provider_id": "kap_capital",
       "upstream_vendor": "KAP",
-      "checked_at": "2026-12-26T14:53:37.748117+00:00",
-      "check_date": "2026-12-26",
+      "checked_at": "2026-12-27T14:59:49.569376+00:00",
+      "check_date": "2026-12-27",
       "requested": 318,
       "refreshed": 80,
       "skipped": 0,
@@ -974,86 +970,86 @@
         }
       ],
       "shards": [
-        "data/parquet/capital/capital_zzrefresh_20261226T145353965621Z_TMSN.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145356272967Z_TOASO.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145358491012Z_TRALT.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145400657756Z_TRENJ.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145402825103Z_TRGYO.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145404992186Z_TRMET.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145407486735Z_TSKB.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145409713692Z_TTKOM.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145412026191Z_TTRAK.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145414316640Z_TUKAS.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145416713656Z_TUPRS.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145418880391Z_ULKER.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145421078031Z_ULUSE.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145423465713Z_ULUUN.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145425812788Z_VAKBN.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145427999310Z_VANGD.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145430333116Z_VESBE.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145432499319Z_VESTL.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145434657269Z_VKING.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145436824904Z_VSNMD.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145439117361Z_YAPRK.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145441551792Z_YATAS.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145443714608Z_YIGIT.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145446153554Z_YKSLN.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145448317961Z_YUNSA.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145450681429Z_YYLGD.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145453002225Z_ZOREN.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145455211783Z_A1CAP.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145457639502Z_ACSEL.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145459975951Z_ADEL.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145502303808Z_AEFES.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145504707568Z_AFYON.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145507019357Z_AGESA.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145509334605Z_AGHOL.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145511651559Z_AGROT.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145513988837Z_AHGAZ.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145516235943Z_AKBNK.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145519126197Z_AKCNS.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145521297259Z_AKFYE.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145523474567Z_AKGRT.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145525774909Z_AKHAN.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145527993274Z_AKSA.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145530421365Z_AKSEN.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145532747551Z_ALARK.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145534931267Z_ALBRK.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145537778634Z_ALBTN.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145540868032Z_ALCAR.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145543180018Z_ALKA.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145545488363Z_ALKIM.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145547812548Z_ALKLC.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145550300194Z_ALTNY.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145552680783Z_ANGEN.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145555009010Z_ANHYT.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145557184187Z_ANSGR.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145559585267Z_ARMGD.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145601855599Z_ARTMS.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145604033365Z_ASELS.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145606375675Z_ASUZU.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145609006250Z_ATAKP.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145611448579Z_AVOD.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145613765599Z_AYGAZ.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145616229642Z_BAGFS.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145618527288Z_BAHKM.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145620942262Z_BAKAB.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145623334374Z_BALSU.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145625679386Z_BANVT.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145627975596Z_BAYRK.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145630301446Z_BERA.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145632724629Z_BESLR.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145634894880Z_BETAE.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145637190554Z_BFREN.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145639547196Z_BIENY.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145641751512Z_BIMAS.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145644184802Z_BINHO.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145646601200Z_BLCYT.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145648914304Z_TURSG.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145651108250Z_YKBNK.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145653364897Z_ARCLK.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145655538358Z_ASTOR.parquet",
-        "data/parquet/capital/capital_zzrefresh_20261226T145657843646Z_BLUME.parquet"
+        "data/parquet/capital/capital_zzrefresh_20261227T150001191091Z_BMSCH.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150003620976Z_BMSTL.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150005914379Z_BNTAS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150008204854Z_BOBET.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150010394613Z_BORSK.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150012588003Z_BOSSA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150015051688Z_BRISA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150017339594Z_BRKSN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150019565887Z_BRSAN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150021896934Z_BRYAT.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150024232300Z_BSOKE.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150026577828Z_BTCIM.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150028823294Z_BUCIM.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150031011841Z_BURCE.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150033199059Z_BURVA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150035390257Z_BVSAN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150037579358Z_CANTE.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150039930815Z_CCOLA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150042152344Z_CELHA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150044489971Z_CEMAS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150046818615Z_CEMTS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150049089563Z_CEMZY.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150051443418Z_CGCAM.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150053765186Z_CIMSA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150056104450Z_CMBTN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150058296238Z_CUSAN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150100520255Z_CVKMD.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150102711170Z_CWENE.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150104999345Z_DARDL.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150107187900Z_DERIM.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150109645965Z_DESA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150111996668Z_DEVA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150114230801Z_DGNMO.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150116460905Z_DITAS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150118695568Z_DMRGD.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150121031278Z_DMSAS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150123363313Z_DNISI.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150125700670Z_DOAS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150128024173Z_DOFER.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150130348835Z_DOGUB.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150132797000Z_DOHOL.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150135017932Z_DOKTA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150137335606Z_DURDO.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150139821796Z_DURKN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150142151423Z_DYOBY.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150144485352Z_ECILC.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150146709152Z_ECZYT.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150149016518Z_EFOR.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150151567156Z_EGEEN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150153793541Z_EGGUB.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150156127798Z_EGPRO.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150158585050Z_EGSER.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150200920122Z_EKDMR.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150203153376Z_EKGYO.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150205399667Z_EKOS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150207846343Z_EKSUN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150210202074Z_ELITE.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150212391670Z_EMKEL.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150214750851Z_ENERY.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150216977841Z_ENJSA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150219248775Z_ENKAI.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150221437441Z_ENSRI.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150223770829Z_ENTRA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150226435540Z_EPLAS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150228919287Z_ERBOS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150231339221Z_ERCB.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150233673305Z_EREGL.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150235858513Z_ERSU.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150238215907Z_EUPWR.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150240573343Z_GENTS.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150242919801Z_GIPTA.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150245140775Z_HATEK.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150247357997Z_ISATR.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150249569049Z_ISBTR.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150251789686Z_ISCTR.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150254012934Z_ISDMR.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150256352305Z_EUREN.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150258668439Z_FADE.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150300903084Z_FENER.parquet",
+        "data/parquet/capital/capital_zzrefresh_20261227T150303373397Z_FMIZP.parquet"
       ],
       "circuit_reason": null,
       "request_budget": 80,
@@ -1097,7 +1093,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:11.616797+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.545520+00:00",
         "yahoo_chart": "2026-12-25 22:12:04.889596"
       },
       "price_provider_errors": {},
@@ -1231,7 +1227,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:11.655044+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.569839+00:00",
         "yahoo_chart": "2026-12-25 22:12:05.160765"
       },
       "price_provider_errors": {},
@@ -1395,7 +1391,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:11.692414+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.590918+00:00",
         "yahoo_chart": "2026-12-25 22:12:05.436639"
       },
       "price_provider_errors": {},
@@ -1561,7 +1557,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:11.728477+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.610950+00:00",
         "yahoo_chart": "2026-12-25 22:12:05.714512"
       },
       "price_provider_errors": {},
@@ -1725,7 +1721,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:11.763700+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.631054+00:00",
         "yahoo_chart": "2026-12-25 22:12:06.027986"
       },
       "price_provider_errors": {},
@@ -1889,7 +1885,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:11.798594+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.652002+00:00",
         "yahoo_chart": "2026-12-25 22:12:06.293162"
       },
       "price_provider_errors": {},
@@ -2053,7 +2049,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:11.833344+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.673684+00:00",
         "yahoo_chart": "2026-12-25 22:12:06.607093"
       },
       "price_provider_errors": {},
@@ -2217,7 +2213,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:11.869258+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.724864+00:00",
         "yahoo_chart": "2026-12-25 22:12:06.875563"
       },
       "price_provider_errors": {},
@@ -2381,7 +2377,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:11.904423+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.745505+00:00",
         "yahoo_chart": "2026-12-25 22:12:07.153420"
       },
       "price_provider_errors": {},
@@ -2547,7 +2543,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:11.938682+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.765360+00:00",
         "yahoo_chart": "2026-12-25 22:12:07.430854"
       },
       "price_provider_errors": {},
@@ -2712,7 +2708,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:11.974464+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.785260+00:00",
         "yahoo_chart": "2026-12-25 22:12:07.709275"
       },
       "price_provider_errors": {},
@@ -2876,7 +2872,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.009710+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.804955+00:00",
         "yahoo_chart": "2026-12-25 22:12:07.972959"
       },
       "price_provider_errors": {},
@@ -3040,7 +3036,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.043816+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.824327+00:00",
         "yahoo_chart": "2026-12-25 22:12:08.246937"
       },
       "price_provider_errors": {},
@@ -3204,7 +3200,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.078725+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.845286+00:00",
         "yahoo_chart": "2026-12-25 22:12:08.510040"
       },
       "price_provider_errors": {},
@@ -3369,7 +3365,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.111944+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.864261+00:00",
         "yahoo_chart": "2026-12-25 22:12:08.787283"
       },
       "price_provider_errors": {},
@@ -3533,7 +3529,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.148231+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.884814+00:00",
         "yahoo_chart": "2026-12-25 22:12:09.054062"
       },
       "price_provider_errors": {},
@@ -3697,7 +3693,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.184708+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.904562+00:00",
         "yahoo_chart": "2026-12-25 22:12:09.338963"
       },
       "price_provider_errors": {},
@@ -3862,7 +3858,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.220908+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.924655+00:00",
         "yahoo_chart": "2026-12-25 22:12:09.611196"
       },
       "price_provider_errors": {},
@@ -3996,7 +3992,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.258017+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.945439+00:00",
         "yahoo_chart": "2026-12-25 22:12:09.886432"
       },
       "price_provider_errors": {},
@@ -4155,7 +4151,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.290863+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.963775+00:00",
         "yahoo_chart": "2026-12-25 22:12:10.162718"
       },
       "price_provider_errors": {},
@@ -4319,7 +4315,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.327298+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:12.984579+00:00",
         "yahoo_chart": "2026-12-25 22:12:10.440449"
       },
       "price_provider_errors": {},
@@ -4483,7 +4479,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.363765+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.004617+00:00",
         "yahoo_chart": "2026-12-25 22:12:10.727652"
       },
       "price_provider_errors": {},
@@ -4647,7 +4643,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.399884+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.024210+00:00",
         "yahoo_chart": "2026-12-25 22:12:10.992715"
       },
       "price_provider_errors": {},
@@ -4811,7 +4807,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.435960+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.043091+00:00",
         "yahoo_chart": "2026-12-25 22:12:11.256399"
       },
       "price_provider_errors": {},
@@ -4975,7 +4971,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.471032+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.063146+00:00",
         "yahoo_chart": "2026-12-25 22:12:11.518164"
       },
       "price_provider_errors": {},
@@ -5140,7 +5136,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.507264+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.083923+00:00",
         "yahoo_chart": "2026-12-25 22:12:11.810108"
       },
       "price_provider_errors": {},
@@ -5305,7 +5301,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.543013+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.103984+00:00",
         "yahoo_chart": "2026-12-25 22:12:12.095485"
       },
       "price_provider_errors": {},
@@ -5470,7 +5466,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.580276+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.124101+00:00",
         "yahoo_chart": "2026-12-25 22:12:12.370947"
       },
       "price_provider_errors": {},
@@ -5634,7 +5630,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.629543+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.144662+00:00",
         "yahoo_chart": "2026-12-25 22:12:12.632838"
       },
       "price_provider_errors": {},
@@ -5798,7 +5794,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.664632+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.163841+00:00",
         "yahoo_chart": "2026-12-25 22:12:12.906049"
       },
       "price_provider_errors": {},
@@ -5963,7 +5959,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.700292+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.183697+00:00",
         "yahoo_chart": "2026-12-25 22:12:13.180896"
       },
       "price_provider_errors": {},
@@ -6129,7 +6125,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.737051+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.203486+00:00",
         "yahoo_chart": "2026-12-25 22:12:13.442479"
       },
       "price_provider_errors": {},
@@ -6293,7 +6289,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.772955+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.223570+00:00",
         "yahoo_chart": "2026-12-25 22:12:13.719635"
       },
       "price_provider_errors": {},
@@ -6457,7 +6453,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.809086+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.243294+00:00",
         "yahoo_chart": "2026-12-25 22:12:13.992533"
       },
       "price_provider_errors": {},
@@ -6621,7 +6617,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.844409+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.263195+00:00",
         "yahoo_chart": "2026-12-25 22:12:14.253327"
       },
       "price_provider_errors": {},
@@ -6786,7 +6782,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.881093+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.284421+00:00",
         "yahoo_chart": "2026-12-25 22:12:14.529272"
       },
       "price_provider_errors": {},
@@ -6950,7 +6946,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.917209+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.304835+00:00",
         "yahoo_chart": "2026-12-25 22:12:14.810929"
       },
       "price_provider_errors": {},
@@ -7114,7 +7110,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.952760+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.324982+00:00",
         "yahoo_chart": "2026-12-26 14:53:34.761588"
       },
       "price_provider_errors": {},
@@ -7278,7 +7274,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:12.990508+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.343797+00:00",
         "yahoo_chart": "2026-12-25 22:12:15.428440"
       },
       "price_provider_errors": {},
@@ -7442,7 +7438,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.027285+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.364043+00:00",
         "yahoo_chart": "2026-12-25 22:12:15.695475"
       },
       "price_provider_errors": {},
@@ -7606,7 +7602,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.062127+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.382585+00:00",
         "yahoo_chart": "2026-12-25 22:12:15.968788"
       },
       "price_provider_errors": {},
@@ -7770,7 +7766,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.098547+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.402308+00:00",
         "yahoo_chart": "2026-12-25 22:12:16.229430"
       },
       "price_provider_errors": {},
@@ -7934,7 +7930,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.134692+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.422262+00:00",
         "yahoo_chart": "2026-12-25 22:12:16.525379"
       },
       "price_provider_errors": {},
@@ -8098,7 +8094,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.171618+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.442237+00:00",
         "yahoo_chart": "2026-12-25 22:12:16.787873"
       },
       "price_provider_errors": {},
@@ -8262,7 +8258,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.208424+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.462166+00:00",
         "yahoo_chart": "2026-12-25 22:12:17.051986"
       },
       "price_provider_errors": {},
@@ -8421,7 +8417,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.241584+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.481025+00:00",
         "yahoo_chart": "2026-12-25 22:12:17.323062"
       },
       "price_provider_errors": {},
@@ -8585,7 +8581,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.278537+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.501856+00:00",
         "yahoo_chart": "2026-12-25 22:12:17.596714"
       },
       "price_provider_errors": {},
@@ -8750,7 +8746,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.319614+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.521899+00:00",
         "yahoo_chart": "2026-12-25 22:12:17.874737"
       },
       "price_provider_errors": {},
@@ -8928,7 +8924,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.357651+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.543069+00:00",
         "yahoo_chart": "2026-12-25 22:12:18.140009"
       },
       "price_provider_errors": {},
@@ -9092,7 +9088,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.393712+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.562783+00:00",
         "yahoo_chart": "2026-12-25 22:12:18.415132"
       },
       "price_provider_errors": {},
@@ -9256,7 +9252,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.431374+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.583093+00:00",
         "yahoo_chart": "2026-12-25 22:12:18.721828"
       },
       "price_provider_errors": {},
@@ -9420,7 +9416,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.468237+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.603028+00:00",
         "yahoo_chart": "2026-12-25 22:12:18.985383"
       },
       "price_provider_errors": {},
@@ -9491,7 +9487,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:18.327397+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:01.191091+00:00",
       "roe": -0.17256475927730894,
       "roa": -0.0737162665086965,
       "gross_margin": 0.07033815153252408,
@@ -9584,7 +9580,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.505098+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.622915+00:00",
         "yahoo_chart": "2026-12-25 22:12:19.243550"
       },
       "price_provider_errors": {},
@@ -9655,7 +9651,7 @@
       "technical_history_rows": 1173,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:20.672223+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:03.620976+00:00",
       "roe": -0.04661421169387442,
       "roa": -0.026632303491009507,
       "gross_margin": 0.19966401013749246,
@@ -9748,7 +9744,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.540861+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.642751+00:00",
         "yahoo_chart": "2026-12-25 22:12:19.502964"
       },
       "price_provider_errors": {},
@@ -9819,7 +9815,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:23.019243+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:05.914379+00:00",
       "roe": 0.11816904220898032,
       "roa": 0.10236026027505885,
       "gross_margin": 0.1806534213889833,
@@ -9912,7 +9908,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.576816+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.663536+00:00",
         "yahoo_chart": "2026-12-25 22:12:19.771913"
       },
       "price_provider_errors": {},
@@ -9983,7 +9979,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:25.372177+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:08.204854+00:00",
       "roe": -0.25316701770328515,
       "roa": -0.09868797099483126,
       "gross_margin": -0.039966367085719275,
@@ -10076,7 +10072,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.612403+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.684759+00:00",
         "yahoo_chart": "2026-12-25 22:12:20.038560"
       },
       "price_provider_errors": {},
@@ -10131,7 +10127,7 @@
       "technical_history_rows": 719,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:27.747777+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:10.394613+00:00",
       "roe": -0.05645421377466274,
       "roa": -0.04681157008309923,
       "gross_margin": 0.10334542963779596,
@@ -10224,7 +10220,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.648937+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.704871+00:00",
         "yahoo_chart": "2026-12-25 22:12:20.313936"
       },
       "price_provider_errors": {},
@@ -10295,7 +10291,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:30.120159+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:12.588003+00:00",
       "roe": 0.009825557692299794,
       "roa": 0.007246348411515791,
       "gross_margin": 0.15113301963807071,
@@ -10388,7 +10384,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.688150+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.726238+00:00",
         "yahoo_chart": "2026-12-25 22:12:20.602968"
       },
       "price_provider_errors": {},
@@ -10459,7 +10455,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:32.474874+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:15.051688+00:00",
       "roe": -0.019360669467158285,
       "roa": -0.008863698677995325,
       "gross_margin": 0.23354341331298037,
@@ -10552,7 +10548,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.723932+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.750109+00:00",
         "yahoo_chart": "2026-12-25 22:12:20.875257"
       },
       "price_provider_errors": {},
@@ -10623,7 +10619,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:34.819562+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:17.339594+00:00",
       "roe": 0.022162207650691504,
       "roa": 0.0169238481549496,
       "gross_margin": 0.3625526810121104,
@@ -10717,7 +10713,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.760030+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.774634+00:00",
         "yahoo_chart": "2026-12-25 22:12:21.151493"
       },
       "price_provider_errors": {},
@@ -10788,7 +10784,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:37.660752+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:19.565887+00:00",
       "roe": 0.08907902994464939,
       "roa": 0.039652181981702374,
       "gross_margin": 0.0999250921606883,
@@ -10881,7 +10877,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.797270+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.798364+00:00",
         "yahoo_chart": "2026-12-25 22:12:21.437283"
       },
       "price_provider_errors": {},
@@ -10952,7 +10948,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:40.012070+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:21.896934+00:00",
       "roe": 0.1395093288776954,
       "roa": 0.13064888969108612,
       "gross_margin": 1.0,
@@ -11045,7 +11041,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.833989+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.818403+00:00",
         "yahoo_chart": "2026-12-25 22:12:21.745324"
       },
       "price_provider_errors": {},
@@ -11116,7 +11112,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:42.373860+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:24.232300+00:00",
       "roe": -0.015431255431573662,
       "roa": -0.009680215631766707,
       "gross_margin": 0.12712155082337795,
@@ -11210,7 +11206,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.870079+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.838572+00:00",
         "yahoo_chart": "2026-12-25 22:12:22.041108"
       },
       "price_provider_errors": {},
@@ -11281,7 +11277,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:44.726547+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:26.577828+00:00",
       "roe": -0.08195995976672413,
       "roa": -0.05059266887790499,
       "gross_margin": 0.11068643252102817,
@@ -11374,7 +11370,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.905478+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.858544+00:00",
         "yahoo_chart": "2026-12-25 22:12:22.321265"
       },
       "price_provider_errors": {},
@@ -11384,17 +11380,17 @@
       "financial_source_url": "https://www.kap.org.tr/tr/api/financialTable/download/2026/3",
       "financial_notification_id": 1695463,
       "financial_notification_url": "https://www.kap.org.tr/tr/Bildirim/1695463",
-      "total_shares": 3211950432.99,
+      "total_shares": 4500000000.0,
       "capital_method": "EXPLICIT_TOTAL_SHARE_COUNT",
       "capital_source_url": "https://www.kap.org.tr/tr/sirket-bilgileri/genel/4028e4a140ee35c00140ee41a5e4000f",
       "valuation_status": "ACTIVE",
       "valuation_basis": "TTM_4Q",
-      "market_cap": 4368252611.84006,
+      "market_cap": 6120000032.186509,
       "share_class_market_cap": null,
       "market_cap_basis": "ISSUER_EXPLICIT_SHARES",
       "pe": null,
-      "pb": 0.18525038166015298,
-      "ps": 0.21431250099230617,
+      "pb": 0.25953909777327,
+      "ps": 0.3002556467123353,
       "earnings_yield": null,
       "extended_valuation_status": "ACTIVE",
       "extended_metrics_basis": "2025FY+2026P3-2025P3",
@@ -11407,9 +11403,9 @@
       "ebitda_basis": null,
       "fcf_ttm": null,
       "fcf_basis": null,
-      "ev": 10797626313.840061,
+      "ev": 12549373734.186508,
       "ev_ebitda": null,
-      "ev_sales": 0.5297464468577594,
+      "ev_sales": 0.6156895925777884,
       "net_debt_ebitda": null,
       "debt_equity": 0.3130607006992912,
       "ebitda_margin": null,
@@ -11445,7 +11441,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "CORPORATE_ACTION_REVIEW",
-      "capital_retrieved_at": "2026-12-23T15:25:47.088883+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:28.823294+00:00",
       "roe": -0.016779763899704665,
       "roa": -0.011662088027666401,
       "gross_margin": 0.1810168902782545,
@@ -11463,8 +11459,8 @@
       "sector_ps_median": 0.46251371453520274,
       "sector_roe_median": -0.020295370073242433,
       "pe_discount_to_sector_median": null,
-      "pb_discount_to_sector_median": 0.7181048460423753,
-      "ps_discount_to_sector_median": 0.5366353596505202,
+      "pb_discount_to_sector_median": 0.6050598478170038,
+      "ps_discount_to_sector_median": 0.35081785193316184,
       "target_status": "UNAVAILABLE",
       "target_price": null,
       "target_consensus": null,
@@ -11501,7 +11497,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.921661+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.870057+00:00",
         "yahoo_chart": "2026-12-25 22:12:22.583741"
       },
       "price_provider_errors": {},
@@ -11572,7 +11568,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:49.303206+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:31.011841+00:00",
       "roe": 0.057834654271321756,
       "roa": 0.043599773401347804,
       "gross_margin": 0.07314649091392865,
@@ -11665,7 +11661,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.956063+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.890562+00:00",
         "yahoo_chart": "2026-12-25 22:12:22.888432"
       },
       "price_provider_errors": {},
@@ -11736,7 +11732,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:51.543007+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:33.199059+00:00",
       "roe": -0.6200702455025955,
       "roa": -0.2386798543938951,
       "gross_margin": 0.0963834844730501,
@@ -11829,7 +11825,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:13.991050+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.911763+00:00",
         "yahoo_chart": "2026-12-25 22:12:23.180786"
       },
       "price_provider_errors": {},
@@ -11900,7 +11896,7 @@
       "technical_history_rows": 973,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:53.889013+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:35.390257+00:00",
       "roe": 0.06912866308246979,
       "roa": 0.030953364784347955,
       "gross_margin": 0.2816427783341623,
@@ -11993,7 +11989,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.025884+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.932150+00:00",
         "yahoo_chart": "2026-12-25 22:12:23.445960"
       },
       "price_provider_errors": {},
@@ -12064,7 +12060,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:56.134010+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:37.579358+00:00",
       "roe": -0.13362247690070933,
       "roa": -0.12315760159550038,
       "gross_margin": 0.005452194678031339,
@@ -12158,7 +12154,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.060890+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.952348+00:00",
         "yahoo_chart": "2026-12-25 22:12:23.724262"
       },
       "price_provider_errors": {},
@@ -12229,7 +12225,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:25:58.499201+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:39.930815+00:00",
       "roe": 0.24850820050491984,
       "roa": 0.11845189062032689,
       "gross_margin": 0.3601478331216654,
@@ -12322,7 +12318,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.095778+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.972337+00:00",
         "yahoo_chart": "2026-12-25 22:12:23.992219"
       },
       "price_provider_errors": {},
@@ -12393,7 +12389,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:00.817380+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:42.152344+00:00",
       "roe": -0.2538478713002997,
       "roa": -0.17916385286607167,
       "gross_margin": 0.03367958407212494,
@@ -12486,7 +12482,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.130354+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:13.992226+00:00",
         "yahoo_chart": "2026-12-25 22:12:24.262107"
       },
       "price_provider_errors": {},
@@ -12557,7 +12553,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:03.069861+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:44.489971+00:00",
       "roe": -0.36342713510229785,
       "roa": -0.2859654482726471,
       "gross_margin": -0.3279407307814313,
@@ -12650,7 +12646,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.165298+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.012061+00:00",
         "yahoo_chart": "2026-12-25 22:12:24.548257"
       },
       "price_provider_errors": {},
@@ -12721,7 +12717,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:05.464771+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:46.818615+00:00",
       "roe": -0.01857640597562609,
       "roa": -0.014366617411861245,
       "gross_margin": 0.1531946924688212,
@@ -12814,7 +12810,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.200578+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.032507+00:00",
         "yahoo_chart": "2026-12-25 22:12:24.818815"
       },
       "price_provider_errors": {},
@@ -12885,7 +12881,7 @@
       "technical_history_rows": 582,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:07.891008+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:49.089563+00:00",
       "roe": -0.22857231453115287,
       "roa": -0.18867298560116583,
       "gross_margin": 0.22351357107128744,
@@ -12978,7 +12974,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.234691+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.051593+00:00",
         "yahoo_chart": "2026-12-25 22:12:25.080469"
       },
       "price_provider_errors": {},
@@ -13049,7 +13045,7 @@
       "technical_history_rows": 508,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:10.253175+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:51.443418+00:00",
       "roe": 0.01316590944820704,
       "roa": 0.010007126018059231,
       "gross_margin": 0.19023445396906963,
@@ -13143,7 +13139,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.269508+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.070692+00:00",
         "yahoo_chart": "2026-12-25 22:12:25.370007"
       },
       "price_provider_errors": {},
@@ -13214,7 +13210,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:12.633845+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:53.765186+00:00",
       "roe": 0.13544480648007162,
       "roa": 0.0654409964043041,
       "gross_margin": 0.18842195756040764,
@@ -13307,7 +13303,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.304569+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.090689+00:00",
         "yahoo_chart": "2026-12-25 22:12:25.630908"
       },
       "price_provider_errors": {},
@@ -13378,7 +13374,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:14.986137+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:56.104450+00:00",
       "roe": -2.6070413946890127,
       "roa": -0.15960638281437564,
       "gross_margin": -0.02950408681347222,
@@ -13471,7 +13467,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.339536+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.112317+00:00",
         "yahoo_chart": "2026-12-25 22:12:25.910768"
       },
       "price_provider_errors": {},
@@ -13542,7 +13538,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:17.351966+00:00",
+      "capital_retrieved_at": "2026-12-27T15:00:58.296238+00:00",
       "roe": -1.4038549338579378,
       "roa": -0.1354009856816517,
       "gross_margin": 0.07122812066101354,
@@ -13636,7 +13632,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.374585+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.132818+00:00",
         "yahoo_chart": "2026-12-25 22:12:26.172051"
       },
       "price_provider_errors": {},
@@ -13707,7 +13703,7 @@
       "technical_history_rows": 931,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:19.692549+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:00.520255+00:00",
       "roe": 0.13277552567143985,
       "roa": 0.0635201113232318,
       "gross_margin": 0.3848598725177399,
@@ -13800,7 +13796,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.410443+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.152941+00:00",
         "yahoo_chart": "2026-12-25 22:12:26.437644"
       },
       "price_provider_errors": {},
@@ -13871,7 +13867,7 @@
       "technical_history_rows": 914,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:22.041516+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:02.711170+00:00",
       "roe": 0.1100665697888652,
       "roa": 0.05263970747942598,
       "gross_margin": 0.24434569031358416,
@@ -13964,7 +13960,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.446432+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.178840+00:00",
         "yahoo_chart": "2026-12-25 22:12:26.773462"
       },
       "price_provider_errors": {},
@@ -14035,7 +14031,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:24.256851+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:04.999345+00:00",
       "roe": -0.43755223304342555,
       "roa": -0.17653780853503775,
       "gross_margin": 0.3252329894669045,
@@ -14128,7 +14124,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.482020+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.208601+00:00",
         "yahoo_chart": "2026-12-25 22:12:27.037179"
       },
       "price_provider_errors": {},
@@ -14199,7 +14195,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:26.593922+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:07.187900+00:00",
       "roe": 0.19845056953449547,
       "roa": 0.0693852228922909,
       "gross_margin": 0.14543314352828718,
@@ -14292,7 +14288,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.517689+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.239004+00:00",
         "yahoo_chart": "2026-12-25 22:12:27.332634"
       },
       "price_provider_errors": {},
@@ -14363,7 +14359,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:28.940502+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:09.645965+00:00",
       "roe": 0.1513494071862951,
       "roa": 0.11207296768350158,
       "gross_margin": 0.5757631501612386,
@@ -14456,7 +14452,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.552165+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.266876+00:00",
         "yahoo_chart": "2026-12-25 22:12:27.614298"
       },
       "price_provider_errors": {},
@@ -14527,7 +14523,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:31.329974+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:11.996668+00:00",
       "roe": 0.007613724050694812,
       "roa": 0.005713690535760399,
       "gross_margin": 0.3868683451582782,
@@ -14620,7 +14616,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.587706+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.309626+00:00",
         "yahoo_chart": "2026-12-25 22:12:27.880882"
       },
       "price_provider_errors": {},
@@ -14691,7 +14687,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:33.679765+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:14.230801+00:00",
       "roe": -1.6908559174521018,
       "roa": -0.1585341308917203,
       "gross_margin": 0.25489257392794756,
@@ -14784,7 +14780,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.623442+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.341654+00:00",
         "yahoo_chart": "2026-12-25 22:12:28.152456"
       },
       "price_provider_errors": {},
@@ -14855,7 +14851,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:36.047416+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:16.460905+00:00",
       "roe": -0.5395681372190954,
       "roa": -0.1763124474832089,
       "gross_margin": 0.05461673971894086,
@@ -14948,7 +14944,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.658639+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.372301+00:00",
         "yahoo_chart": "2026-12-25 22:12:28.418679"
       },
       "price_provider_errors": {},
@@ -15019,7 +15015,7 @@
       "technical_history_rows": 694,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:38.445851+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:18.695568+00:00",
       "roe": 0.08502399009166024,
       "roa": 0.05928041620221924,
       "gross_margin": 0.49348565847640297,
@@ -15112,7 +15108,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.696258+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.402088+00:00",
         "yahoo_chart": "2026-12-25 22:12:28.690042"
       },
       "price_provider_errors": {},
@@ -15183,7 +15179,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:40.808201+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:21.031278+00:00",
       "roe": -0.12403583546996064,
       "roa": -0.05979679444799646,
       "gross_margin": 0.0948178176766449,
@@ -15276,7 +15272,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.737076+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.430815+00:00",
         "yahoo_chart": "2026-12-25 22:12:28.965783"
       },
       "price_provider_errors": {},
@@ -15347,7 +15343,7 @@
       "technical_history_rows": 1324,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:43.171412+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:23.363313+00:00",
       "roe": 0.012888055696196358,
       "roa": 0.010708472132360218,
       "gross_margin": 0.1264411532901173,
@@ -15440,7 +15436,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.776149+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.461626+00:00",
         "yahoo_chart": "2026-12-25 22:12:29.240161"
       },
       "price_provider_errors": {},
@@ -15511,7 +15507,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:45.393517+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:25.700670+00:00",
       "roe": 0.037495065901815706,
       "roa": 0.019347116886259192,
       "gross_margin": 0.11907085637499856,
@@ -15604,7 +15600,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.811148+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.491654+00:00",
         "yahoo_chart": "2026-12-25 22:12:29.503927"
       },
       "price_provider_errors": {},
@@ -15675,7 +15671,7 @@
       "technical_history_rows": 805,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:47.730343+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:28.024173+00:00",
       "roe": -0.05046585954725763,
       "roa": -0.02600858701796845,
       "gross_margin": 0.03366294991021411,
@@ -15768,7 +15764,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.846309+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.511266+00:00",
         "yahoo_chart": "2026-12-25 22:12:29.778324"
       },
       "price_provider_errors": {},
@@ -15839,7 +15835,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:50.313812+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:30.348835+00:00",
       "roe": -0.9787650185615961,
       "roa": -0.24184068516325624,
       "gross_margin": -0.08141725867436986,
@@ -15932,7 +15928,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.881650+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.531268+00:00",
         "yahoo_chart": "2026-12-25 22:12:30.067300"
       },
       "price_provider_errors": {},
@@ -16003,7 +15999,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:52.579306+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:32.797000+00:00",
       "roe": 0.0729556141392938,
       "roa": 0.036928527357228694,
       "gross_margin": 0.3591515483492059,
@@ -16096,7 +16092,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.917121+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.551677+00:00",
         "yahoo_chart": "2026-12-25 22:12:30.342339"
       },
       "price_provider_errors": {},
@@ -16167,7 +16163,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:54.797585+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:35.017932+00:00",
       "roe": -0.17449148833040717,
       "roa": -0.057374329527914686,
       "gross_margin": 0.1307550917063139,
@@ -16260,7 +16256,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.953398+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.572137+00:00",
         "yahoo_chart": "2026-12-25 22:12:30.601254"
       },
       "price_provider_errors": {},
@@ -16331,7 +16327,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:57.014846+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:37.335606+00:00",
       "roe": -0.14169852443785746,
       "roa": -0.0676715396440879,
       "gross_margin": 0.1960132810994766,
@@ -16424,7 +16420,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:14.990376+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.599565+00:00",
         "yahoo_chart": "2026-12-25 22:12:30.866431"
       },
       "price_provider_errors": {},
@@ -16495,7 +16491,7 @@
       "technical_history_rows": 575,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:26:59.332476+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:39.821796+00:00",
       "roe": -0.044988205555365215,
       "roa": -0.02549009424250294,
       "gross_margin": 0.4434799844455294,
@@ -16588,7 +16584,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.025285+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.619658+00:00",
         "yahoo_chart": "2026-12-25 22:12:31.136185"
       },
       "price_provider_errors": {},
@@ -16659,7 +16655,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:01.689662+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:42.151423+00:00",
       "roe": -0.05612572083637667,
       "roa": -0.024248302652798728,
       "gross_margin": 0.3145633390680908,
@@ -16752,7 +16748,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.061417+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.641773+00:00",
         "yahoo_chart": "2026-12-25 22:12:31.421873"
       },
       "price_provider_errors": {},
@@ -16823,7 +16819,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:04.039197+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:44.485352+00:00",
       "roe": -0.012605495594454737,
       "roa": -0.010118598749413293,
       "gross_margin": 0.3634543401269068,
@@ -16916,7 +16912,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.098178+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.662677+00:00",
         "yahoo_chart": "2026-12-25 22:12:31.702028"
       },
       "price_provider_errors": {},
@@ -16987,7 +16983,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:06.396542+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:46.709152+00:00",
       "roe": -0.01138739749581933,
       "roa": -0.011115840405138522,
       "gross_margin": null,
@@ -17080,7 +17076,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.134018+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.686034+00:00",
         "yahoo_chart": "2026-12-25 22:12:32.007646"
       },
       "price_provider_errors": {},
@@ -17151,7 +17147,7 @@
       "technical_history_rows": 626,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:08.747434+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:49.016518+00:00",
       "roe": 0.048332811791503325,
       "roa": 0.01680291862366779,
       "gross_margin": 0.16274012684923922,
@@ -17245,7 +17241,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.169067+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.706458+00:00",
         "yahoo_chart": "2026-12-25 22:12:32.283012"
       },
       "price_provider_errors": {},
@@ -17316,7 +17312,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:11.106511+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:51.567156+00:00",
       "roe": 0.01504591281946946,
       "roa": 0.011869475366266301,
       "gross_margin": 0.19394344589749388,
@@ -17410,7 +17406,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.206236+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.727477+00:00",
         "yahoo_chart": "2026-12-25 22:12:32.566214"
       },
       "price_provider_errors": {},
@@ -17481,7 +17477,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:13.540477+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:53.793541+00:00",
       "roe": 0.08197754125557248,
       "roa": 0.06738005008936897,
       "gross_margin": 0.5479873744063944,
@@ -17574,7 +17570,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.243434+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.749689+00:00",
         "yahoo_chart": "2026-12-25 22:12:32.884429"
       },
       "price_provider_errors": {},
@@ -17645,7 +17641,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:15.755745+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:56.127798+00:00",
       "roe": 0.20892534926522455,
       "roa": 0.13407190694608825,
       "gross_margin": 0.38475306168954065,
@@ -17738,7 +17734,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.281608+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.791794+00:00",
         "yahoo_chart": "2026-12-25 22:12:33.158126"
       },
       "price_provider_errors": {},
@@ -17809,7 +17805,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:18.128192+00:00",
+      "capital_retrieved_at": "2026-12-27T15:01:58.585050+00:00",
       "roe": -0.6487827639593369,
       "roa": -0.18692124667214183,
       "gross_margin": 0.14696337028107662,
@@ -17902,7 +17898,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.319108+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.816213+00:00",
         "yahoo_chart": "2026-12-25 22:12:33.426064"
       },
       "price_provider_errors": {},
@@ -17968,7 +17964,7 @@
       "technical_history_rows": 154,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:20.681802+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:00.920122+00:00",
       "roe": null,
       "roa": null,
       "gross_margin": null,
@@ -18062,7 +18058,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.353556+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.836463+00:00",
         "yahoo_chart": "2026-12-25 22:12:33.705391"
       },
       "price_provider_errors": {},
@@ -18133,7 +18129,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:22.941674+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:03.153376+00:00",
       "roe": 0.053675666874391396,
       "roa": 0.017543022505806218,
       "gross_margin": 0.3047903612412939,
@@ -18226,7 +18222,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.389845+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.860456+00:00",
         "yahoo_chart": "2026-12-25 22:12:33.975567"
       },
       "price_provider_errors": {},
@@ -18297,7 +18293,7 @@
       "technical_history_rows": 694,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:25.303823+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:05.399667+00:00",
       "roe": -0.19270581839571063,
       "roa": -0.11519215707760641,
       "gross_margin": 0.10304147470442736,
@@ -18390,7 +18386,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.423912+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.880177+00:00",
         "yahoo_chart": "2026-12-25 22:12:34.247913"
       },
       "price_provider_errors": {},
@@ -18461,7 +18457,7 @@
       "technical_history_rows": 945,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:27.516709+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:07.846343+00:00",
       "roe": -0.09289132232735287,
       "roa": -0.036338594632566903,
       "gross_margin": 0.11952860026085729,
@@ -18554,7 +18550,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.458301+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.898954+00:00",
         "yahoo_chart": "2026-12-25 22:12:34.514875"
       },
       "price_provider_errors": {},
@@ -18625,7 +18621,7 @@
       "technical_history_rows": 1286,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:29.909060+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:10.202074+00:00",
       "roe": 0.12253783049900473,
       "roa": 0.09656368410307721,
       "gross_margin": 0.41318107641726376,
@@ -18718,7 +18714,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.493900+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.918575+00:00",
         "yahoo_chart": "2026-12-25 22:12:34.784147"
       },
       "price_provider_errors": {},
@@ -18789,7 +18785,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:32.282569+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:12.391670+00:00",
       "roe": -0.3526060414922212,
       "roa": -0.13287766794443856,
       "gross_margin": 0.3062286564103671,
@@ -18882,7 +18878,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.529748+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.937465+00:00",
         "yahoo_chart": "2026-12-25 22:12:35.045001"
       },
       "price_provider_errors": {},
@@ -18953,7 +18949,7 @@
       "technical_history_rows": 843,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:34.648622+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:14.750851+00:00",
       "roe": 0.1332457164425878,
       "roa": 0.08978121450261721,
       "gross_margin": 0.14297993820516228,
@@ -19046,7 +19042,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.564629+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.955997+00:00",
         "yahoo_chart": "2026-12-25 22:12:35.324319"
       },
       "price_provider_errors": {},
@@ -19117,7 +19113,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:36.863426+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:16.977841+00:00",
       "roe": 0.07638097884081783,
       "roa": 0.03017739204799917,
       "gross_margin": 0.2830231687587518,
@@ -19225,7 +19221,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.600064+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.978768+00:00",
         "yahoo_chart": "2026-12-25 22:12:35.598156"
       },
       "price_provider_errors": {},
@@ -19296,7 +19292,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:39.167717+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:19.248775+00:00",
       "roe": 0.11839994286841657,
       "roa": 0.09194193343029743,
       "gross_margin": 0.22810147726953775,
@@ -19389,7 +19385,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.635322+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:14.997908+00:00",
         "yahoo_chart": "2026-12-25 22:12:35.861230"
       },
       "price_provider_errors": {},
@@ -19460,7 +19456,7 @@
       "technical_history_rows": 1196,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:41.509348+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:21.437441+00:00",
       "roe": -0.0737184408811285,
       "roa": -0.04260001650163592,
       "gross_margin": 0.13489078422923273,
@@ -19553,7 +19549,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.671344+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.017489+00:00",
         "yahoo_chart": "2026-12-25 22:12:36.125474"
       },
       "price_provider_errors": {},
@@ -19624,7 +19620,7 @@
       "technical_history_rows": 687,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:43.862129+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:23.770829+00:00",
       "roe": -0.026056510759356964,
       "roa": -0.01958838935959217,
       "gross_margin": 0.3473045886313709,
@@ -19717,7 +19713,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.705010+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.036711+00:00",
         "yahoo_chart": "2026-12-25 22:12:36.387493"
       },
       "price_provider_errors": {},
@@ -19788,7 +19784,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:46.182481+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:26.435540+00:00",
       "roe": -0.03483216277844725,
       "roa": -0.022959070696402063,
       "gross_margin": 0.2050051008472684,
@@ -19881,7 +19877,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.739787+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.055945+00:00",
         "yahoo_chart": "2026-12-25 22:12:36.666261"
       },
       "price_provider_errors": {},
@@ -19952,7 +19948,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:48.397810+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:28.919287+00:00",
       "roe": -0.07326411251242614,
       "roa": -0.04952163392999147,
       "gross_margin": 0.11566372174246423,
@@ -20045,7 +20041,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.776040+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.075013+00:00",
         "yahoo_chart": "2026-12-25 22:12:36.931140"
       },
       "price_provider_errors": {},
@@ -20116,7 +20112,7 @@
       "technical_history_rows": 1243,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:50.817637+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:31.339221+00:00",
       "roe": -0.18198286928977142,
       "roa": -0.047925907054927115,
       "gross_margin": 0.16211312140113598,
@@ -20211,7 +20207,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.825563+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.093980+00:00",
         "yahoo_chart": "2026-12-25 22:12:37.218785"
       },
       "price_provider_errors": {},
@@ -20282,7 +20278,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:53.199297+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:33.673305+00:00",
       "roe": 0.03308542635889514,
       "roa": 0.018406619172619036,
       "gross_margin": 0.09128589773156894,
@@ -20375,7 +20371,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.861153+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.112872+00:00",
         "yahoo_chart": "2026-12-25 22:12:37.482982"
       },
       "price_provider_errors": {},
@@ -20446,7 +20442,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:56.023698+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:35.858513+00:00",
       "roe": -0.19851356374477683,
       "roa": -0.12692958864499743,
       "gross_margin": -0.18562142739222512,
@@ -20539,7 +20535,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.896947+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.132285+00:00",
         "yahoo_chart": "2026-12-25 22:12:37.744299"
       },
       "price_provider_errors": {},
@@ -20610,7 +20606,7 @@
       "technical_history_rows": 926,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:27:58.490058+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:38.215907+00:00",
       "roe": 0.0821587904759337,
       "roa": 0.03927911890049403,
       "gross_margin": 0.23470549102765634,
@@ -20704,7 +20700,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.931400+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.151818+00:00",
         "yahoo_chart": "2026-12-25 22:12:38.008145"
       },
       "price_provider_errors": {},
@@ -20775,7 +20771,7 @@
       "technical_history_rows": 1144,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:28:17.019080+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:56.352305+00:00",
       "roe": 0.05379983968041952,
       "roa": 0.04040443012628113,
       "gross_margin": 0.14302885240406604,
@@ -20868,7 +20864,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:15.967679+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.171921+00:00",
         "yahoo_chart": "2026-12-25 22:12:38.274023"
       },
       "price_provider_errors": {},
@@ -20939,7 +20935,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:28:19.450672+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:58.668439+00:00",
       "roe": 0.03345148808243799,
       "roa": 0.02629364577180233,
       "gross_margin": 0.1279937158832243,
@@ -21032,7 +21028,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.004128+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.191267+00:00",
         "yahoo_chart": "2026-12-25 22:12:38.546644"
       },
       "price_provider_errors": {},
@@ -21103,7 +21099,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-24T15:19:50.439440+00:00",
+      "capital_retrieved_at": "2026-12-27T15:03:00.903084+00:00",
       "roe": -0.5936453187999152,
       "roa": -0.13432377578922813,
       "gross_margin": -0.4083317503127341,
@@ -21196,7 +21192,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.040278+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.211086+00:00",
         "yahoo_chart": "2026-12-25 22:12:38.834839"
       },
       "price_provider_errors": {},
@@ -21267,7 +21263,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-24T15:19:52.732360+00:00",
+      "capital_retrieved_at": "2026-12-27T15:03:03.373397+00:00",
       "roe": 0.24940222161574635,
       "roa": 0.2082651909528809,
       "gross_margin": 0.20861475932691,
@@ -21360,7 +21356,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.076898+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.230979+00:00",
         "yahoo_chart": "2026-12-25 22:12:39.101354"
       },
       "price_provider_errors": {},
@@ -21524,7 +21520,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.112745+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.250826+00:00",
         "yahoo_chart": "2026-12-25 22:12:39.364734"
       },
       "price_provider_errors": {},
@@ -21688,7 +21684,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.148042+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.270546+00:00",
         "yahoo_chart": "2026-12-25 22:12:39.635291"
       },
       "price_provider_errors": {},
@@ -21854,7 +21850,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.181699+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.288692+00:00",
         "yahoo_chart": "2026-12-25 22:12:39.913321"
       },
       "price_provider_errors": {},
@@ -22020,7 +22016,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.217892+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.307895+00:00",
         "yahoo_chart": "2026-12-25 22:12:40.215756"
       },
       "price_provider_errors": {},
@@ -22168,7 +22164,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.254348+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.327232+00:00",
         "yahoo_chart": "2026-12-25 22:12:40.495278"
       },
       "price_provider_errors": {},
@@ -22332,7 +22328,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.290906+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.346427+00:00",
         "yahoo_chart": "2026-12-25 22:12:40.757110"
       },
       "price_provider_errors": {},
@@ -22496,7 +22492,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.327380+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.365017+00:00",
         "yahoo_chart": "2026-12-25 22:12:41.027605"
       },
       "price_provider_errors": {},
@@ -22655,7 +22651,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.360569+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.382936+00:00",
         "yahoo_chart": "2026-12-25 22:12:41.314110"
       },
       "price_provider_errors": {},
@@ -22726,7 +22722,7 @@
       "technical_history_rows": 1321,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:28:00.804313+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:40.573343+00:00",
       "roe": -0.007149157478255437,
       "roa": -0.0048831947729124315,
       "gross_margin": 0.2054382302926919,
@@ -22819,7 +22815,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.395131+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.405422+00:00",
         "yahoo_chart": "2026-12-25 22:12:41.571801"
       },
       "price_provider_errors": {},
@@ -22983,7 +22979,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.429174+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.433094+00:00",
         "yahoo_chart": "2026-12-25 22:12:41.833761"
       },
       "price_provider_errors": {},
@@ -23054,7 +23050,7 @@
       "technical_history_rows": 693,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:28:03.059345+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:42.919801+00:00",
       "roe": -0.019973635652825398,
       "roa": -0.01735245971838895,
       "gross_margin": 0.2784361864637777,
@@ -23147,7 +23143,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.462023+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.461947+00:00",
         "yahoo_chart": "2026-12-25 22:12:42.098850"
       },
       "price_provider_errors": {},
@@ -23311,7 +23307,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.496081+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.485767+00:00",
         "yahoo_chart": "2026-12-25 22:12:42.363472"
       },
       "price_provider_errors": {},
@@ -23475,7 +23471,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.529420+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.504498+00:00",
         "yahoo_chart": "2026-12-25 22:12:42.642157"
       },
       "price_provider_errors": {},
@@ -23639,7 +23635,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.564333+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.523900+00:00",
         "yahoo_chart": "2026-12-25 22:12:42.909898"
       },
       "price_provider_errors": {},
@@ -23803,7 +23799,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.598270+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.543498+00:00",
         "yahoo_chart": "2026-12-25 22:12:43.168154"
       },
       "price_provider_errors": {},
@@ -23962,7 +23958,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.630668+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.561363+00:00",
         "yahoo_chart": "2026-12-25 22:12:43.449309"
       },
       "price_provider_errors": {},
@@ -24126,7 +24122,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.666017+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.581334+00:00",
         "yahoo_chart": "2026-12-25 22:12:43.715259"
       },
       "price_provider_errors": {},
@@ -24290,7 +24286,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.700922+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.601117+00:00",
         "yahoo_chart": "2026-12-25 22:12:43.989786"
       },
       "price_provider_errors": {},
@@ -24456,7 +24452,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.734201+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.619908+00:00",
         "yahoo_chart": "2026-12-25 22:12:44.270645"
       },
       "price_provider_errors": {},
@@ -24620,7 +24616,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.767692+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.639765+00:00",
         "yahoo_chart": "2026-12-25 22:12:44.539925"
       },
       "price_provider_errors": {},
@@ -24785,7 +24781,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.802035+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.661139+00:00",
         "yahoo_chart": "2026-12-25 22:12:44.814930"
       },
       "price_provider_errors": {},
@@ -24919,7 +24915,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.836970+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.680130+00:00",
         "yahoo_chart": "2026-12-25 22:12:45.082861"
       },
       "price_provider_errors": {},
@@ -24990,7 +24986,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:28:05.283196+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:45.140775+00:00",
       "roe": -0.32788376125398433,
       "roa": -0.14135465876067177,
       "gross_margin": 0.1854728870173427,
@@ -25083,7 +25079,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.872980+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.698968+00:00",
         "yahoo_chart": "2026-12-25 22:12:45.356616"
       },
       "price_provider_errors": {},
@@ -25248,7 +25244,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.906905+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.717108+00:00",
         "yahoo_chart": "2026-12-25 22:12:45.630130"
       },
       "price_provider_errors": {},
@@ -25412,7 +25408,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.940577+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.739703+00:00",
         "yahoo_chart": "2026-12-25 22:12:45.894945"
       },
       "price_provider_errors": {},
@@ -25576,7 +25572,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:16.973960+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.758718+00:00",
         "yahoo_chart": "2026-12-25 22:12:46.156317"
       },
       "price_provider_errors": {},
@@ -25740,7 +25736,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.008031+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.777561+00:00",
         "yahoo_chart": "2026-12-25 22:12:46.429769"
       },
       "price_provider_errors": {},
@@ -25904,7 +25900,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.041962+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.796762+00:00",
         "yahoo_chart": "2026-12-25 22:12:46.689026"
       },
       "price_provider_errors": {},
@@ -26068,7 +26064,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.075244+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.816102+00:00",
         "yahoo_chart": "2026-12-25 22:12:46.961921"
       },
       "price_provider_errors": {},
@@ -26249,7 +26245,7 @@
       "technical_history_rows": 1325,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:28:07.585372+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:47.357997+00:00",
       "revenue_quarter_yoy": null,
       "net_income_quarter_yoy": null,
       "revenue_ttm_growth": null,
@@ -26334,7 +26330,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.141644+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.854187+00:00",
         "yahoo_chart": "2026-12-25 22:12:47.509079"
       },
       "price_provider_errors": {},
@@ -26383,7 +26379,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:28:09.881026+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:49.569049+00:00",
       "revenue_quarter_yoy": null,
       "net_income_quarter_yoy": null,
       "revenue_ttm_growth": null,
@@ -26470,7 +26466,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.175002+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.877056+00:00",
         "yahoo_chart": "2026-12-25 22:12:47.794309"
       },
       "price_provider_errors": {},
@@ -26519,7 +26515,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:28:12.174062+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:51.789686+00:00",
       "revenue_quarter_yoy": null,
       "net_income_quarter_yoy": null,
       "revenue_ttm_growth": null,
@@ -26605,7 +26601,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.208415+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.901003+00:00",
         "yahoo_chart": "2026-12-25 22:12:48.062955"
       },
       "price_provider_errors": {},
@@ -26676,7 +26672,7 @@
       "technical_history_rows": 1320,
       "technical_data_date": "2026-12-25",
       "technical_freshness": "FRESH",
-      "capital_retrieved_at": "2026-12-23T15:28:14.424554+00:00",
+      "capital_retrieved_at": "2026-12-27T15:02:54.012934+00:00",
       "roe": 0.10158554635453883,
       "roa": 0.0662708526956201,
       "gross_margin": 0.09657931140805583,
@@ -26769,7 +26765,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.242833+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.922078+00:00",
         "yahoo_chart": "2026-12-25 22:12:48.329700"
       },
       "price_provider_errors": {},
@@ -26934,7 +26930,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.278599+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.942029+00:00",
         "yahoo_chart": "2026-12-25 22:12:48.602830"
       },
       "price_provider_errors": {},
@@ -27068,7 +27064,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.313465+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.961180+00:00",
         "yahoo_chart": "2026-12-25 22:12:48.865061"
       },
       "price_provider_errors": {},
@@ -27232,7 +27228,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.347680+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.981399+00:00",
         "yahoo_chart": "2026-12-25 22:12:49.155156"
       },
       "price_provider_errors": {},
@@ -27391,7 +27387,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.378997+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:15.998873+00:00",
         "yahoo_chart": "2026-12-25 22:12:49.419484"
       },
       "price_provider_errors": {},
@@ -27555,7 +27551,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.413562+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.018380+00:00",
         "yahoo_chart": "2026-12-25 22:12:49.682364"
       },
       "price_provider_errors": {},
@@ -27719,7 +27715,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.447230+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.039211+00:00",
         "yahoo_chart": "2026-12-25 22:12:49.955274"
       },
       "price_provider_errors": {},
@@ -27883,7 +27879,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.480914+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.060913+00:00",
         "yahoo_chart": "2026-12-25 22:12:50.219736"
       },
       "price_provider_errors": {},
@@ -28047,7 +28043,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.515099+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.081288+00:00",
         "yahoo_chart": "2026-12-25 22:12:50.485837"
       },
       "price_provider_errors": {},
@@ -28207,7 +28203,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.545646+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.099458+00:00",
         "yahoo_chart": "2026-12-25 22:12:50.753271"
       },
       "price_provider_errors": {},
@@ -28371,7 +28367,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.580103+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.119363+00:00",
         "yahoo_chart": "2026-12-25 22:12:51.038649"
       },
       "price_provider_errors": {},
@@ -28536,7 +28532,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.616011+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.138730+00:00",
         "yahoo_chart": "2026-12-25 22:12:51.303112"
       },
       "price_provider_errors": {},
@@ -28700,7 +28696,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.651136+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.158607+00:00",
         "yahoo_chart": "2026-12-25 22:12:51.570794"
       },
       "price_provider_errors": {},
@@ -28848,7 +28844,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.686029+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.177557+00:00",
         "yahoo_chart": "2026-12-25 22:12:51.840269"
       },
       "price_provider_errors": {},
@@ -29013,7 +29009,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.721177+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.196064+00:00",
         "yahoo_chart": "2026-12-25 22:12:52.128593"
       },
       "price_provider_errors": {},
@@ -29178,7 +29174,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.756550+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.215172+00:00",
         "yahoo_chart": "2026-12-25 22:12:52.406777"
       },
       "price_provider_errors": {},
@@ -29342,7 +29338,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.791265+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.234883+00:00",
         "yahoo_chart": "2026-12-25 22:12:52.671809"
       },
       "price_provider_errors": {},
@@ -29506,7 +29502,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.826114+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.257718+00:00",
         "yahoo_chart": "2026-12-25 22:12:52.972983"
       },
       "price_provider_errors": {},
@@ -29670,7 +29666,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.860676+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.279016+00:00",
         "yahoo_chart": "2026-12-25 22:12:53.235885"
       },
       "price_provider_errors": {},
@@ -29834,7 +29830,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.898010+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.298168+00:00",
         "yahoo_chart": "2026-12-25 22:12:53.508282"
       },
       "price_provider_errors": {},
@@ -29998,7 +29994,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.934389+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.317469+00:00",
         "yahoo_chart": "2026-12-25 22:12:53.777184"
       },
       "price_provider_errors": {},
@@ -30162,7 +30158,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:17.970896+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.336951+00:00",
         "yahoo_chart": "2026-12-25 22:12:54.047177"
       },
       "price_provider_errors": {},
@@ -30326,7 +30322,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.006120+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.356473+00:00",
         "yahoo_chart": "2026-12-25 22:12:54.322886"
       },
       "price_provider_errors": {},
@@ -30490,7 +30486,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.040583+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.374960+00:00",
         "yahoo_chart": "2026-12-25 22:12:54.591981"
       },
       "price_provider_errors": {},
@@ -30654,7 +30650,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.076446+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.394523+00:00",
         "yahoo_chart": "2026-12-25 22:12:54.867912"
       },
       "price_provider_errors": {},
@@ -30818,7 +30814,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.111244+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.426002+00:00",
         "yahoo_chart": "2026-12-25 22:12:55.130788"
       },
       "price_provider_errors": {},
@@ -30983,7 +30979,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.144751+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.457884+00:00",
         "yahoo_chart": "2026-12-25 22:12:55.410277"
       },
       "price_provider_errors": {},
@@ -31147,7 +31143,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.179670+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.487709+00:00",
         "yahoo_chart": "2026-12-25 22:12:55.676445"
       },
       "price_provider_errors": {},
@@ -31306,7 +31302,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.211915+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.513854+00:00",
         "yahoo_chart": "2026-12-25 22:12:55.941779"
       },
       "price_provider_errors": {},
@@ -31440,7 +31436,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.248692+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.544257+00:00",
         "yahoo_chart": "2026-12-25 22:12:56.209408"
       },
       "price_provider_errors": {},
@@ -31576,7 +31572,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.285890+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.563490+00:00",
         "yahoo_chart": "2026-12-25 22:12:56.479020"
       },
       "price_provider_errors": {},
@@ -31740,7 +31736,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.323632+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.583093+00:00",
         "yahoo_chart": "2026-12-25 22:12:56.742640"
       },
       "price_provider_errors": {},
@@ -31904,7 +31900,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.360006+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.601873+00:00",
         "yahoo_chart": "2026-12-25 22:12:57.008882"
       },
       "price_provider_errors": {},
@@ -32068,7 +32064,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.396613+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.633083+00:00",
         "yahoo_chart": "2026-12-25 22:12:57.276804"
       },
       "price_provider_errors": {},
@@ -32232,7 +32228,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.433005+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.663209+00:00",
         "yahoo_chart": "2026-12-25 22:12:57.572533"
       },
       "price_provider_errors": {},
@@ -32396,7 +32392,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.468586+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.693026+00:00",
         "yahoo_chart": "2026-12-25 22:12:57.832041"
       },
       "price_provider_errors": {},
@@ -32560,7 +32556,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.504613+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.724594+00:00",
         "yahoo_chart": "2026-12-25 22:12:58.097402"
       },
       "price_provider_errors": {},
@@ -32724,7 +32720,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.540991+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.751741+00:00",
         "yahoo_chart": "2026-12-25 22:12:58.369555"
       },
       "price_provider_errors": {},
@@ -32889,7 +32885,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.575709+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.780181+00:00",
         "yahoo_chart": "2026-12-25 22:12:58.636506"
       },
       "price_provider_errors": {},
@@ -33053,7 +33049,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.609169+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.798915+00:00",
         "yahoo_chart": "2026-12-25 22:12:58.917002"
       },
       "price_provider_errors": {},
@@ -33217,7 +33213,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.644976+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.819490+00:00",
         "yahoo_chart": "2026-12-25 22:12:59.179486"
       },
       "price_provider_errors": {},
@@ -33381,7 +33377,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.681222+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.838593+00:00",
         "yahoo_chart": "2026-12-25 22:12:59.441562"
       },
       "price_provider_errors": {},
@@ -33545,7 +33541,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.717216+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.859692+00:00",
         "yahoo_chart": "2026-12-25 22:12:59.733408"
       },
       "price_provider_errors": {},
@@ -33709,7 +33705,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.752339+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.878320+00:00",
         "yahoo_chart": "2026-12-25 22:12:59.995091"
       },
       "price_provider_errors": {},
@@ -33873,7 +33869,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.786433+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.907330+00:00",
         "yahoo_chart": "2026-12-25 22:13:00.260730"
       },
       "price_provider_errors": {},
@@ -34037,7 +34033,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.822208+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.938398+00:00",
         "yahoo_chart": "2026-12-25 22:13:00.528978"
       },
       "price_provider_errors": {},
@@ -34201,7 +34197,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.857320+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.968773+00:00",
         "yahoo_chart": "2026-12-25 22:13:00.791358"
       },
       "price_provider_errors": {},
@@ -34365,7 +34361,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.892061+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:16.997476+00:00",
         "yahoo_chart": "2026-12-25 22:13:01.072016"
       },
       "price_provider_errors": {},
@@ -34529,7 +34525,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.927347+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.025926+00:00",
         "yahoo_chart": "2026-12-25 22:13:01.341845"
       },
       "price_provider_errors": {},
@@ -34656,7 +34652,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.944814+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.203967+00:00",
         "yahoo_chart": "2026-12-25 22:13:01.608700"
       },
       "price_provider_errors": {},
@@ -34820,7 +34816,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:18.983490+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.291309+00:00",
         "yahoo_chart": "2026-12-25 22:13:01.872570"
       },
       "price_provider_errors": {},
@@ -34985,7 +34981,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.020740+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.344208+00:00",
         "yahoo_chart": "2026-12-25 22:13:02.146554"
       },
       "price_provider_errors": {},
@@ -35149,7 +35145,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.057136+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.365129+00:00",
         "yahoo_chart": "2026-12-25 22:13:02.464382"
       },
       "price_provider_errors": {},
@@ -35313,7 +35309,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.093920+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.385807+00:00",
         "yahoo_chart": "2026-12-25 22:13:02.766724"
       },
       "price_provider_errors": {},
@@ -35477,7 +35473,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.130533+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.406726+00:00",
         "yahoo_chart": "2026-12-25 22:13:03.031707"
       },
       "price_provider_errors": {},
@@ -35655,7 +35651,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.165316+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.427169+00:00",
         "yahoo_chart": "2026-12-25 22:13:03.306641"
       },
       "price_provider_errors": {},
@@ -35819,7 +35815,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.200665+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.447079+00:00",
         "yahoo_chart": "2026-12-25 22:13:03.570186"
       },
       "price_provider_errors": {},
@@ -35978,7 +35974,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.233177+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.464893+00:00",
         "yahoo_chart": "2026-12-25 22:13:03.839044"
       },
       "price_provider_errors": {},
@@ -36142,7 +36138,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.269337+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.484914+00:00",
         "yahoo_chart": "2026-12-25 22:13:04.122174"
       },
       "price_provider_errors": {},
@@ -36307,7 +36303,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.305945+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.504272+00:00",
         "yahoo_chart": "2026-12-25 22:13:04.401789"
       },
       "price_provider_errors": {},
@@ -36471,7 +36467,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.341705+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.523954+00:00",
         "yahoo_chart": "2026-12-25 22:13:04.669844"
       },
       "price_provider_errors": {},
@@ -36635,7 +36631,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.377411+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.544475+00:00",
         "yahoo_chart": "2026-12-25 22:13:04.933237"
       },
       "price_provider_errors": {},
@@ -36799,7 +36795,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.412874+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.564385+00:00",
         "yahoo_chart": "2026-12-25 22:13:05.200223"
       },
       "price_provider_errors": {},
@@ -36926,7 +36922,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.429594+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.575794+00:00",
         "yahoo_chart": "2026-12-25 22:13:05.471458"
       },
       "price_provider_errors": {},
@@ -37090,7 +37086,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.464434+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.595730+00:00",
         "yahoo_chart": "2026-12-25 22:13:05.746358"
       },
       "price_provider_errors": {},
@@ -37249,7 +37245,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.498407+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.613845+00:00",
         "yahoo_chart": "2026-12-25 22:13:06.017081"
       },
       "price_provider_errors": {},
@@ -37414,7 +37410,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.535478+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.633506+00:00",
         "yahoo_chart": "2026-12-25 22:13:06.297159"
       },
       "price_provider_errors": {},
@@ -37579,7 +37575,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.571044+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.652483+00:00",
         "yahoo_chart": "2026-12-25 22:13:06.573955"
       },
       "price_provider_errors": {},
@@ -37743,7 +37739,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.606008+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.672112+00:00",
         "yahoo_chart": "2026-12-25 22:13:06.842682"
       },
       "price_provider_errors": {},
@@ -37907,7 +37903,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.641004+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.692152+00:00",
         "yahoo_chart": "2026-12-25 22:13:07.113767"
       },
       "price_provider_errors": {},
@@ -38071,7 +38067,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.675823+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.712722+00:00",
         "yahoo_chart": "2026-12-25 22:13:07.402414"
       },
       "price_provider_errors": {},
@@ -38235,7 +38231,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.708474+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.731947+00:00",
         "yahoo_chart": "2026-12-25 22:13:07.666777"
       },
       "price_provider_errors": {},
@@ -38399,7 +38395,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.742784+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.752262+00:00",
         "yahoo_chart": "2026-12-25 22:13:07.931120"
       },
       "price_provider_errors": {},
@@ -38563,7 +38559,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.776033+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.772407+00:00",
         "yahoo_chart": "2026-12-25 22:13:08.192615"
       },
       "price_provider_errors": {},
@@ -38727,7 +38723,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.810412+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.791870+00:00",
         "yahoo_chart": "2026-12-25 22:13:08.487681"
       },
       "price_provider_errors": {},
@@ -38891,7 +38887,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.842906+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.810882+00:00",
         "yahoo_chart": "2026-12-25 22:13:08.749813"
       },
       "price_provider_errors": {},
@@ -39055,7 +39051,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.876607+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.830419+00:00",
         "yahoo_chart": "2026-12-25 22:13:09.018592"
       },
       "price_provider_errors": {},
@@ -39221,7 +39217,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.910512+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.850785+00:00",
         "yahoo_chart": "2026-12-25 22:13:09.285487"
       },
       "price_provider_errors": {},
@@ -39385,7 +39381,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.944329+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.870761+00:00",
         "yahoo_chart": "2026-12-25 22:13:09.563178"
       },
       "price_provider_errors": {},
@@ -39550,7 +39546,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:19.978165+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.890590+00:00",
         "yahoo_chart": "2026-12-25 22:13:09.829319"
       },
       "price_provider_errors": {},
@@ -39714,7 +39710,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.012170+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.910413+00:00",
         "yahoo_chart": "2026-12-25 22:13:10.112233"
       },
       "price_provider_errors": {},
@@ -39878,7 +39874,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.048428+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.930240+00:00",
         "yahoo_chart": "2026-12-25 22:13:10.376507"
       },
       "price_provider_errors": {},
@@ -40042,7 +40038,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.089484+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.950246+00:00",
         "yahoo_chart": "2026-12-25 22:13:10.653461"
       },
       "price_provider_errors": {},
@@ -40206,7 +40202,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.126042+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.970233+00:00",
         "yahoo_chart": "2026-12-25 22:13:10.924599"
       },
       "price_provider_errors": {},
@@ -40370,7 +40366,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.163334+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:17.990063+00:00",
         "yahoo_chart": "2026-12-25 22:13:11.233463"
       },
       "price_provider_errors": {},
@@ -40534,7 +40530,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.200230+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.010922+00:00",
         "yahoo_chart": "2026-12-25 22:13:11.504574"
       },
       "price_provider_errors": {},
@@ -40698,7 +40694,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.237946+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.032535+00:00",
         "yahoo_chart": "2026-12-25 22:13:11.779217"
       },
       "price_provider_errors": {},
@@ -40862,7 +40858,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.275149+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.055889+00:00",
         "yahoo_chart": "2026-12-25 22:13:12.040621"
       },
       "price_provider_errors": {},
@@ -41021,7 +41017,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.309170+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.074603+00:00",
         "yahoo_chart": "2026-12-25 22:13:12.303012"
       },
       "price_provider_errors": {},
@@ -41185,7 +41181,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.348643+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.094701+00:00",
         "yahoo_chart": "2026-12-26 14:53:35.771524"
       },
       "price_provider_errors": {},
@@ -41363,7 +41359,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.392754+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.115135+00:00",
         "yahoo_chart": "2026-12-25 22:13:12.824328"
       },
       "price_provider_errors": {},
@@ -41527,7 +41523,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.436871+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.135397+00:00",
         "yahoo_chart": "2026-12-25 22:13:13.089610"
       },
       "price_provider_errors": {},
@@ -41691,7 +41687,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.482027+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.155473+00:00",
         "yahoo_chart": "2026-12-25 22:13:13.354217"
       },
       "price_provider_errors": {},
@@ -41855,7 +41851,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.526996+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.175991+00:00",
         "yahoo_chart": "2026-12-25 22:13:13.617778"
       },
       "price_provider_errors": {},
@@ -42019,7 +42015,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.573107+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.195635+00:00",
         "yahoo_chart": "2026-12-25 22:13:13.882601"
       },
       "price_provider_errors": {},
@@ -42183,7 +42179,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.620201+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.215546+00:00",
         "yahoo_chart": "2026-12-25 22:13:14.152435"
       },
       "price_provider_errors": {},
@@ -42347,7 +42343,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.661339+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.235911+00:00",
         "yahoo_chart": "2026-12-25 22:13:14.418152"
       },
       "price_provider_errors": {},
@@ -42512,7 +42508,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.701815+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.255985+00:00",
         "yahoo_chart": "2026-12-25 22:13:14.699126"
       },
       "price_provider_errors": {},
@@ -42690,7 +42686,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.746922+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.276419+00:00",
         "yahoo_chart": "2026-12-25 22:13:14.961811"
       },
       "price_provider_errors": {},
@@ -42854,7 +42850,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.792617+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.296695+00:00",
         "yahoo_chart": "2026-12-25 22:13:15.232092"
       },
       "price_provider_errors": {},
@@ -43018,7 +43014,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.840317+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.317209+00:00",
         "yahoo_chart": "2026-12-25 22:13:15.504954"
       },
       "price_provider_errors": {},
@@ -43177,7 +43173,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.877026+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.335748+00:00",
         "yahoo_chart": "2026-12-25 22:13:15.799950"
       },
       "price_provider_errors": {},
@@ -43343,7 +43339,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.922652+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.356023+00:00",
         "yahoo_chart": "2026-12-25 22:13:16.072801"
       },
       "price_provider_errors": {},
@@ -43507,7 +43503,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:20.969918+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.376264+00:00",
         "yahoo_chart": "2026-12-25 22:13:16.338033"
       },
       "price_provider_errors": {},
@@ -43671,7 +43667,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.015737+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.396927+00:00",
         "yahoo_chart": "2026-12-25 22:13:16.603041"
       },
       "price_provider_errors": {},
@@ -43835,7 +43831,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.051677+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.416664+00:00",
         "yahoo_chart": "2026-12-25 22:13:16.869228"
       },
       "price_provider_errors": {},
@@ -43999,7 +43995,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.095636+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.437203+00:00",
         "yahoo_chart": "2026-12-25 22:13:17.135197"
       },
       "price_provider_errors": {},
@@ -44163,7 +44159,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.141518+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.456763+00:00",
         "yahoo_chart": "2026-12-25 22:13:17.397656"
       },
       "price_provider_errors": {},
@@ -44327,7 +44323,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.180908+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.476944+00:00",
         "yahoo_chart": "2026-12-25 22:13:17.667703"
       },
       "price_provider_errors": {},
@@ -44492,7 +44488,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.229522+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.497356+00:00",
         "yahoo_chart": "2026-12-25 22:13:17.948918"
       },
       "price_provider_errors": {},
@@ -44656,7 +44652,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.276276+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.518687+00:00",
         "yahoo_chart": "2026-12-25 22:13:18.229857"
       },
       "price_provider_errors": {},
@@ -44820,7 +44816,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.315729+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.539606+00:00",
         "yahoo_chart": "2026-12-25 22:13:18.511033"
       },
       "price_provider_errors": {},
@@ -44984,7 +44980,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.356836+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.559733+00:00",
         "yahoo_chart": "2026-12-25 22:13:18.775633"
       },
       "price_provider_errors": {},
@@ -45148,7 +45144,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.403385+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.579356+00:00",
         "yahoo_chart": "2026-12-25 22:13:19.045189"
       },
       "price_provider_errors": {},
@@ -45312,7 +45308,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.440327+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.599320+00:00",
         "yahoo_chart": "2026-12-25 22:13:19.310637"
       },
       "price_provider_errors": {},
@@ -45476,7 +45472,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.478787+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.619033+00:00",
         "yahoo_chart": "2026-12-25 22:13:19.584265"
       },
       "price_provider_errors": {},
@@ -45635,7 +45631,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.514909+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.637523+00:00",
         "yahoo_chart": "2026-12-25 22:13:19.851718"
       },
       "price_provider_errors": {},
@@ -45799,7 +45795,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.550901+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.657451+00:00",
         "yahoo_chart": "2026-12-25 22:13:20.161035"
       },
       "price_provider_errors": {},
@@ -45963,7 +45959,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.586909+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.678016+00:00",
         "yahoo_chart": "2026-12-25 22:13:20.434549"
       },
       "price_provider_errors": {},
@@ -46127,7 +46123,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.622704+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.698459+00:00",
         "yahoo_chart": "2026-12-25 22:13:20.699550"
       },
       "price_provider_errors": {},
@@ -46305,7 +46301,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.657755+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.718232+00:00",
         "yahoo_chart": "2026-12-25 22:13:20.962828"
       },
       "price_provider_errors": {},
@@ -46469,7 +46465,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.693491+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.738232+00:00",
         "yahoo_chart": "2026-12-25 22:13:21.231922"
       },
       "price_provider_errors": {},
@@ -46634,7 +46630,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.730927+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.758587+00:00",
         "yahoo_chart": "2026-12-25 22:13:21.536300"
       },
       "price_provider_errors": {},
@@ -46798,7 +46794,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.770107+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.779012+00:00",
         "yahoo_chart": "2026-12-25 22:13:21.836217"
       },
       "price_provider_errors": {},
@@ -46963,7 +46959,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.808223+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.799005+00:00",
         "yahoo_chart": "2026-12-25 22:13:22.130075"
       },
       "price_provider_errors": {},
@@ -47142,7 +47138,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.844981+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.819155+00:00",
         "yahoo_chart": "2026-12-25 22:13:22.393698"
       },
       "price_provider_errors": {},
@@ -47306,7 +47302,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.881279+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.838943+00:00",
         "yahoo_chart": "2026-12-25 22:13:22.659154"
       },
       "price_provider_errors": {},
@@ -47471,7 +47467,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.919260+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.859418+00:00",
         "yahoo_chart": "2026-12-25 22:13:22.971453"
       },
       "price_provider_errors": {},
@@ -47649,7 +47645,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.956963+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.879458+00:00",
         "yahoo_chart": "2026-12-25 22:13:23.247685"
       },
       "price_provider_errors": {},
@@ -47813,7 +47809,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:21.993732+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.899322+00:00",
         "yahoo_chart": "2026-12-25 22:13:23.512579"
       },
       "price_provider_errors": {},
@@ -47972,7 +47968,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.027095+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.917539+00:00",
         "yahoo_chart": "2026-12-25 22:13:23.775139"
       },
       "price_provider_errors": {},
@@ -48136,7 +48132,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.062985+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.938473+00:00",
         "yahoo_chart": "2026-12-25 22:13:24.041438"
       },
       "price_provider_errors": {},
@@ -48302,7 +48298,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.098037+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.958690+00:00",
         "yahoo_chart": "2026-12-25 22:13:24.325513"
       },
       "price_provider_errors": {},
@@ -48468,7 +48464,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.134898+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.978660+00:00",
         "yahoo_chart": "2026-12-25 22:13:24.597232"
       },
       "price_provider_errors": {},
@@ -48633,7 +48629,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.212238+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:18.998347+00:00",
         "yahoo_chart": "2026-12-25 22:13:24.864066"
       },
       "price_provider_errors": {},
@@ -48797,7 +48793,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.249970+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.018512+00:00",
         "yahoo_chart": "2026-12-25 22:13:25.153169"
       },
       "price_provider_errors": {},
@@ -48963,7 +48959,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.287225+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.038372+00:00",
         "yahoo_chart": "2026-12-25 22:13:25.420916"
       },
       "price_provider_errors": {},
@@ -49128,7 +49124,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.324763+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.059613+00:00",
         "yahoo_chart": "2026-12-25 22:13:25.702716"
       },
       "price_provider_errors": {},
@@ -49293,7 +49289,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.361939+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.084334+00:00",
         "yahoo_chart": "2026-12-25 22:13:26.003465"
       },
       "price_provider_errors": {},
@@ -49458,7 +49454,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.398269+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.108299+00:00",
         "yahoo_chart": "2026-12-25 22:13:26.334646"
       },
       "price_provider_errors": {},
@@ -49623,7 +49619,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.433599+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.133693+00:00",
         "yahoo_chart": "2026-12-25 22:13:26.601387"
       },
       "price_provider_errors": {},
@@ -49789,7 +49785,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.469298+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.154419+00:00",
         "yahoo_chart": "2026-12-25 22:13:26.887495"
       },
       "price_provider_errors": {},
@@ -49954,7 +49950,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.504123+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.175539+00:00",
         "yahoo_chart": "2026-12-25 22:13:27.169493"
       },
       "price_provider_errors": {},
@@ -50119,7 +50115,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.537548+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.194679+00:00",
         "yahoo_chart": "2026-12-25 22:13:27.447398"
       },
       "price_provider_errors": {},
@@ -50283,7 +50279,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.570858+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.213732+00:00",
         "yahoo_chart": "2026-12-25 22:13:27.718347"
       },
       "price_provider_errors": {},
@@ -50447,7 +50443,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.604158+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.232712+00:00",
         "yahoo_chart": "2026-12-25 22:13:28.001918"
       },
       "price_provider_errors": {},
@@ -50613,7 +50609,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.638517+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.251688+00:00",
         "yahoo_chart": "2026-12-25 22:13:28.276045"
       },
       "price_provider_errors": {},
@@ -50777,7 +50773,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.672280+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.270703+00:00",
         "yahoo_chart": "2026-12-25 22:13:28.539793"
       },
       "price_provider_errors": {},
@@ -50941,7 +50937,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.706780+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.289683+00:00",
         "yahoo_chart": "2026-12-25 22:13:28.815972"
       },
       "price_provider_errors": {},
@@ -51106,7 +51102,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.740371+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.308527+00:00",
         "yahoo_chart": "2026-12-25 22:13:29.077242"
       },
       "price_provider_errors": {},
@@ -51270,7 +51266,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.773785+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.327522+00:00",
         "yahoo_chart": "2026-12-25 22:13:29.355369"
       },
       "price_provider_errors": {},
@@ -51434,7 +51430,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.807676+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.346418+00:00",
         "yahoo_chart": "2026-12-25 22:13:29.629210"
       },
       "price_provider_errors": {},
@@ -51598,7 +51594,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.839392+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.364391+00:00",
         "yahoo_chart": "2026-12-25 22:13:29.903826"
       },
       "price_provider_errors": {},
@@ -51762,7 +51758,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.871938+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.383696+00:00",
         "yahoo_chart": "2026-12-25 22:13:30.174892"
       },
       "price_provider_errors": {},
@@ -51926,7 +51922,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.905151+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.402380+00:00",
         "yahoo_chart": "2026-12-25 22:13:30.448327"
       },
       "price_provider_errors": {},
@@ -52092,7 +52088,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.938425+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.420560+00:00",
         "yahoo_chart": "2026-12-25 22:13:30.714157"
       },
       "price_provider_errors": {},
@@ -52270,7 +52266,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:22.972089+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.439081+00:00",
         "yahoo_chart": "2026-12-25 22:13:31.022456"
       },
       "price_provider_errors": {},
@@ -52434,7 +52430,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:23.006038+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.457676+00:00",
         "yahoo_chart": "2026-12-25 22:13:31.355895"
       },
       "price_provider_errors": {},
@@ -52598,7 +52594,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:23.040691+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.476333+00:00",
         "yahoo_chart": "2026-12-25 22:13:31.620023"
       },
       "price_provider_errors": {},
@@ -52762,7 +52758,7 @@
         "yahoo_chart": "2026-12-25"
       },
       "price_observation_retrieved_at": {
-        "bist_daily_bulletin": "2026-12-26T14:57:23.073957+00:00",
+        "bist_daily_bulletin": "2026-12-27T15:03:19.494897+00:00",
         "yahoo_chart": "2026-12-25 22:13:31.882288"
       },
       "price_provider_errors": {},
@@ -52968,7 +52964,7 @@
       "successes": 0,
       "failures": 1,
       "skipped_after_circuit": 0,
-      "message": "DEGRADED: ConnectTimeout: HTTPSConnectionPool(host='ws.spk.gov.tr', port=443): Max retries exceeded with url: /CompanyData/api/OzelDurumAciklamalari?dateBegin=2026-12-19&dateEnd=2026-12-25 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ws.spk.gov.tr', port=443) at 0x7f665c445d90>, 'Connection to ws.spk.gov.tr timed out. (connect timeout=30)'))"
+      "message": "DEGRADED: ConnectTimeout: HTTPSConnectionPool(host='ws.spk.gov.tr', port=443): Max retries exceeded with url: /CompanyData/api/OzelDurumAciklamalari?dateBegin=2026-12-19&dateEnd=2026-12-25 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ws.spk.gov.tr', port=443) at 0x7f034817c770>, 'Connection to ws.spk.gov.tr timed out. (connect timeout=30)'))"
     },
     {
       "provider": "gedik_model_portfolio",
@@ -53045,5 +53041,5 @@
       "XUSIN": 243
     }
   },
-  "generated_at": "2026-12-26T14:57:25.406913+00:00"
+  "generated_at": "2026-12-27T15:03:21.511827+00:00"
 }

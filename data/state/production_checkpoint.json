@@ -1,23 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T01:38:46.315418+00:00",
+  "generated_at": "2026-12-29T15:57:38.849876+00:00",
   "market_date": "2026-12-28",
   "health": {
     "status": "PARTIAL",
     "expected_market_date": "2026-12-28",
     "tracked": 318,
-    "verified_prices": 315,
-    "fresh_history": 315,
+    "verified_prices": 317,
+    "fresh_history": 318,
     "unverified_tickers": [
-      "DOGUB",
-      "ISATR",
-      "TKNKA"
+      "ISATR"
     ],
-    "stale_history_tickers": [
-      "DOGUB",
-      "ISATR",
-      "TKNKA"
-    ],
+    "stale_history_tickers": [],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
     "capital_refresh_status": "PARTIAL",

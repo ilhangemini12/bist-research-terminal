@@ -1,21 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T22:54:10.979560+00:00",
+  "generated_at": "2026-12-30T15:50:26.728004+00:00",
   "market_date": "2026-12-29",
   "health": {
     "status": "PARTIAL",
     "expected_market_date": "2026-12-29",
     "tracked": 318,
-    "verified_prices": 316,
-    "fresh_history": 316,
+    "verified_prices": 317,
+    "fresh_history": 318,
     "unverified_tickers": [
-      "ISATR",
-      "ONCSM"
+      "ISATR"
     ],
-    "stale_history_tickers": [
-      "ISATR",
-      "ONCSM"
-    ],
+    "stale_history_tickers": [],
     "history_refresh_status": "PARTIAL",
     "financial_refresh_status": "PARTIAL",
     "capital_refresh_status": "PARTIAL",

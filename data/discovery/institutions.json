@@ -1,20 +1,20 @@
 {
-  "retrieved_at": "2026-12-02T02:46:31.969735+00:00",
+  "retrieved_at": "2027-01-01T15:02:38.581509+00:00",
   "sources": {
     "spk_brokers": {
       "status": "DEGRADED",
       "count": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='ws.spk.gov.tr', port=443): Max retries exceeded with url: /AKBankaFaaliyet/api/AraciKurumListe (Caused by ConnectTimeoutError(<HTTPSConnection(host='ws.spk.gov.tr', port=443) at 0x7150ae7eacc0>, 'Connection to ws.spk.gov.tr timed out. (connect timeout=15)'))"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='ws.spk.gov.tr', port=443): Max retries exceeded with url: /AKBankaFaaliyet/api/AraciKurumListe (Caused by ConnectTimeoutError(<HTTPSConnection(host='ws.spk.gov.tr', port=443) at 0x7fee962970e0>, 'Connection to ws.spk.gov.tr timed out. (connect timeout=15)'))"
     },
     "spk_banks": {
       "status": "DEGRADED",
       "count": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='ws.spk.gov.tr', port=443): Max retries exceeded with url: /AKBankaFaaliyet/api/BankaListe (Caused by ConnectTimeoutError(<HTTPSConnection(host='ws.spk.gov.tr', port=443) at 0x7150ae6ac950>, 'Connection to ws.spk.gov.tr timed out. (connect timeout=15)'))"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='ws.spk.gov.tr', port=443): Max retries exceeded with url: /AKBankaFaaliyet/api/BankaListe (Caused by ConnectTimeoutError(<HTTPSConnection(host='ws.spk.gov.tr', port=443) at 0x7fee96d355e0>, 'Connection to ws.spk.gov.tr timed out. (connect timeout=15)'))"
     },
     "tspb_members": {
       "status": "ACTIVE",
-      "count": 722,
-      "workbook_url": "https://tspb.org.tr/wp-content/uploads/2026/11/TSPB_Uye_Bilgileri-5.xlsx",
+      "count": 728,
+      "workbook_url": "https://tspb.org.tr/wp-content/uploads/2026/12/TSPB_Uye_Bilgileri-3.xlsx",
       "error": null
     }
   },
@@ -75,15 +75,15 @@
       "Unnamed: 4": null,
       "Unnamed: 5": null,
       "Unnamed: 6": null,
-      "Unnamed: 7": 306,
-      "Unnamed: 8": 71,
-      "Unnamed: 9": 57,
-      "Unnamed: 10": 93,
-      "Unnamed: 11": 72,
-      "Unnamed: 12": 13,
+      "Unnamed: 7": 309,
+      "Unnamed: 8": 72,
+      "Unnamed: 9": 56,
+      "Unnamed: 10": 94,
+      "Unnamed: 11": 73,
+      "Unnamed: 12": 14,
       "Unnamed: 13": 9,
       "Unnamed: 14": 9,
-      "Unnamed: 15": 54,
+      "Unnamed: 15": 55,
       "Unnamed: 16": null,
       "Unnamed: 17": null,
       "Unnamed: 18": null,
@@ -1167,8 +1167,8 @@
       "Unnamed: 15": "*",
       "Unnamed: 16": "*",
       "Unnamed: 17": null,
-      "Unnamed: 18": "Faal",
-      "Unnamed: 19": null,
+      "Unnamed: 18": "Geçici Durdurma",
+      "Unnamed: 19": "04.12.2026",
       "_sheet": "Uyelerv1.1 TR"
     },
     {
@@ -1335,6 +1335,29 @@
     {
       "Kısayollar": 50,
       "Unnamed: 1": "AK",
+      "Unnamed: 2": "PARİBU YATIRIM MENKUL DEĞERLER A.Ş.",
+      "Unnamed: 3": "Huzur Mah. Maslak Ayazağa Cad. Uniq İstanbul Sitesi No:4B-28 Sarıyer / İSTANBUL",
+      "Unnamed: 4": "850-303 60 00",
+      "Unnamed: 5": null,
+      "Unnamed: 6": "www.paribu.com",
+      "Unnamed: 7": "GENİŞ YETKİLİ",
+      "Unnamed: 8": null,
+      "Unnamed: 9": "*",
+      "Unnamed: 10": "*",
+      "Unnamed: 11": "*",
+      "Unnamed: 12": null,
+      "Unnamed: 13": null,
+      "Unnamed: 14": null,
+      "Unnamed: 15": null,
+      "Unnamed: 16": "*",
+      "Unnamed: 17": null,
+      "Unnamed: 18": "Faal",
+      "Unnamed: 19": null,
+      "_sheet": "Uyelerv1.1 TR"
+    },
+    {
+      "Kısayollar": 51,
+      "Unnamed: 1": "AK",
       "Unnamed: 2": "PAY MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Vefa Bayırı Sokak İş Bankası Blk. C Blok D:4 Esentepe / İSTANBUL",
       "Unnamed: 4": "212-275 17 08",
@@ -1356,7 +1379,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 51,
+      "Kısayollar": 52,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "PHİLLİPCAPİTAL MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Harman 1 Sok. No:7-9 Nida Kule Levent İş Merkezi K:3 ve K:12 34394 Şişli / İSTANBUL",
@@ -1379,7 +1402,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 52,
+      "Kısayollar": 53,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "PİRAMİT MENKUL KIYMETLER A.Ş.",
       "Unnamed: 3": "Gümüşsuyu Mah. İnönü Cad.No:53 Işık Apt.Kat:5 D:9-10 Beyoğlu-Taksim / İSTANBUL",
@@ -1402,7 +1425,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 53,
+      "Kısayollar": 54,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "PRİM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Levent Cad. No:3 1. Levent / İSTANBUL",
@@ -1425,7 +1448,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 54,
+      "Kısayollar": 55,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "PUSULA YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Kısıklı Mah. Seher Yeli Sok. Dış Kapı No:4 İç Kapı No:2 Üsküdar / İSTANBUL",
@@ -1448,7 +1471,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 55,
+      "Kısayollar": 56,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "QNB YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Kristal Kule Binası No:215 Kat:6-7 34394 Şişli / İSTANBUL",
@@ -1471,7 +1494,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 56,
+      "Kısayollar": 57,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "STRATEJİ MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Maya Akar Center No:100-102 Kat:26  Şişli / İSTANBUL",
@@ -1494,7 +1517,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 57,
+      "Kısayollar": 58,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No:171 Metrocity Binası A Blok K:4-5 34330 Levent / İSTANBUL",
@@ -1517,7 +1540,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 58,
+      "Kısayollar": 59,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Nispetiye Cad. Akmerkez B-3 Blok K:9 Etiler / İSTANBUL",
@@ -1540,7 +1563,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 59,
+      "Kısayollar": 60,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "TEB YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "TEB Kampüs D Blok Saray Mah. Sokullu Cad. No:7B 34768 Ümraniye / İSTANBUL",
@@ -1563,7 +1586,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 60,
+      "Kısayollar": 61,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "TFG İSTANBUL MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Reşitpaşa Mah. Eski Büyükdere Cad. No: 2/4 34398 Sarıyer / İSTANBUL",
@@ -1581,12 +1604,12 @@
       "Unnamed: 15": null,
       "Unnamed: 16": null,
       "Unnamed: 17": null,
-      "Unnamed: 18": "Faal",
-      "Unnamed: 19": null,
+      "Unnamed: 18": "Geçici Durdurma",
+      "Unnamed: 19": "08.12.2026",
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 61,
+      "Kısayollar": 62,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "TRIVE YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Maslak Mah. Maslak Meydan Sok. Beybi Giz Plaza A Blok No:1 İç Kapı No:55 Sarıyer / İSTANBUL",
@@ -1609,7 +1632,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 62,
+      "Kısayollar": 63,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "TURKİSH MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Halaskargazi Mah. Valikonağı Cad. No:1/A 34371 Şişli / İSTANBUL",
@@ -1632,7 +1655,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 63,
+      "Kısayollar": 64,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "ÜNLÜ MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Ahi Evran Cad. Polaris Plaza B Blok K:1 No:1 Maslak / İSTANBUL",
@@ -1655,7 +1678,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 64,
+      "Kısayollar": 65,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Ebulula Cad. Park Maya Sitesi F2 A Blok Levent / İSTANBUL",
@@ -1678,7 +1701,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 65,
+      "Kısayollar": 66,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "VENBEY YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Maya Akar Center No:102 Kat:12/49 34394 Şişli / İSTANBUL",
@@ -1701,7 +1724,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 66,
+      "Kısayollar": 67,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "YAPI KREDİ YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Levent Mah. Cömert Sk. No:1A A Blok, D:21-22-23-24-25-27 Beşiktaş / İSTANBUL",
@@ -1724,7 +1747,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 67,
+      "Kısayollar": 68,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "YATIRIM FİNANSMAN MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Ömer Avni Mah. Meclis Mebusan Cad. No:81 Kat:1 34427 Fındıklı Beyoğlu / İSTANBUL",
@@ -1747,7 +1770,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 68,
+      "Kısayollar": 69,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "ZİRAAT YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. B Blok No:44B İç kapı No:15 34760 Ümraniye / İSTANBUL",
@@ -1816,7 +1839,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 69,
+      "Kısayollar": 70,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "J.P. MORGAN MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Kanyon Apt. No: 185/8 34394 Şişli / İSTANBUL",
@@ -1839,7 +1862,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 70,
+      "Kısayollar": 71,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "K MENKUL KIYMETLER A.Ş.",
       "Unnamed: 3": "Haseki Sultan Mah. Turgut Özal Millet Cad. No:21/1 D:10 Fatih / İSTANBUL",
@@ -1862,7 +1885,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 71,
+      "Kısayollar": 72,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "RAYMOND JAMES YATIRIM MENKUL KIYMETLER A.Ş.",
       "Unnamed: 3": "Regus İstanbul Beybi Giz Plaza Ayazağa Mah. Meydan Sok. No:1 K:27 D:2701 Maslak 34398 Şişli / İSTANBUL",
@@ -1977,7 +2000,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 72,
+      "Kısayollar": 73,
       "Unnamed: 1": "B",
       "Unnamed: 2": "AKBANK T.A.Ş.",
       "Unnamed: 3": "Sabancı Center 4. Levent Beşiktaş / İSTANBUL",
@@ -2000,7 +2023,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 73,
+      "Kısayollar": 74,
       "Unnamed: 1": "B",
       "Unnamed: 2": "AKTİF YATIRIM BANKASI A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Kore Şehitleri Cad. Aktif Bank Genel Müdürlük Apt. No. 8/1 34394 Şişli / İSTANBUL",
@@ -2023,7 +2046,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 74,
+      "Kısayollar": 75,
       "Unnamed: 1": "B",
       "Unnamed: 2": "ALBARAKA TÜRK KATILIM BANKASI A.Ş.",
       "Unnamed: 3": "Saray Mahallesi Dr. Adnan Büyükdeniz Caddesi No:6 (Bereket Camii Karşısı) 34768 Ümraniye / İSTANBUL",
@@ -2046,7 +2069,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 75,
+      "Kısayollar": 76,
       "Unnamed: 1": "B",
       "Unnamed: 2": "ALTERNATİFBANK A.Ş.",
       "Unnamed: 3": "Ayazağa Mah. Azerbaycan Cad. 2D Blok No: 3M/1 34485 Sarıyer / İSTANBUL",
@@ -2069,7 +2092,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 76,
+      "Kısayollar": 77,
       "Unnamed: 1": "B",
       "Unnamed: 2": "ANADOLUBANK A.Ş.",
       "Unnamed: 3": "Saray Mahallesi Toya Sokak No:3 Ümraniye / İSTANBUL",
@@ -2092,7 +2115,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 77,
+      "Kısayollar": 78,
       "Unnamed: 1": "B",
       "Unnamed: 2": "AYTEMİZ YATIRIM BANKASI A.Ş.",
       "Unnamed: 3": "Yamanevler Mah. Ahmet Tevfik İleri Cad. No:22-26A 34768 Ümraniye / İSTANBUL",
@@ -2115,7 +2138,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 78,
+      "Kısayollar": 79,
       "Unnamed: 1": "B",
       "Unnamed: 2": "BANK OF AMERICA YATIRIM BANK A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No:185 Kanyon Ofis Kat:11 34394 Levent / İSTANBUL",
@@ -2138,7 +2161,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 79,
+      "Kısayollar": 80,
       "Unnamed: 1": "B",
       "Unnamed: 2": "BANKPOZİTİF KREDİ VE KALKINMA BANKASI A.Ş.",
       "Unnamed: 3": "Kuştepe Mah. Mecidiyeköy Yolu Cad. V Plaza No.14 İç Kapı No:7 34805 Şişli / İSTANBUL",
@@ -2161,7 +2184,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 80,
+      "Kısayollar": 81,
       "Unnamed: 1": "B",
       "Unnamed: 2": "BURGAN BANK A.Ş.",
       "Unnamed: 3": "Maslak Mah. Eski Büyükdere Cad. No:13 34485 Sarıyer / İSTANBUL",
@@ -2184,7 +2207,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 81,
+      "Kısayollar": 82,
       "Unnamed: 1": "B",
       "Unnamed: 2": "CITIBANK A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Tekfen Tower No:209 Kat:3 4. Levent 34394 Şişli / İSTANBUL",
@@ -2207,7 +2230,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 82,
+      "Kısayollar": 83,
       "Unnamed: 1": "B",
       "Unnamed: 2": "D YATIRIM BANKASI A.Ş.",
       "Unnamed: 3": "Kuştepe Mah. Mecidiyeköy Yolu Caddesi Trump Tower Apt No:12/32 34387 Şişli / İstanbul",
@@ -2230,7 +2253,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 83,
+      "Kısayollar": 84,
       "Unnamed: 1": "B",
       "Unnamed: 2": "DENİZBANK A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No:106 Esentepe Şişli / İSTANBUL",
@@ -2253,7 +2276,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 84,
+      "Kısayollar": 85,
       "Unnamed: 1": "B",
       "Unnamed: 2": "DESTEK YATIRIM BANKASI A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Ferko Signature No:175 Kat:26 34394 Şişli / İSTANBUL",
@@ -2276,7 +2299,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 85,
+      "Kısayollar": 86,
       "Unnamed: 1": "B",
       "Unnamed: 2": "DEUTSCHE BANK A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Ferko Signature No:175 34394 Şişli / İSTANBUL",
@@ -2299,7 +2322,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 86,
+      "Kısayollar": 87,
       "Unnamed: 1": "B",
       "Unnamed: 2": "DİLER YATIRIM BANKASI A.Ş.",
       "Unnamed: 3": "Eski Büyükdere Cad. No:1 Maslak No/1 Plaza Kat:3 34485 Maslak / İSTANBUL",
@@ -2322,7 +2345,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 87,
+      "Kısayollar": 88,
       "Unnamed: 1": "B",
       "Unnamed: 2": "DÜNYA KATILIM BANKASI A.Ş.",
       "Unnamed: 3": "Yamanevler Mahallesi Ahmet Tevfik İleri Caddesi No:22-26 İç Kapı No:61 Ümraniye / İSTANBUL",
@@ -2345,7 +2368,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 88,
+      "Kısayollar": 89,
       "Unnamed: 1": "B",
       "Unnamed: 2": "ENPARA BANK A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Kristal Kule Batı B Blok No: 215 Şişli / İSTANBUL",
@@ -2368,7 +2391,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 89,
+      "Kısayollar": 90,
       "Unnamed: 1": "B",
       "Unnamed: 2": "FİBABANKA A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. No:129 34394 Şişli / İSTANBUL",
@@ -2391,7 +2414,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 90,
+      "Kısayollar": 91,
       "Unnamed: 1": "B",
       "Unnamed: 2": "FREEDOM BANK A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Ali Kaya Sok. Pol Center A Blok No:1A/53 Şişli / İSTANBUL",
@@ -2401,29 +2424,6 @@
       "Unnamed: 7": null,
       "Unnamed: 8": null,
       "Unnamed: 9": "*",
-      "Unnamed: 10": "*",
-      "Unnamed: 11": "*",
-      "Unnamed: 12": null,
-      "Unnamed: 13": null,
-      "Unnamed: 14": null,
-      "Unnamed: 15": null,
-      "Unnamed: 16": "*",
-      "Unnamed: 17": null,
-      "Unnamed: 18": "Faal",
-      "Unnamed: 19": null,
-      "_sheet": "Uyelerv1.1 TR"
-    },
-    {
-      "Kısayollar": 91,
-      "Unnamed: 1": "B",
-      "Unnamed: 2": "GOLDEN GLOBAL YATIRIM BANKASI A.Ş.",
-      "Unnamed: 3": "Esentepe Mh. Büyükdere Cd. No:127 B/17 Şişli / İSTANBUL",
-      "Unnamed: 4": "212-215 26 41",
-      "Unnamed: 5": "212-215 26 44",
-      "Unnamed: 6": "www.goldenglobalbank.com.tr",
-      "Unnamed: 7": null,
-      "Unnamed: 8": null,
-      "Unnamed: 9": null,
       "Unnamed: 10": "*",
       "Unnamed: 11": "*",
       "Unnamed: 12": null,
@@ -3842,6 +3842,29 @@
     {
       "Kısayollar": 150,
       "Unnamed: 1": "GYO",
+      "Unnamed: 2": "BAKIRCI GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "Unnamed: 3": "Göztepe Mah. İstoç 3. Cadde E Plaza No:7 İç Kapı No:11 Bağcılar / İSTANBUL",
+      "Unnamed: 4": "212-417 71 72",
+      "Unnamed: 5": null,
+      "Unnamed: 6": "www.bakircigyo.com.tr",
+      "Unnamed: 7": null,
+      "Unnamed: 8": null,
+      "Unnamed: 9": null,
+      "Unnamed: 10": null,
+      "Unnamed: 11": null,
+      "Unnamed: 12": null,
+      "Unnamed: 13": null,
+      "Unnamed: 14": null,
+      "Unnamed: 15": null,
+      "Unnamed: 16": null,
+      "Unnamed: 17": "*",
+      "Unnamed: 18": null,
+      "Unnamed: 19": null,
+      "_sheet": "Uyelerv1.1 TR"
+    },
+    {
+      "Kısayollar": 151,
+      "Unnamed: 1": "GYO",
       "Unnamed: 2": "BAŞKENT DOĞALGAZ DAĞITIM GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kızılırmak Mah. Ufuk Üni. Cad. No:13/A-B Çukurambar / ANKARA",
       "Unnamed: 4": "312-584 04 29",
@@ -3863,7 +3886,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 151,
+      "Kısayollar": 152,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "BATI EGE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kayalar Mah. 6030 Sokak Sinpaş AquaCity F1 Blok No:3/13 İç Kapı No:19 Merkezefendi / DENİZLİ",
@@ -3886,7 +3909,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 152,
+      "Kısayollar": 153,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "DENİZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Büyükdere Caddesi No:141 Kat:22 Esentepe Şişli / İSTANBUL",
@@ -3909,7 +3932,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 153,
+      "Kısayollar": 154,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Doğuş Center Maslak, Maslak Mah. Ahi Evran Cad. No:4/7 34398 Maslak Şişli / İSTANBUL",
@@ -3932,7 +3955,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 154,
+      "Kısayollar": 155,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "EGEYAPI AVRUPA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Altunizade Mah. İnci Çıkmazı No:3 Kat:1 D:8 Altunizade Üsküdar / İSTANBUL",
@@ -3955,7 +3978,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 155,
+      "Kısayollar": 156,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Mor Sümbül Sok. No:7/2 B Plaza Batı Ataşehir / İSTANBUL ",
@@ -3978,7 +4001,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 156,
+      "Kısayollar": 157,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Necip Fazıl Mah. Hamza Yerlikaya Bulvarı No:10 Ümraniye / İSTANBUL",
@@ -4001,7 +4024,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 157,
+      "Kısayollar": 158,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "FUZUL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "İkitelli OSB Mah. Süleyman Demirel Bulvarı Demirciler San. Sitesi No: 4/1B Başakşehir / İSTANBUL",
@@ -4024,7 +4047,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 158,
+      "Kısayollar": 159,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "HALK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. İstanbul Finans Merkezi Halk Ofis Kuleleri B Blok No:28 İç Kapı No:51 Ümraniye / İSTANBUL",
@@ -4047,7 +4070,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 159,
+      "Kısayollar": 160,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kısıklı Mah. Hanım Seti Sok No:38 Üskdar / İSTANBUL",
@@ -4070,7 +4093,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 160,
+      "Kısayollar": 161,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "İŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "İş Kuleleri Kule 2 Kat:10-11 34330 Levent Beşiktaş / İSTANBUL",
@@ -4093,7 +4116,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 161,
+      "Kısayollar": 162,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Dikilitaş Mah. Yenidoğan Sok. Sinpaş Plaza No:36/1 34394 Beşiktaş / İSTANBUL",
@@ -4116,7 +4139,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 162,
+      "Kısayollar": 163,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Eski Büyükdere Cad. Emniyet Evleri Mah. No:1/1 Kat:7 34415 Kağıthane / İSTANBUL",
@@ -4139,7 +4162,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 163,
+      "Kısayollar": 164,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Levent Mah. Cömert Sok. Yapı Kredi Plaza Sitesi B Blok No:1B İç Kapı No:26 Beşiktaş / İSTANBUL",
@@ -4162,7 +4185,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 164,
+      "Kısayollar": 165,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "KÖRFEZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Büyükdere Cadddesi No:129/1 34394 Esentepe Şişli / İSTANBUL",
@@ -4185,7 +4208,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 165,
+      "Kısayollar": 166,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "KUZUGRUP GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Yenibosna Merkez Mah. 1. Asena Sok. No:25 Kuzu34 Plaza 34197 Bahçelievler / İSTANBUL",
@@ -4208,7 +4231,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 166,
+      "Kısayollar": 167,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "EGS Business Park Yeşilköy Dünya Ticaret Merkezi 34149 Bakırköy / İSTANBUL",
@@ -4231,7 +4254,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 167,
+      "Kısayollar": 168,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "MARTI GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "İnönü Cad. Dersan Han No.46/3 Gümüşsuyu Beyoğlu / İSTANBUL",
@@ -4254,7 +4277,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 168,
+      "Kısayollar": 169,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "İçerenköy Mah. Umut Sok. Quick Tower No:10-12 İç Kapı No:41 Ataşehir / İSTANBUL",
@@ -4277,7 +4300,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 169,
+      "Kısayollar": 170,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "MİSTRAL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Çınarlı Mah. Ankara Asfaltı Cad. No:15 / 202 Konak / İZMİR",
@@ -4300,7 +4323,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 170,
+      "Kısayollar": 171,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "NUROL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Maslak Mah. Büyükdere Cad. Nurol Plaza Sitesi No:255 İç Kapı No:103 34450 Sarıyer / İSTANBUL",
@@ -4323,7 +4346,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 171,
+      "Kısayollar": 172,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "ÖZAK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kazlıçeşme Mah. Kennedy Caddesi No:52 C/5 34020 Büyükyalı / İSTANBUL",
@@ -4346,7 +4369,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 172,
+      "Kısayollar": 173,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "ÖZDERİCİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Büyükdere Caddesi Yapı Kredi Plaza C Blok Kat:9 34330 Levent Beşiktaş / İSTANBUL",
@@ -4369,7 +4392,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 173,
+      "Kısayollar": 174,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "PANORA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Oran Mahallesi Kudüs Caddesi No:3/318 Çankaya / ANKARA",
@@ -4392,7 +4415,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 174,
+      "Kısayollar": 175,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "PASİFİK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kızılırmak Mah. Dumlupınar Bulvarı (Eskişehir Yolu) No:3 Next Level A Blok 1. Kat No:1 Söğütözü Çankaya / ANKARA",
@@ -4415,7 +4438,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 175,
+      "Kısayollar": 176,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "PEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Cumhuriyet Mah. Silahşör Cad. Yeniyol Sk. No:8/2-3 Bomonti Business Center Şişli / İSTANBUL",
@@ -4438,7 +4461,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 176,
+      "Kısayollar": 177,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "REYSAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Küçük Çamlıca Mahallesi Erkan Ocaklı Sok. No:11 Üsküdar / İSTANBUL",
@@ -4461,7 +4484,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 177,
+      "Kısayollar": 178,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "SAVUR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Hobyar Mah. Aşir Efendi Cad. İmar Han No:15/4 Fatih / İSTANBUL",
@@ -4484,7 +4507,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 178,
+      "Kısayollar": 179,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "SERVET GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Defterdar Mh. Otakçılar Cd. No:78 Flatofis İş Merkezi İç Kapı No:51 34050 Eyüpsultan / İSTANBUL",
@@ -4507,7 +4530,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 179,
+      "Kısayollar": 180,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "SİNPAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Sinpaş Plaza, Dikilitaş Mahallesi, Yenidoğan Sok. No.36 34349 Balmumcu Beşiktaş / İSTANBUL",
@@ -4530,7 +4553,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 180,
+      "Kısayollar": 181,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "SUR TATİL EVLERİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Burhaniye Mah. Burhaniye Abdullahağa Cad. Suryapı Blok No:21 İç Kapı No:1 Üsküdar / İSTANBUL",
@@ -4553,7 +4576,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 181,
+      "Kısayollar": 182,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "ŞEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Metrocity No:171A İç Kapı No:176 Şişli / İSTANBUL",
@@ -4576,7 +4599,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 182,
+      "Kısayollar": 183,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "TORUNLAR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Rüzgarlıbahçe Mahallesi Özalp Çıkmazı No:4 34805 Beykoz / İSTANBUL",
@@ -4599,7 +4622,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 183,
+      "Kısayollar": 184,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "TREND GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Gürsel Mah. İmrahor Cad. Kağıthane Polat Ofis No:23 A Blok Kat:4 34400 Kağıthane / İSTANBUL",
@@ -4622,7 +4645,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 184,
+      "Kısayollar": 185,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "TSKB GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Ömer Avni Mah.Karun Çıkmazı Sok. No:2 34427 Fındıklı Beyoğlu / İSTANBUL",
@@ -4645,7 +4668,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 185,
+      "Kısayollar": 186,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "VAKIF GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Şerifali Mah. Bayraktar Bulvarı Nutuk Sok. No:4 Ümraniye / İSTANBUL",
@@ -4668,7 +4691,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 186,
+      "Kısayollar": 187,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "VERA KONSEPT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kızılırmak Mah. Dumlupınar Bulvarı A No: 9A İç Kapı No:460 Çankaya / ANKARA",
@@ -4691,7 +4714,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 187,
+      "Kısayollar": 188,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "YENİ GİMAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Mevlana Bulvarı Ankamall AVM Kat:3 No:2/A Kapı No:3002 Akköprü 06330 Yenimahalle / ANKARA ",
@@ -4714,7 +4737,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 188,
+      "Kısayollar": 189,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "YEŞİL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Yılanlı Ayazma Yolu No:15 Yeşil Plaza K:18 34020 Cevizlibağ / İSTANBUL",
@@ -4737,7 +4760,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 189,
+      "Kısayollar": 190,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "Z GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kızılırmak Mah. 1443 Cad. No:25 B D:210 Çankaya/ ANKARA",
@@ -4760,7 +4783,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 190,
+      "Kısayollar": 191,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "ZERAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Küçükbakkalköy Mah. Şenlik Sok. No:3/1 Ataşehir / İSTANBUL",
@@ -4783,7 +4806,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 191,
+      "Kısayollar": 192,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "ZİRAAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. B Blok No:44/B İç Kapı No:12 Ümraniye / İSTANBUL",
@@ -4806,7 +4829,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 192,
+      "Kısayollar": 193,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "ATLAS MENKUL KIYMETLER YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Metrocity A Blok No:171 K:17 34330 1. Levent Şişli / İSTANBUL",
@@ -4829,7 +4852,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 193,
+      "Kısayollar": 194,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Ceyhun Atıf Kansu Caddesi No:66 Kat:2 Balgat / ANKARA",
@@ -4852,7 +4875,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 194,
+      "Kısayollar": 195,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "EURO KAPİTAL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Ceyhun Atıf Kansu Caddesi No:66 Kat:2 Balgat / ANKARA",
@@ -4875,7 +4898,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 195,
+      "Kısayollar": 196,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "EURO TREND YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Ceyhun Atıf Kansu Caddesi No:66 Kat:2 Balgat / ANKARA",
@@ -4898,7 +4921,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 196,
+      "Kısayollar": 197,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "GARANTİ YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Maslak Mah. Atatürk Oto Sanayi 55. Sokak 42 Maslak No:2 A Blok D:270 34485  Sarıyer / İSTANBUL",
@@ -4921,7 +4944,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 197,
+      "Kısayollar": 198,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "İŞ YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "İş Kuleleri Kule-1 Kat:5 Levent Şişli / İSTANBUL",
@@ -4944,7 +4967,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 198,
+      "Kısayollar": 199,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "METRO YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No:171 Metrocity A Blok Kat:17 1. Levent / İSTANBUL",
@@ -4967,7 +4990,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 199,
+      "Kısayollar": 200,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "OYAK YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Ayazağa Mah. Kemerburgaz Cad. Vadi İstanbul Park Sitesi 7B Blok Apt. No:7C/86 Merkez Sarıyer / İSTANBUL",
@@ -4990,7 +5013,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 200,
+      "Kısayollar": 201,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "İnkılap Mah. Dr. Adnan Büyükdeniz Cad. No:7A İç Kapı No:21 Ümraniye / İSTANBUL ",
@@ -5082,7 +5105,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 201,
+      "Kısayollar": 202,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "24 GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ziya Gökalp Mah. Süleyman Demirel Bulvarı Mall of İstanbul Ofis Bloğu K:13 D:108 Başakşehir / İSTANBUL",
@@ -5105,7 +5128,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 202,
+      "Kısayollar": 203,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "A1 CAPİTAL PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Levent Plaza No:173 İç Kapı No:16 Şişli / İSTANBUL",
@@ -5128,7 +5151,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 203,
+      "Kısayollar": 204,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AHLATCI PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Merkez Mah. Meserburnu Cad. No:25 İç Kapı No:1 Sarıyer / İSTANBUL",
@@ -5151,7 +5174,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 204,
+      "Kısayollar": 205,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AK PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Konaklar Mah. Selvili Sok. Sabancı Center Kule 2 Kat:12 34330 4.Levent Beşiktaş / İSTANBUL",
@@ -5174,7 +5197,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 205,
+      "Kısayollar": 206,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AKASYA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mah. Cömert Sok. Yapı Kredi Plaza Sitesi B Blok No:1B İç Kapı No:29 Beşiktaş / İSTANBUL",
@@ -5197,7 +5220,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 206,
+      "Kısayollar": 207,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AKFEN GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Koza Sok. No:22/1 06700 Gaziosmanpaşa / ANKARA",
@@ -5220,7 +5243,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 207,
+      "Kısayollar": 208,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AKTİF PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Kore Şehitleri Cad. No:8/1 Kat:5 Esentepe 34394 Şişli / İSTANBUL",
@@ -5243,7 +5266,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 208,
+      "Kısayollar": 209,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ALBARAKA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Saray Mahallesi Dr. Adnan Büyükdeniz Caddesi No:6 Kat:10 34768 Ümraniye / İSTANBUL",
@@ -5266,7 +5289,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 209,
+      "Kısayollar": 210,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ALKİMA GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mahallesi Cömert Sok. Yapıkredi Plaza B Blok No:1/B-30 Beşiktaş / İSTANBUL",
@@ -5289,7 +5312,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 210,
+      "Kısayollar": 211,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ALLBATROSS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Mansuroğlu Mah. Ankara Cad. No:81 İç Kapı No:021 Bayraklı / İZMİR",
@@ -5312,7 +5335,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 211,
+      "Kısayollar": 212,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ANATOLIA GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Maslak Mah. Taşyoncası Sok. Maslak 1453 Sitesi T4 Blok No:1U İç Kapı No:B224 34398 Sarıyer / İSTANBUL",
@@ -5335,7 +5358,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 212,
+      "Kısayollar": 213,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ARGEUS GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Halk Cad. Zecorner Plaza No:1 İç Kapı No:3 34746 Ataşehir / İSTANBUL",
@@ -5358,7 +5381,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 213,
+      "Kısayollar": 214,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ARZ GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Başak Cengiz Sok. Varyap Meridien Sitesi V6 Blok No: 1F Ataşehir / İSTANBUL",
@@ -5381,7 +5404,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 214,
+      "Kısayollar": 215,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ASREM GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Orta Mah. Ordu Sok. A Blok No: 23A İç Kapı No:48 Kartal / İSTANBUL",
@@ -5404,7 +5427,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 215,
+      "Kısayollar": 216,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ASTRA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Astoria Kuleleri No:127 A Blok Kat:11 34394 Esentepe Şişli / İSTANBUL",
@@ -5427,7 +5450,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 216,
+      "Kısayollar": 217,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ATA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Emirhan Cad. No:109 K:11 Atakule 34349 Beşiktaş / İSTANBUL",
@@ -5450,7 +5473,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 217,
+      "Kısayollar": 218,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ATLAS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Haberler Sok. Aynus Holding Blok No:10 İç Kapı No:3 Şişli / İSTANBUL",
@@ -5473,7 +5496,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 218,
+      "Kısayollar": 219,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AURA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Levent Loft Binası No:201 Kat:8 Daire:130 34394 Levent / İSTANBUL",
@@ -5496,7 +5519,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 219,
+      "Kısayollar": 220,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AZİMUT PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Kempinski Residences Astoria B Kule No:127 Kat:9 No:29-30-31-32 Esentepe Şişli / İSTANBUL",
@@ -5519,7 +5542,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 220,
+      "Kısayollar": 221,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "BEYLERBEYİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Saray Mah. Dr. Adnan Büyükdeniz Cad. Cessas Plaza No:4/2 34768 Ümraniye / İSTANBUL",
@@ -5542,7 +5565,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 221,
+      "Kısayollar": 222,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "BTCTURK PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Kültür Mah. Nisbetiye Cad. Akmerkez B3 Blok No:56 İç Kapı No:23 Beşiktaş / İSTANBUL",
@@ -5565,7 +5588,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 222,
+      "Kısayollar": 223,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "BULLS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No 173 1. Levent Plaza B Blok Kat:4 Levent Şişli / İSTANBUL",
@@ -5588,7 +5611,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 223,
+      "Kısayollar": 224,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "BÜYÜKDEMİR PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Hocapaşa Mah. Dervişler Sok. Ahmet Büyükdemir İş Merkezi No:4A Sirkeci Fatih / İSTANBUL",
@@ -5611,7 +5634,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 224,
+      "Kısayollar": 225,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "BV PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Finanskent Mah.Finans Cad. Sarphan Finans Park Sitesi B Blok No:5BA Ümraniye /İSTANBUL",
@@ -5634,7 +5657,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 225,
+      "Kısayollar": 226,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "DENİZ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Şemsir İş Merkezi No : 108 / B Kat:8 34394 Esentepe / İSTANBUL",
@@ -5657,7 +5680,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 226,
+      "Kısayollar": 227,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "DESTEK PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Tekfen Tower No:209 İç Kapı No:26 Şişli / İSTANBUL",
@@ -5680,7 +5703,30 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 227,
+      "Kısayollar": 228,
+      "Unnamed: 1": "PYŞ",
+      "Unnamed: 2": "DK PORTFÖY YÖNETİMİ A.Ş.",
+      "Unnamed: 3": "Yamanevler Mah. Ahmet Tevfik İleri Cad. 4B Plaza No:22-26 İç Kapı No:63 34768 Ümraniye / İSTANBUL",
+      "Unnamed: 4": "212-444 31 66",
+      "Unnamed: 5": null,
+      "Unnamed: 6": "www.dkportfoy.com.tr",
+      "Unnamed: 7": null,
+      "Unnamed: 8": null,
+      "Unnamed: 9": "*",
+      "Unnamed: 10": "*",
+      "Unnamed: 11": null,
+      "Unnamed: 12": null,
+      "Unnamed: 13": null,
+      "Unnamed: 14": null,
+      "Unnamed: 15": null,
+      "Unnamed: 16": null,
+      "Unnamed: 17": null,
+      "Unnamed: 18": null,
+      "Unnamed: 19": null,
+      "_sheet": "Uyelerv1.1 TR"
+    },
+    {
+      "Kısayollar": 229,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ED CAPİTAL PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Muhsin Yazıcıoğlu Cad. No:61/223 Çankaya / ANKARA",
@@ -5703,7 +5749,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 228,
+      "Kısayollar": 230,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "EMAA BLUE PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Ferko Signature No:175/8 Şişli / İSTANBUL",
@@ -5726,7 +5772,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 229,
+      "Kısayollar": 231,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "EMLAK KATILIM PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Begonya Sok. Nida Kule Ataşehir Kuzey Bina No:3 İç Kapı No:170 Ataşehir / İSTANBUL ",
@@ -5749,7 +5795,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 230,
+      "Kısayollar": 232,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ERA CAPİTAL GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Yeşilköy Mah. Atatürk Cad. Dünya Ticaret Merkezi No:10/1 İç Kapı No:267 Bakırköy / İSTANBUL",
@@ -5772,7 +5818,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 231,
+      "Kısayollar": 233,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ESAS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esas Plaza Rüzgarlıbahçe Mah. Çam Pınarı Sok. No:8 34805 Kavacık Beykoz / İSTANBUL",
@@ -5795,7 +5841,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 232,
+      "Kısayollar": 234,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "FİBA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Fatih Sultan Mehmet Mah. Balkan Cad. No: 47 İç Kapı:6 Casper Plaza 34770 Ümraniye / İSTANBUL",
@@ -5818,7 +5864,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 233,
+      "Kısayollar": 235,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "FONMAP PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ayazağa Mah. Mimar Sinan Sk. Seba Office No:21D İç Kapı No:70 Sarıyer / İSTANBUL",
@@ -5841,7 +5887,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 234,
+      "Kısayollar": 236,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "FT GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Merkez Mah. Akar Caddesi İ Tower Bomonti No:3/90 Şişli / İSTANBUL",
@@ -5864,7 +5910,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 235,
+      "Kısayollar": 237,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "GARANTİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Nisbetiye Mahallesi Barbaros Bulvarı Çiftçi Towers Kule:1 Kat:4 No:96/253 34340 Beşiktaş / İSTANBUL",
@@ -5887,7 +5933,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 236,
+      "Kısayollar": 238,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "GLOBAL MD PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Ihlamur Bul. No:3 İç Kapı No:89 Ataşehir / İSTANBUL",
@@ -5910,10 +5956,10 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 237,
+      "Kısayollar": 239,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "GOLDEN GLOBAL PORTFÖY YÖNETİMİ A.Ş.",
-      "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. No:127 A Blok Kat:7 D:21 Şişli / İSTANBUL",
+      "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Astoria No:127B İç Kapı No:73 Şişli / İSTANBUL",
       "Unnamed: 4": "212-215 26 30",
       "Unnamed: 5": "212-215 26 09",
       "Unnamed: 6": "www.goldenglobalportfoy.com.tr",
@@ -5933,7 +5979,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 238,
+      "Kısayollar": 240,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "HAN VARLIK GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. Sarphan Finanspark A Blok No:272 Kat:10 Ümraniye / İSTANBUL",
@@ -5956,7 +6002,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 239,
+      "Kısayollar": 241,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "HAS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Müselles Sok. Onur İş Merkezi No:1 İç Kapı No:22 Esentepe Şişli / İSTANBUL",
@@ -5979,7 +6025,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 240,
+      "Kısayollar": 242,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "HEDEF PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Ihlamur Bulvarı No:3 İç Kapı No:217 Ataşehir / İSTANBUL",
@@ -6002,7 +6048,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 241,
+      "Kısayollar": 243,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "HSBC PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. No:128 34394 Şişli / İSTANBUL",
@@ -6025,7 +6071,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 242,
+      "Kısayollar": 244,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ICBC TURKEY PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Abdülhak Hamit Cad. No:25 34437 Beyoğlu / İSTANBUL",
@@ -6048,10 +6094,10 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 243,
+      "Kısayollar": 245,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "INVEO PORTFÖY YÖNETİMİ A.Ş.",
-      "Unnamed: 3": "Altayçeşme Mah. Çamlı Sok. Pasco Plaza No:21 Kat:10 İç Kapı No:39 Maltepe / İSTANBUL",
+      "Unnamed: 3": "Esentepe Mah. Kır Gülü Sok. Metrocity İş Merkezi D Blok No:4 İç Kapı No:29 Şişli / İSTANBUL",
       "Unnamed: 4": "212-987 20 01",
       "Unnamed: 5": "212-987 20 02",
       "Unnamed: 6": "www.inveoportfoy.com",
@@ -6071,7 +6117,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 244,
+      "Kısayollar": 246,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "İDEALİST GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Kısıklı Mah. Hanımseti Sok. Hektaş Plaza No:38A Üsküdar / İSTANBUL",
@@ -6094,7 +6140,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 245,
+      "Kısayollar": 247,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "İNCİR PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Cumhuriyet Mah. Yeni yol 1 Sok. Now Bomonti No:2 İç Kapı No:17 Şişli / İSTANBUL",
@@ -6117,7 +6163,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 246,
+      "Kısayollar": 248,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "İSRA GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Oruçreis Mah. Tekstilkent Cad. Koza Plaza B Blok Kat:34-35 No:12/A Esenler / İSTANBUL",
@@ -6140,7 +6186,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 247,
+      "Kısayollar": 249,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "İSTANBUL PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Dereboyu Cad. No:78 Kat:4 Toyota Plaza 34347 Ortaköy Beşiktaş / İSTANBUL",
@@ -6163,7 +6209,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 248,
+      "Kısayollar": 250,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "İŞ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "İş Kuleleri Kule 1 Kat:7 34330 4. Levent Şişli / İSTANBUL",
@@ -6186,7 +6232,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 249,
+      "Kısayollar": 251,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "KALKINMA GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "İnkılap Mah. Esnaf Cad. A Blok Nisan Plaza No:10 İç Kapı No:8 34768 Ümraniye / İSTANBUL",
@@ -6209,7 +6255,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 250,
+      "Kısayollar": 252,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "KARE PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Altunizade Mah. Kısıklı Cad. Sarkuysan-Ak İş Merkezi No:4/2 İç Kapı No: 10 34662 Üsküdar / İSTANBUL",
@@ -6232,7 +6278,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 251,
+      "Kısayollar": 253,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "KIZILAY GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Küçükbakkalköy Mah. Rüstemağa Sok. İnmak Plaza Blok No:2 İç Kapı No:4 Ataşehir / İSTANBUL",
@@ -6255,7 +6301,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 252,
+      "Kısayollar": 254,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "KİSBU GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mah. Sülün Sok. No:5/1 Beşiktaş / İSTANBUL",
@@ -6278,7 +6324,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 253,
+      "Kısayollar": 255,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "KUVEYT TÜRK PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. Finans Merkezi Sitesi No: 22 İç Kapı No:61 Ümraniye / İSTANBUL",
@@ -6301,7 +6347,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 254,
+      "Kısayollar": 256,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "LETVEN CAPITAL GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Burhaniye Mah. Yunus Emre Sk. A Blok No:2A İç Kapı No:8 Üsküdar / İSTANBUL",
@@ -6324,7 +6370,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 255,
+      "Kısayollar": 257,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "LOGOS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Maslak Mah. Sanatkarlar Sok. Eclipse Maslak Sitesi No:2C D:27 Sarıyer / İSTANBUL",
@@ -6347,7 +6393,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 256,
+      "Kısayollar": 258,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "MARMARA CAPİTAL PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Baltalimanı Mah. Baltalimanı Hisar Cad. No:14 İç Kapı No:3 34470 Sarıyer / İSTANBUL",
@@ -6370,7 +6416,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 257,
+      "Kısayollar": 259,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "MAXİS GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mah. Meltem Sok. No: 10/3 İş Kuleleri Kule 2 Kat:2 34330 Beşiktaş / İSTANBUL",
@@ -6393,7 +6439,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 258,
+      "Kısayollar": 260,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "MEKSA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Şehit Teğmen Ali Yılmaz Sokak Güven Sazak Plaza No:13 A Blok Kat:4 Kavacık Beykoz / İSTANBUL",
@@ -6416,7 +6462,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 259,
+      "Kısayollar": 261,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "METRO PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No:171 Metrocity A Blok Kat: 17 1. Levent Şişli / İSTANBUL",
@@ -6439,7 +6485,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 260,
+      "Kısayollar": 262,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "MT PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. No:191 K:3 No:5 Apa Giz Plaza 34330 Şişli / İSTANBUL",
@@ -6462,7 +6508,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 261,
+      "Kısayollar": 263,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "NATURA GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Ihlamur Bulvarı No:3 Upphill Towers B Blok İç Kapı No:89 Ataşehir / İSTANBUL",
@@ -6485,7 +6531,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 262,
+      "Kısayollar": 264,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "NEO PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mah. Gonca Sok. Emlak Bankası Pasajı No:22 İç Kapı No:40 Beşiktaş / İSTANBUL",
@@ -6508,7 +6554,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 263,
+      "Kısayollar": 265,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "NET VARLIK GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Altunizade Mah. Tophanelioğlu Cad. No:6/1 İç Kapı No:2 34662 Üsküdar / İSTANBUL",
@@ -6531,7 +6577,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 264,
+      "Kısayollar": 266,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "NUROL PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Maslak Mah. Büyükdere Cad. Nurol Plaza Sitesi No:255 İç Kapı No:1602 34398 Sarıyer / İSTANBUL",
@@ -6554,7 +6600,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 265,
+      "Kısayollar": 267,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "OMURGA GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Merkez Mah. Bağlar Cad. No: 14 Kağıthane Ofispark C/9 34406 Kağıthane / İSTANBUL",
@@ -6577,7 +6623,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 266,
+      "Kısayollar": 268,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ONE PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "İnkılap Mah. Dr. Adnan Büyükdeniz Cad. 2. Blok No:4 İç Kapı No:7 Ümraniye / İSTANBUL",
@@ -6600,7 +6646,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 267,
+      "Kısayollar": 269,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ORAGON GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ziya Gökalp Mah. Süleyman Demirel Bulvarı The Office Blok No:7/E İç Kapı No:171 Başakşehir / İSTANBUL",
@@ -6623,7 +6669,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 268,
+      "Kısayollar": 270,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "OSMANLI PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Maslak Mah. Büyükdere Cad. Nurol Plaza No:255 İç Kapı No:1202 34398 Sarıyer / İSTANBUL",
@@ -6646,7 +6692,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 269,
+      "Kısayollar": 271,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "OYAK PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ayazağa Mah. Kemerburgaz Cad. Vadi İstanbul Park Sitesi 7B Blok Apt. No:7C/86 Merkez Sarıyer / İSTANBUL",
@@ -6669,7 +6715,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 270,
+      "Kısayollar": 272,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "PARDUS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Levent Plaza No:173 İç Kapı No:17 Şişli / İSTANBUL",
@@ -6692,7 +6738,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 271,
+      "Kısayollar": 273,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "PERFORM PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "19 Mayıs Mah. Dr. İsmet Öztürk Sok. Elit Rezidans No:3/63 Şişli /  İSTANBUL",
@@ -6715,7 +6761,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 272,
+      "Kısayollar": 274,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "PHİLLİP PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Harman 1 Sok. Nida Kule Kat:3 Levent Şişli / İSTANBUL ",
@@ -6738,7 +6784,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 273,
+      "Kısayollar": 275,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "PİRAMİT PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ömer Avni Mah. İnönü Cad. Tümşah Han No:36 Kat:6 D:14 Beyoğlu / İSTANBUL",
@@ -6761,7 +6807,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 274,
+      "Kısayollar": 276,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "PRM CAPITAL GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Maslak Mah. AOS 55. Sok. No:2 42 Maslak Multiofis A Blok No:263 (A1113) sarıyer / İSTANBUL",
@@ -6784,7 +6830,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 275,
+      "Kısayollar": 277,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "PUSULA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Kısıklı Mah. Seher Yeli Sok. Termikel No:4 İç Kapı No:4 Üsküdar / İSTANBUL",
@@ -6807,7 +6853,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 276,
+      "Kısayollar": 278,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "QNB PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mahallesi Büyükdere Caddesi Kristal Kule Binası No:215 Kat:6 34394 Şişli / İSTANBUL",
@@ -6830,7 +6876,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 277,
+      "Kısayollar": 279,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "RE-PIE PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Uniq İstanbul, Huzur Mah. Maslak Ayazağa Cad. No: 4/C No:107 34485 Sarıyer / İSTANBUL",
@@ -6853,7 +6899,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 278,
+      "Kısayollar": 280,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ROTA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Ferko Signature Blok No:175 İç Kapı No:32 Esentepe Şişli / İSTANBUL",
@@ -6876,7 +6922,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 279,
+      "Kısayollar": 281,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "SPARTA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mah. Karanfil Sok. No:3 34330 Beşiktaş / İSTANBUL",
@@ -6899,7 +6945,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 280,
+      "Kısayollar": 282,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "STATECH PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Kültür Mah. Nispetiye Cad. Akmerkez B3 Kule Kat:8 Beşiktaş / İSTANBUL",
@@ -6922,7 +6968,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 281,
+      "Kısayollar": 283,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "STRATEJİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No:100-102 Maya Akar Center Kat:26 34394 Şişli / İSTANBUL",
@@ -6945,7 +6991,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 282,
+      "Kısayollar": 284,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "TACİRLER PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Akmerkez Nispetiye Caddesi B3 Blok Kat:9 Etiler / İSTANBUL",
@@ -6968,7 +7014,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 283,
+      "Kısayollar": 285,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "TEB PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Gayrettepe Mahallesi Yener Sokak No:1 34353 Beşiktaş / İSTANBUL",
@@ -6991,7 +7037,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 284,
+      "Kısayollar": 286,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "TERA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Maslak Mah. Eski Büyükdere Cad. Kapital Plaza No:17-19 İç Kapı No:6 Sarıyer / İSTANBUL",
@@ -7014,7 +7060,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 285,
+      "Kısayollar": 287,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "TRIVE PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Askerocağı Cad. No:6 Süzer Plaza 02. Kat No:73 Elmadağ Şişli / İSTANBUL",
@@ -7037,7 +7083,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 286,
+      "Kısayollar": 288,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "TUNA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "19 Mayıs Mah. Mercan Sok. No:4 34736 Kadıköy / İSTANBUL",
@@ -7060,7 +7106,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 287,
+      "Kısayollar": 289,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ÜNLÜ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ahi Evran Cad. Polaris Plaza B Blok No:21 K:1 No:1 34398 Maslak / İSTANBUL",
@@ -7083,7 +7129,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 288,
+      "Kısayollar": 290,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "V PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. Fınans Merkezı Sitesi No:30 İç Kapı No:18 Ümraniye/İSTANBUL",
@@ -7106,7 +7152,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 289,
+      "Kısayollar": 291,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "VAKIF KATILIM PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Atatürk Mah. Mektep Sok. No:2 İç Kapı No:5 Ümraniye / İSTANBUL",
@@ -7129,7 +7175,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 290,
+      "Kısayollar": 292,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "VEGA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ayazağa Mah. Mimar Sinan Sk. Seba Ofis  No:21D İç Kapı:69 34396 Sarıyer / İSTANBUL",
@@ -7152,7 +7198,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 291,
+      "Kısayollar": 293,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "WAM GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Teşvikiye Mah. Teşvikiye Cad. AVM Blok No:12 İç Kapı No:108 Şişli / İSTANBUL ",
@@ -7175,7 +7221,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 292,
+      "Kısayollar": 294,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "YAPI KREDİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mah. Cömert Sok. No: 1A/28 34330 Beşiktaş / İSTANBUL",
@@ -7198,7 +7244,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 293,
+      "Kısayollar": 295,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ZİRAAT PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. B Blok No:44B İç Kapı No:13 Ümraniye / İSTANBUL",
@@ -7290,7 +7336,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 294,
+      "Kısayollar": 296,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "ARDVENTURE KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Söğütözü Mah. Söğütözü Cad. No:2 Koç Kuleleri C Blok 17 Çankaya / ANKARA",
@@ -7313,7 +7359,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 295,
+      "Kısayollar": 297,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "BİRİKİM KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Yeşilköy Atatürk Cad. İDTM İş Blokları A1 Blok Kat No:7 Ofis No:267 34140 Bakırköy / İSTANBUL",
@@ -7336,7 +7382,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 296,
+      "Kısayollar": 298,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "ECOFOLIO KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Burhaniye Mah. Yunus Emre Sok. Litus İstanbul Ofis A Blok No:2/A K:2/9 Üsküdar / İSTANBUL",
@@ -7359,7 +7405,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 297,
+      "Kısayollar": 299,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "FONGOGO KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Cumhuriyet Cad. No:40/3 34367 Elmadağ / İSTANBUL",
@@ -7382,7 +7428,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 298,
+      "Kısayollar": 300,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "FONVENTURE KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Fatih Sultan Mehmet Mah. Şiir Sok. Relux Plaza No:10 K:14 34771 Ümraniye / İSTANBUL",
@@ -7405,7 +7451,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 299,
+      "Kısayollar": 301,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "FORTE KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Mustafa Kemal Mah. 2123.Cadde Cepa Sitesi Alışveriş Merkezi No:2/501 Çankaya / ANKARA",
@@ -7428,7 +7474,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 300,
+      "Kısayollar": 302,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "GİRİŞİM KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Bilişim Vadisi Muallimköy Mah. Deniz Cad.TGB 1.Etap B2 Blok Zemin Kat No:143/5 41400 Gebze / KOCAELİ",
@@ -7451,7 +7497,30 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 301,
+      "Kısayollar": 303,
+      "Unnamed: 1": "KFP",
+      "Unnamed: 2": "GLOBAL KİTLE FONLAMA PLATFORMU A.Ş.",
+      "Unnamed: 3": "Kızılırmak Mah. 1452. Sok. Next Level Loft Ofis No:6/A Çankaya / ANKARA",
+      "Unnamed: 4": "312-504 08 08",
+      "Unnamed: 5": null,
+      "Unnamed: 6": "www.fonbulucu.com",
+      "Unnamed: 7": null,
+      "Unnamed: 8": null,
+      "Unnamed: 9": null,
+      "Unnamed: 10": null,
+      "Unnamed: 11": null,
+      "Unnamed: 12": null,
+      "Unnamed: 13": null,
+      "Unnamed: 14": null,
+      "Unnamed: 15": null,
+      "Unnamed: 16": null,
+      "Unnamed: 17": null,
+      "Unnamed: 18": null,
+      "Unnamed: 19": null,
+      "_sheet": "Uyelerv1.1 TR"
+    },
+    {
+      "Kısayollar": 304,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "MAG KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Ahi Evran Cad. 42 Maslak Ofis 3 Kat:1 İç Kapı No:1 34485 Sarıyer / İSTANBUL ",
@@ -7474,7 +7543,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 302,
+      "Kısayollar": 305,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "NAR KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Çifte Havuzlar Mah. Eski Londra Asfaltı Cad. Kuluçka Mrk. A1 Blok No:151/1C İç Kapı No:B35 Esenler / İSTANBUL",
@@ -7497,7 +7566,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 303,
+      "Kısayollar": 306,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "STARTUPCENTRUM KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Beşyol Mah. İnönü Cad. No:38 D Blok İç Kapı No:1 34295 Küçükçekmece / İSTANBUL",
@@ -7520,7 +7589,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 304,
+      "Kısayollar": 307,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "STARTUPFON KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Acıbadem Mah. Çeçen Sok. Akasya Kent Etabı A1 Kule D:95 Üsküdar / İSTANBUL",
@@ -7543,7 +7612,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 305,
+      "Kısayollar": 308,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "TOHUM KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Altunizade Mah. Ord. Prof. Fahrettin Kerim Gökay Cad. No:35/1 Üsküdar / İSTANBUL",
@@ -7566,7 +7635,7 @@
       "_sheet": "Uyelerv1.1 TR"
     },
     {
-      "Kısayollar": 306,
+      "Kısayollar": 309,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "TRİNKFON KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Üniversiteler Mah. 1597. Cad. No:3/127 Bilkent Center Çankaya / ANKARA",
@@ -8378,15 +8447,15 @@
       "Unnamed: 4": null,
       "Unnamed: 5": null,
       "Unnamed: 6": null,
-      "Unnamed: 7": 306,
-      "Unnamed: 8": 71,
-      "Unnamed: 9": 57,
-      "Unnamed: 10": 93,
-      "Unnamed: 11": 72,
-      "Unnamed: 12": 13,
+      "Unnamed: 7": 309,
+      "Unnamed: 8": 72,
+      "Unnamed: 9": 56,
+      "Unnamed: 10": 94,
+      "Unnamed: 11": 73,
+      "Unnamed: 12": 14,
       "Unnamed: 13": 9,
       "Unnamed: 14": 9,
-      "Unnamed: 15": 54,
+      "Unnamed: 15": 55,
       "Unnamed: 16": null,
       "Unnamed: 17": null,
       "Unnamed: 18": null,
@@ -9470,8 +9539,8 @@
       "Unnamed: 15": "*",
       "Unnamed: 16": "*",
       "Unnamed: 17": null,
-      "Unnamed: 18": "Active",
-      "Unnamed: 19": null,
+      "Unnamed: 18": "Suspended",
+      "Unnamed: 19": "04.12.2026",
       "_sheet": "Membersv1.1 ENG"
     },
     {
@@ -9638,6 +9707,29 @@
     {
       "Shortcuts": 50,
       "Unnamed: 1": "AK",
+      "Unnamed: 2": "PARİBU YATIRIM MENKUL DEĞERLER A.Ş.",
+      "Unnamed: 3": "Huzur Mah. Maslak Ayazağa Cad. Uniq İstanbul Sitesi No:4B-28 Sarıyer / İSTANBUL",
+      "Unnamed: 4": "850-303 60 00",
+      "Unnamed: 5": null,
+      "Unnamed: 6": "www.paribu.com",
+      "Unnamed: 7": "Broadly authorized",
+      "Unnamed: 8": null,
+      "Unnamed: 9": "*",
+      "Unnamed: 10": "*",
+      "Unnamed: 11": "*",
+      "Unnamed: 12": null,
+      "Unnamed: 13": null,
+      "Unnamed: 14": null,
+      "Unnamed: 15": null,
+      "Unnamed: 16": "*",
+      "Unnamed: 17": null,
+      "Unnamed: 18": "Active",
+      "Unnamed: 19": null,
+      "_sheet": "Membersv1.1 ENG"
+    },
+    {
+      "Shortcuts": 51,
+      "Unnamed: 1": "AK",
       "Unnamed: 2": "PAY MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Vefa Bayırı Sokak İş Bankası Blk. C Blok D:4 Esentepe / İSTANBUL",
       "Unnamed: 4": "212-275 17 08",
@@ -9659,7 +9751,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 51,
+      "Shortcuts": 52,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "PHİLLİPCAPİTAL MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Harman 1 Sok. No:7-9 Nida Kule Levent İş Merkezi K:3 ve K:12 34394 Şişli / İSTANBUL",
@@ -9682,7 +9774,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 52,
+      "Shortcuts": 53,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "PİRAMİT MENKUL KIYMETLER A.Ş.",
       "Unnamed: 3": "Gümüşsuyu Mah. İnönü Cad.No:53 Işık Apt.Kat:5 D:9-10 Beyoğlu-Taksim / İSTANBUL",
@@ -9705,7 +9797,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 53,
+      "Shortcuts": 54,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "PRİM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Levent Cad. No:3 1. Levent / İSTANBUL",
@@ -9728,7 +9820,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 54,
+      "Shortcuts": 55,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "PUSULA YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Kısıklı Mah. Seher Yeli Sok. Dış Kapı No:4 İç Kapı No:2 Üsküdar / İSTANBUL",
@@ -9751,7 +9843,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 55,
+      "Shortcuts": 56,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "QNB YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Kristal Kule Binası No:215 Kat:6-7 34394 Şişli / İSTANBUL",
@@ -9774,7 +9866,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 56,
+      "Shortcuts": 57,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "STRATEJİ MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Maya Akar Center No:100-102 Kat:26  Şişli / İSTANBUL",
@@ -9797,7 +9889,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 57,
+      "Shortcuts": 58,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No:171 Metrocity Binası A Blok K:4-5 34330 Levent / İSTANBUL",
@@ -9820,7 +9912,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 58,
+      "Shortcuts": 59,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Nispetiye Cad. Akmerkez B-3 Blok K:9 Etiler / İSTANBUL",
@@ -9843,7 +9935,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 59,
+      "Shortcuts": 60,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "TEB YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "TEB Kampüs D Blok Saray Mah. Sokullu Cad. No:7B 34768 Ümraniye / İSTANBUL",
@@ -9866,7 +9958,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 60,
+      "Shortcuts": 61,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "TFG İSTANBUL MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Reşitpaşa Mah. Eski Büyükdere Cad. No: 2/4 34398 Sarıyer / İSTANBUL",
@@ -9884,12 +9976,12 @@
       "Unnamed: 15": null,
       "Unnamed: 16": null,
       "Unnamed: 17": null,
-      "Unnamed: 18": "Active",
-      "Unnamed: 19": null,
+      "Unnamed: 18": "Suspended",
+      "Unnamed: 19": "08.12.2026",
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 61,
+      "Shortcuts": 62,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "TRIVE YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Maslak Mah. Maslak Meydan Sok. Beybi Giz Plaza A Blok No:1 İç Kapı No:55 Sarıyer / İSTANBUL",
@@ -9912,7 +10004,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 62,
+      "Shortcuts": 63,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "TURKİSH MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Halaskargazi Mah. Valikonağı Cad. No:1/A 34371 Şişli / İSTANBUL",
@@ -9935,7 +10027,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 63,
+      "Shortcuts": 64,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "ÜNLÜ MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Ahi Evran Cad. Polaris Plaza B Blok K:1 No:1 Maslak / İSTANBUL",
@@ -9958,7 +10050,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 64,
+      "Shortcuts": 65,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Ebulula Cad. Park Maya Sitesi F2 A Blok Levent / İSTANBUL",
@@ -9981,7 +10073,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 65,
+      "Shortcuts": 66,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "VENBEY YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Maya Akar Center No:102 Kat:12/49 34394 Şişli / İSTANBUL",
@@ -10004,7 +10096,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 66,
+      "Shortcuts": 67,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "YAPI KREDİ YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Levent Mah. Cömert Sk. No:1A A Blok, D:21-22-23-24-25-27 Beşiktaş / İSTANBUL",
@@ -10027,7 +10119,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 67,
+      "Shortcuts": 68,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "YATIRIM FİNANSMAN MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Ömer Avni Mah. Meclis Mebusan Cad. No:81 Kat:1 34427 Fındıklı Beyoğlu / İSTANBUL",
@@ -10050,7 +10142,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 68,
+      "Shortcuts": 69,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "ZİRAAT YATIRIM MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. B Blok No:44B İç kapı No:15 34760 Ümraniye / İSTANBUL",
@@ -10119,7 +10211,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 69,
+      "Shortcuts": 70,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "J.P. MORGAN MENKUL DEĞERLER A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Kanyon Apt. No: 185/8 34394 Şişli / İSTANBUL",
@@ -10142,7 +10234,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 70,
+      "Shortcuts": 71,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "K MENKUL KIYMETLER A.Ş.",
       "Unnamed: 3": "Haseki Sultan Mah. Turgut Özal Millet Cad. No:21/1 D:10 Fatih / İSTANBUL",
@@ -10165,7 +10257,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 71,
+      "Shortcuts": 72,
       "Unnamed: 1": "AK",
       "Unnamed: 2": "RAYMOND JAMES YATIRIM MENKUL KIYMETLER A.Ş.",
       "Unnamed: 3": "Regus İstanbul Beybi Giz Plaza Ayazağa Mah. Meydan Sok. No:1 K:27 D:2701 Maslak 34398 Şişli / İSTANBUL",
@@ -10280,7 +10372,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 72,
+      "Shortcuts": 73,
       "Unnamed: 1": "B",
       "Unnamed: 2": "AKBANK T.A.Ş.",
       "Unnamed: 3": "Sabancı Center 4. Levent Beşiktaş / İSTANBUL",
@@ -10303,7 +10395,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 73,
+      "Shortcuts": 74,
       "Unnamed: 1": "B",
       "Unnamed: 2": "AKTİF YATIRIM BANKASI A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Kore Şehitleri Cad. Aktif Bank Genel Müdürlük Apt. No. 8/1 34394 Şişli / İSTANBUL",
@@ -10326,7 +10418,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 74,
+      "Shortcuts": 75,
       "Unnamed: 1": "B",
       "Unnamed: 2": "ALBARAKA TÜRK KATILIM BANKASI A.Ş.",
       "Unnamed: 3": "Saray Mahallesi Dr. Adnan Büyükdeniz Caddesi No:6 (Bereket Camii Karşısı) 34768 Ümraniye / İSTANBUL",
@@ -10349,7 +10441,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 75,
+      "Shortcuts": 76,
       "Unnamed: 1": "B",
       "Unnamed: 2": "ALTERNATİFBANK A.Ş.",
       "Unnamed: 3": "Ayazağa Mah. Azerbaycan Cad. 2D Blok No: 3M/1 34485 Sarıyer / İSTANBUL",
@@ -10372,7 +10464,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 76,
+      "Shortcuts": 77,
       "Unnamed: 1": "B",
       "Unnamed: 2": "ANADOLUBANK A.Ş.",
       "Unnamed: 3": "Saray Mahallesi Toya Sokak No:3 Ümraniye / İSTANBUL",
@@ -10395,7 +10487,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 77,
+      "Shortcuts": 78,
       "Unnamed: 1": "B",
       "Unnamed: 2": "AYTEMİZ YATIRIM BANKASI A.Ş.",
       "Unnamed: 3": "Yamanevler Mah. Ahmet Tevfik İleri Cad. No:22-26A 34768 Ümraniye / İSTANBUL",
@@ -10418,7 +10510,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 78,
+      "Shortcuts": 79,
       "Unnamed: 1": "B",
       "Unnamed: 2": "BANK OF AMERICA YATIRIM BANK A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No:185 Kanyon Ofis Kat:11 34394 Levent / İSTANBUL",
@@ -10441,7 +10533,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 79,
+      "Shortcuts": 80,
       "Unnamed: 1": "B",
       "Unnamed: 2": "BANKPOZİTİF KREDİ VE KALKINMA BANKASI A.Ş.",
       "Unnamed: 3": "Kuştepe Mah. Mecidiyeköy Yolu Cad. V Plaza No.14 İç Kapı No:7 34805 Şişli / İSTANBUL",
@@ -10464,7 +10556,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 80,
+      "Shortcuts": 81,
       "Unnamed: 1": "B",
       "Unnamed: 2": "BURGAN BANK A.Ş.",
       "Unnamed: 3": "Maslak Mah. Eski Büyükdere Cad. No:13 34485 Sarıyer / İSTANBUL",
@@ -10487,7 +10579,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 81,
+      "Shortcuts": 82,
       "Unnamed: 1": "B",
       "Unnamed: 2": "CITIBANK A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Tekfen Tower No:209 Kat:3 4. Levent 34394 Şişli / İSTANBUL",
@@ -10510,7 +10602,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 82,
+      "Shortcuts": 83,
       "Unnamed: 1": "B",
       "Unnamed: 2": "D YATIRIM BANKASI A.Ş.",
       "Unnamed: 3": "Kuştepe Mah. Mecidiyeköy Yolu Caddesi Trump Tower Apt No:12/32 34387 Şişli / İstanbul",
@@ -10533,7 +10625,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 83,
+      "Shortcuts": 84,
       "Unnamed: 1": "B",
       "Unnamed: 2": "DENİZBANK A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No:106 Esentepe Şişli / İSTANBUL",
@@ -10556,7 +10648,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 84,
+      "Shortcuts": 85,
       "Unnamed: 1": "B",
       "Unnamed: 2": "DESTEK YATIRIM BANKASI A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Ferko Signature No:175 Kat:26 34394 Şişli / İSTANBUL",
@@ -10579,7 +10671,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 85,
+      "Shortcuts": 86,
       "Unnamed: 1": "B",
       "Unnamed: 2": "DEUTSCHE BANK A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Ferko Signature No:175 34394 Şişli / İSTANBUL",
@@ -10602,7 +10694,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 86,
+      "Shortcuts": 87,
       "Unnamed: 1": "B",
       "Unnamed: 2": "DİLER YATIRIM BANKASI A.Ş.",
       "Unnamed: 3": "Eski Büyükdere Cad. No:1 Maslak No/1 Plaza Kat:3 34485 Maslak / İSTANBUL",
@@ -10625,7 +10717,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 87,
+      "Shortcuts": 88,
       "Unnamed: 1": "B",
       "Unnamed: 2": "DÜNYA KATILIM BANKASI A.Ş.",
       "Unnamed: 3": "Yamanevler Mahallesi Ahmet Tevfik İleri Caddesi No:22-26 İç Kapı No:61 Ümraniye / İSTANBUL",
@@ -10648,7 +10740,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 88,
+      "Shortcuts": 89,
       "Unnamed: 1": "B",
       "Unnamed: 2": "ENPARA BANK A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Kristal Kule Batı B Blok No: 215 Şişli / İSTANBUL",
@@ -10671,7 +10763,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 89,
+      "Shortcuts": 90,
       "Unnamed: 1": "B",
       "Unnamed: 2": "FİBABANKA A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. No:129 34394 Şişli / İSTANBUL",
@@ -10694,7 +10786,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 90,
+      "Shortcuts": 91,
       "Unnamed: 1": "B",
       "Unnamed: 2": "FREEDOM BANK A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Ali Kaya Sok. Pol Center A Blok No:1A/53 Şişli / İSTANBUL",
@@ -10704,29 +10796,6 @@
       "Unnamed: 7": null,
       "Unnamed: 8": null,
       "Unnamed: 9": "*",
-      "Unnamed: 10": "*",
-      "Unnamed: 11": "*",
-      "Unnamed: 12": null,
-      "Unnamed: 13": null,
-      "Unnamed: 14": null,
-      "Unnamed: 15": null,
-      "Unnamed: 16": "*",
-      "Unnamed: 17": null,
-      "Unnamed: 18": "Active",
-      "Unnamed: 19": null,
-      "_sheet": "Membersv1.1 ENG"
-    },
-    {
-      "Shortcuts": 91,
-      "Unnamed: 1": "B",
-      "Unnamed: 2": "GOLDEN GLOBAL YATIRIM BANKASI A.Ş.",
-      "Unnamed: 3": "Esentepe Mh. Büyükdere Cd. No:127 B/17 Şişli / İSTANBUL",
-      "Unnamed: 4": "212-215 26 41",
-      "Unnamed: 5": "212-215 26 44",
-      "Unnamed: 6": "www.goldenglobalbank.com.tr",
-      "Unnamed: 7": null,
-      "Unnamed: 8": null,
-      "Unnamed: 9": null,
       "Unnamed: 10": "*",
       "Unnamed: 11": "*",
       "Unnamed: 12": null,
@@ -12145,6 +12214,29 @@
     {
       "Shortcuts": 150,
       "Unnamed: 1": "GYO",
+      "Unnamed: 2": "BAKIRCI GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "Unnamed: 3": "Göztepe Mah. İstoç 3. Cadde E Plaza No:7 İç Kapı No:11 Bağcılar / İSTANBUL",
+      "Unnamed: 4": "212-417 71 72",
+      "Unnamed: 5": null,
+      "Unnamed: 6": "www.bakircigyo.com.tr",
+      "Unnamed: 7": null,
+      "Unnamed: 8": null,
+      "Unnamed: 9": null,
+      "Unnamed: 10": null,
+      "Unnamed: 11": null,
+      "Unnamed: 12": null,
+      "Unnamed: 13": null,
+      "Unnamed: 14": null,
+      "Unnamed: 15": null,
+      "Unnamed: 16": null,
+      "Unnamed: 17": "*",
+      "Unnamed: 18": null,
+      "Unnamed: 19": null,
+      "_sheet": "Membersv1.1 ENG"
+    },
+    {
+      "Shortcuts": 151,
+      "Unnamed: 1": "GYO",
       "Unnamed: 2": "BAŞKENT DOĞALGAZ DAĞITIM GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kızılırmak Mah. Ufuk Üni. Cad. No:13/A-B Çukurambar / ANKARA",
       "Unnamed: 4": "312-584 04 29",
@@ -12166,7 +12258,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 151,
+      "Shortcuts": 152,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "BATI EGE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kayalar Mah. 6030 Sokak Sinpaş AquaCity F1 Blok No:3/13 İç Kapı No:19 Merkezefendi / DENİZLİ",
@@ -12189,7 +12281,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 152,
+      "Shortcuts": 153,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "DENİZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Büyükdere Caddesi No:141 Kat:22 Esentepe Şişli / İSTANBUL",
@@ -12212,7 +12304,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 153,
+      "Shortcuts": 154,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Doğuş Center Maslak, Maslak Mah. Ahi Evran Cad. No:4/7 34398 Maslak Şişli / İSTANBUL",
@@ -12235,7 +12327,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 154,
+      "Shortcuts": 155,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "EGEYAPI AVRUPA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Altunizade Mah. İnci Çıkmazı No:3 Kat:1 D:8 Altunizade Üsküdar / İSTANBUL",
@@ -12258,7 +12350,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 155,
+      "Shortcuts": 156,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Mor Sümbül Sok. No:7/2 B Plaza Batı Ataşehir / İSTANBUL ",
@@ -12281,7 +12373,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 156,
+      "Shortcuts": 157,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Necip Fazıl Mah. Hamza Yerlikaya Bulvarı No:10 Ümraniye / İSTANBUL",
@@ -12304,7 +12396,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 157,
+      "Shortcuts": 158,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "FUZUL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "İkitelli OSB Mah. Süleyman Demirel Bulvarı Demirciler San. Sitesi No: 4/1B Başakşehir / İSTANBUL",
@@ -12327,7 +12419,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 158,
+      "Shortcuts": 159,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "HALK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. İstanbul Finans Merkezi Halk Ofis Kuleleri B Blok No:28 İç Kapı No:51 Ümraniye / İSTANBUL",
@@ -12350,7 +12442,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 159,
+      "Shortcuts": 160,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kısıklı Mah. Hanım Seti Sok No:38 Üskdar / İSTANBUL",
@@ -12373,7 +12465,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 160,
+      "Shortcuts": 161,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "İŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "İş Kuleleri Kule 2 Kat:10-11 34330 Levent Beşiktaş / İSTANBUL",
@@ -12396,7 +12488,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 161,
+      "Shortcuts": 162,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Dikilitaş Mah. Yenidoğan Sok. Sinpaş Plaza No:36/1 34394 Beşiktaş / İSTANBUL",
@@ -12419,7 +12511,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 162,
+      "Shortcuts": 163,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Eski Büyükdere Cad. Emniyet Evleri Mah. No:1/1 Kat:7 34415 Kağıthane / İSTANBUL",
@@ -12442,7 +12534,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 163,
+      "Shortcuts": 164,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Levent Mah. Cömert Sok. Yapı Kredi Plaza Sitesi B Blok No:1B İç Kapı No:26 Beşiktaş / İSTANBUL",
@@ -12465,7 +12557,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 164,
+      "Shortcuts": 165,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "KÖRFEZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Büyükdere Cadddesi No:129/1 34394 Esentepe Şişli / İSTANBUL",
@@ -12488,7 +12580,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 165,
+      "Shortcuts": 166,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "KUZUGRUP GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Yenibosna Merkez Mah. 1. Asena Sok. No:25 Kuzu34 Plaza 34197 Bahçelievler / İSTANBUL",
@@ -12511,7 +12603,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 166,
+      "Shortcuts": 167,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "EGS Business Park Yeşilköy Dünya Ticaret Merkezi 34149 Bakırköy / İSTANBUL",
@@ -12534,7 +12626,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 167,
+      "Shortcuts": 168,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "MARTI GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "İnönü Cad. Dersan Han No.46/3 Gümüşsuyu Beyoğlu / İSTANBUL",
@@ -12557,7 +12649,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 168,
+      "Shortcuts": 169,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "İçerenköy Mah. Umut Sok. Quick Tower No:10-12 İç Kapı No:41 Ataşehir / İSTANBUL",
@@ -12580,7 +12672,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 169,
+      "Shortcuts": 170,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "MİSTRAL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Çınarlı Mah. Ankara Asfaltı Cad. No:15 / 202 Konak / İZMİR",
@@ -12603,7 +12695,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 170,
+      "Shortcuts": 171,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "NUROL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Maslak Mah. Büyükdere Cad. Nurol Plaza Sitesi No:255 İç Kapı No:103 34450 Sarıyer / İSTANBUL",
@@ -12626,7 +12718,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 171,
+      "Shortcuts": 172,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "ÖZAK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kazlıçeşme Mah. Kennedy Caddesi No:52 C/5 34020 Büyükyalı / İSTANBUL",
@@ -12649,7 +12741,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 172,
+      "Shortcuts": 173,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "ÖZDERİCİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Büyükdere Caddesi Yapı Kredi Plaza C Blok Kat:9 34330 Levent Beşiktaş / İSTANBUL",
@@ -12672,7 +12764,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 173,
+      "Shortcuts": 174,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "PANORA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Oran Mahallesi Kudüs Caddesi No:3/318 Çankaya / ANKARA",
@@ -12695,7 +12787,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 174,
+      "Shortcuts": 175,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "PASİFİK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kızılırmak Mah. Dumlupınar Bulvarı (Eskişehir Yolu) No:3 Next Level A Blok 1. Kat No:1 Söğütözü Çankaya / ANKARA",
@@ -12718,7 +12810,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 175,
+      "Shortcuts": 176,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "PEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Cumhuriyet Mah. Silahşör Cad. Yeniyol Sk. No:8/2-3 Bomonti Business Center Şişli / İSTANBUL",
@@ -12741,7 +12833,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 176,
+      "Shortcuts": 177,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "REYSAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Küçük Çamlıca Mahallesi Erkan Ocaklı Sok. No:11 Üsküdar / İSTANBUL",
@@ -12764,7 +12856,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 177,
+      "Shortcuts": 178,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "SAVUR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Hobyar Mah. Aşir Efendi Cad. İmar Han No:15/4 Fatih / İSTANBUL",
@@ -12787,7 +12879,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 178,
+      "Shortcuts": 179,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "SERVET GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Defterdar Mh. Otakçılar Cd. No:78 Flatofis İş Merkezi İç Kapı No:51 34050 Eyüpsultan / İSTANBUL",
@@ -12810,7 +12902,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 179,
+      "Shortcuts": 180,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "SİNPAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Sinpaş Plaza, Dikilitaş Mahallesi, Yenidoğan Sok. No.36 34349 Balmumcu Beşiktaş / İSTANBUL",
@@ -12833,7 +12925,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 180,
+      "Shortcuts": 181,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "SUR TATİL EVLERİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Burhaniye Mah. Burhaniye Abdullahağa Cad. Suryapı Blok No:21 İç Kapı No:1 Üsküdar / İSTANBUL",
@@ -12856,7 +12948,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 181,
+      "Shortcuts": 182,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "ŞEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Metrocity No:171A İç Kapı No:176 Şişli / İSTANBUL",
@@ -12879,7 +12971,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 182,
+      "Shortcuts": 183,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "TORUNLAR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Rüzgarlıbahçe Mahallesi Özalp Çıkmazı No:4 34805 Beykoz / İSTANBUL",
@@ -12902,7 +12994,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 183,
+      "Shortcuts": 184,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "TREND GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Gürsel Mah. İmrahor Cad. Kağıthane Polat Ofis No:23 A Blok Kat:4 34400 Kağıthane / İSTANBUL",
@@ -12925,7 +13017,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 184,
+      "Shortcuts": 185,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "TSKB GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Ömer Avni Mah.Karun Çıkmazı Sok. No:2 34427 Fındıklı Beyoğlu / İSTANBUL",
@@ -12948,7 +13040,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 185,
+      "Shortcuts": 186,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "VAKIF GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Şerifali Mah. Bayraktar Bulvarı Nutuk Sok. No:4 Ümraniye / İSTANBUL",
@@ -12971,7 +13063,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 186,
+      "Shortcuts": 187,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "VERA KONSEPT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kızılırmak Mah. Dumlupınar Bulvarı A No: 9A İç Kapı No:460 Çankaya / ANKARA",
@@ -12994,7 +13086,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 187,
+      "Shortcuts": 188,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "YENİ GİMAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Mevlana Bulvarı Ankamall AVM Kat:3 No:2/A Kapı No:3002 Akköprü 06330 Yenimahalle / ANKARA ",
@@ -13017,7 +13109,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 188,
+      "Shortcuts": 189,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "YEŞİL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Yılanlı Ayazma Yolu No:15 Yeşil Plaza K:18 34020 Cevizlibağ / İSTANBUL",
@@ -13040,7 +13132,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 189,
+      "Shortcuts": 190,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "Z GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Kızılırmak Mah. 1443 Cad. No:25 B D:210 Çankaya/ ANKARA",
@@ -13063,7 +13155,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 190,
+      "Shortcuts": 191,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "ZERAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Küçükbakkalköy Mah. Şenlik Sok. No:3/1 Ataşehir / İSTANBUL",
@@ -13086,7 +13178,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 191,
+      "Shortcuts": 192,
       "Unnamed: 1": "GYO",
       "Unnamed: 2": "ZİRAAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. B Blok No:44/B İç Kapı No:12 Ümraniye / İSTANBUL",
@@ -13109,7 +13201,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 192,
+      "Shortcuts": 193,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "ATLAS MENKUL KIYMETLER YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Metrocity A Blok No:171 K:17 34330 1. Levent Şişli / İSTANBUL",
@@ -13132,7 +13224,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 193,
+      "Shortcuts": 194,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Ceyhun Atıf Kansu Caddesi No:66 Kat:2 Balgat / ANKARA",
@@ -13155,7 +13247,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 194,
+      "Shortcuts": 195,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "EURO KAPİTAL YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Ceyhun Atıf Kansu Caddesi No:66 Kat:2 Balgat / ANKARA",
@@ -13178,7 +13270,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 195,
+      "Shortcuts": 196,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "EURO TREND YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Ceyhun Atıf Kansu Caddesi No:66 Kat:2 Balgat / ANKARA",
@@ -13201,7 +13293,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 196,
+      "Shortcuts": 197,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "GARANTİ YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Maslak Mah. Atatürk Oto Sanayi 55. Sokak 42 Maslak No:2 A Blok D:270 34485  Sarıyer / İSTANBUL",
@@ -13224,7 +13316,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 197,
+      "Shortcuts": 198,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "İŞ YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "İş Kuleleri Kule-1 Kat:5 Levent Şişli / İSTANBUL",
@@ -13247,7 +13339,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 198,
+      "Shortcuts": 199,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "METRO YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No:171 Metrocity A Blok Kat:17 1. Levent / İSTANBUL",
@@ -13270,7 +13362,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 199,
+      "Shortcuts": 200,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "OYAK YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "Ayazağa Mah. Kemerburgaz Cad. Vadi İstanbul Park Sitesi 7B Blok Apt. No:7C/86 Merkez Sarıyer / İSTANBUL",
@@ -13293,7 +13385,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 200,
+      "Shortcuts": 201,
       "Unnamed: 1": "MKYO",
       "Unnamed: 2": "VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
       "Unnamed: 3": "İnkılap Mah. Dr. Adnan Büyükdeniz Cad. No:7A İç Kapı No:21 Ümraniye / İSTANBUL ",
@@ -13385,7 +13477,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 201,
+      "Shortcuts": 202,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "24 GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ziya Gökalp Mah. Süleyman Demirel Bulvarı Mall of İstanbul Ofis Bloğu K:13 D:108 Başakşehir / İSTANBUL",
@@ -13408,7 +13500,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 202,
+      "Shortcuts": 203,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "A1 CAPİTAL PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Levent Plaza No:173 İç Kapı No:16 Şişli / İSTANBUL",
@@ -13431,7 +13523,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 203,
+      "Shortcuts": 204,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AHLATCI PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Merkez Mah. Meserburnu Cad. No:25 İç Kapı No:1 Sarıyer / İSTANBUL",
@@ -13454,7 +13546,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 204,
+      "Shortcuts": 205,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AK PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Konaklar Mah. Selvili Sok. Sabancı Center Kule 2 Kat:12 34330 4.Levent Beşiktaş / İSTANBUL",
@@ -13477,7 +13569,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 205,
+      "Shortcuts": 206,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AKASYA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mah. Cömert Sok. Yapı Kredi Plaza Sitesi B Blok No:1B İç Kapı No:29 Beşiktaş / İSTANBUL",
@@ -13500,7 +13592,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 206,
+      "Shortcuts": 207,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AKFEN GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Koza Sok. No:22/1 06700 Gaziosmanpaşa / ANKARA",
@@ -13523,7 +13615,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 207,
+      "Shortcuts": 208,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AKTİF PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Kore Şehitleri Cad. No:8/1 Kat:5 Esentepe 34394 Şişli / İSTANBUL",
@@ -13546,7 +13638,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 208,
+      "Shortcuts": 209,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ALBARAKA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Saray Mahallesi Dr. Adnan Büyükdeniz Caddesi No:6 Kat:10 34768 Ümraniye / İSTANBUL",
@@ -13569,7 +13661,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 209,
+      "Shortcuts": 210,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ALKİMA GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mahallesi Cömert Sok. Yapıkredi Plaza B Blok No:1/B-30 Beşiktaş / İSTANBUL",
@@ -13592,7 +13684,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 210,
+      "Shortcuts": 211,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ALLBATROSS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Mansuroğlu Mah. Ankara Cad. No:81 İç Kapı No:021 Bayraklı / İZMİR",
@@ -13615,7 +13707,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 211,
+      "Shortcuts": 212,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ANATOLIA GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Maslak Mah. Taşyoncası Sok. Maslak 1453 Sitesi T4 Blok No:1U İç Kapı No:B224 34398 Sarıyer / İSTANBUL",
@@ -13638,7 +13730,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 212,
+      "Shortcuts": 213,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ARGEUS GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Halk Cad. Zecorner Plaza No:1 İç Kapı No:3 34746 Ataşehir / İSTANBUL",
@@ -13661,7 +13753,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 213,
+      "Shortcuts": 214,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ARZ GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Başak Cengiz Sok. Varyap Meridien Sitesi V6 Blok No: 1F Ataşehir / İSTANBUL",
@@ -13684,7 +13776,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 214,
+      "Shortcuts": 215,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ASREM GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Orta Mah. Ordu Sok. A Blok No: 23A İç Kapı No:48 Kartal / İSTANBUL",
@@ -13707,7 +13799,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 215,
+      "Shortcuts": 216,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ASTRA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Astoria Kuleleri No:127 A Blok Kat:11 34394 Esentepe Şişli / İSTANBUL",
@@ -13730,7 +13822,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 216,
+      "Shortcuts": 217,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ATA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Emirhan Cad. No:109 K:11 Atakule 34349 Beşiktaş / İSTANBUL",
@@ -13753,7 +13845,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 217,
+      "Shortcuts": 218,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ATLAS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Haberler Sok. Aynus Holding Blok No:10 İç Kapı No:3 Şişli / İSTANBUL",
@@ -13776,7 +13868,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 218,
+      "Shortcuts": 219,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AURA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Levent Loft Binası No:201 Kat:8 Daire:130 34394 Levent / İSTANBUL",
@@ -13799,7 +13891,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 219,
+      "Shortcuts": 220,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "AZİMUT PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Kempinski Residences Astoria B Kule No:127 Kat:9 No:29-30-31-32 Esentepe Şişli / İSTANBUL",
@@ -13822,7 +13914,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 220,
+      "Shortcuts": 221,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "BEYLERBEYİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Saray Mah. Dr. Adnan Büyükdeniz Cad. Cessas Plaza No:4/2 34768 Ümraniye / İSTANBUL",
@@ -13845,7 +13937,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 221,
+      "Shortcuts": 222,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "BTCTURK PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Kültür Mah. Nisbetiye Cad. Akmerkez B3 Blok No:56 İç Kapı No:23 Beşiktaş / İSTANBUL",
@@ -13868,7 +13960,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 222,
+      "Shortcuts": 223,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "BULLS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No 173 1. Levent Plaza B Blok Kat:4 Levent Şişli / İSTANBUL",
@@ -13891,7 +13983,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 223,
+      "Shortcuts": 224,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "BÜYÜKDEMİR PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Hocapaşa Mah. Dervişler Sok. Ahmet Büyükdemir İş Merkezi No:4A Sirkeci Fatih / İSTANBUL",
@@ -13914,7 +14006,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 224,
+      "Shortcuts": 225,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "BV PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Finanskent Mah.Finans Cad. Sarphan Finans Park Sitesi B Blok No:5BA Ümraniye /İSTANBUL",
@@ -13937,7 +14029,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 225,
+      "Shortcuts": 226,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "DENİZ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Şemsir İş Merkezi No : 108 / B Kat:8 34394 Esentepe / İSTANBUL",
@@ -13960,7 +14052,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 226,
+      "Shortcuts": 227,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "DESTEK PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Tekfen Tower No:209 İç Kapı No:26 Şişli / İSTANBUL",
@@ -13983,7 +14075,30 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 227,
+      "Shortcuts": 228,
+      "Unnamed: 1": "PYŞ",
+      "Unnamed: 2": "DK PORTFÖY YÖNETİMİ A.Ş.",
+      "Unnamed: 3": "Yamanevler Mah. Ahmet Tevfik İleri Cad. 4B Plaza No:22-26 İç Kapı No:63 34768 Ümraniye / İSTANBUL",
+      "Unnamed: 4": "212-444 31 66",
+      "Unnamed: 5": null,
+      "Unnamed: 6": "www.dkportfoy.com.tr",
+      "Unnamed: 7": null,
+      "Unnamed: 8": null,
+      "Unnamed: 9": "*",
+      "Unnamed: 10": "*",
+      "Unnamed: 11": null,
+      "Unnamed: 12": null,
+      "Unnamed: 13": null,
+      "Unnamed: 14": null,
+      "Unnamed: 15": null,
+      "Unnamed: 16": null,
+      "Unnamed: 17": null,
+      "Unnamed: 18": null,
+      "Unnamed: 19": null,
+      "_sheet": "Membersv1.1 ENG"
+    },
+    {
+      "Shortcuts": 229,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ED CAPİTAL PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Muhsin Yazıcıoğlu Cad. No:61/223 Çankaya / ANKARA",
@@ -14006,7 +14121,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 228,
+      "Shortcuts": 230,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "EMAA BLUE PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Ferko Signature No:175/8 Şişli / İSTANBUL",
@@ -14029,7 +14144,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 229,
+      "Shortcuts": 231,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "EMLAK KATILIM PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Begonya Sok. Nida Kule Ataşehir Kuzey Bina No:3 İç Kapı No:170 Ataşehir / İSTANBUL ",
@@ -14052,7 +14167,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 230,
+      "Shortcuts": 232,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ERA CAPİTAL GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Yeşilköy Mah. Atatürk Cad. Dünya Ticaret Merkezi No:10/1 İç Kapı No:267 Bakırköy / İSTANBUL",
@@ -14075,7 +14190,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 231,
+      "Shortcuts": 233,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ESAS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esas Plaza Rüzgarlıbahçe Mah. Çam Pınarı Sok. No:8 34805 Kavacık Beykoz / İSTANBUL",
@@ -14098,7 +14213,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 232,
+      "Shortcuts": 234,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "FİBA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Fatih Sultan Mehmet Mah. Balkan Cad. No: 47 İç Kapı:6 Casper Plaza 34770 Ümraniye / İSTANBUL",
@@ -14121,7 +14236,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 233,
+      "Shortcuts": 235,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "FONMAP PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ayazağa Mah. Mimar Sinan Sk. Seba Office No:21D İç Kapı No:70 Sarıyer / İSTANBUL",
@@ -14144,7 +14259,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 234,
+      "Shortcuts": 236,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "FT GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Merkez Mah. Akar Caddesi İ Tower Bomonti No:3/90 Şişli / İSTANBUL",
@@ -14167,7 +14282,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 235,
+      "Shortcuts": 237,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "GARANTİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Nisbetiye Mahallesi Barbaros Bulvarı Çiftçi Towers Kule:1 Kat:4 No:96/253 34340 Beşiktaş / İSTANBUL",
@@ -14190,7 +14305,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 236,
+      "Shortcuts": 238,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "GLOBAL MD PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Ihlamur Bul. No:3 İç Kapı No:89 Ataşehir / İSTANBUL",
@@ -14213,10 +14328,10 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 237,
+      "Shortcuts": 239,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "GOLDEN GLOBAL PORTFÖY YÖNETİMİ A.Ş.",
-      "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. No:127 A Blok Kat:7 D:21 Şişli / İSTANBUL",
+      "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Astoria No:127B İç Kapı No:73 Şişli / İSTANBUL",
       "Unnamed: 4": "212-215 26 30",
       "Unnamed: 5": "212-215 26 09",
       "Unnamed: 6": "www.goldenglobalportfoy.com.tr",
@@ -14236,7 +14351,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 238,
+      "Shortcuts": 240,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "HAN VARLIK GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. Sarphan Finanspark A Blok No:272 Kat:10 Ümraniye / İSTANBUL",
@@ -14259,7 +14374,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 239,
+      "Shortcuts": 241,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "HAS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. Müselles Sok. Onur İş Merkezi No:1 İç Kapı No:22 Esentepe Şişli / İSTANBUL",
@@ -14282,7 +14397,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 240,
+      "Shortcuts": 242,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "HEDEF PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Ihlamur Bulvarı No:3 İç Kapı No:217 Ataşehir / İSTANBUL",
@@ -14305,7 +14420,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 241,
+      "Shortcuts": 243,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "HSBC PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. No:128 34394 Şişli / İSTANBUL",
@@ -14328,7 +14443,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 242,
+      "Shortcuts": 244,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ICBC TURKEY PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Abdülhak Hamit Cad. No:25 34437 Beyoğlu / İSTANBUL",
@@ -14351,10 +14466,10 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 243,
+      "Shortcuts": 245,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "INVEO PORTFÖY YÖNETİMİ A.Ş.",
-      "Unnamed: 3": "Altayçeşme Mah. Çamlı Sok. Pasco Plaza No:21 Kat:10 İç Kapı No:39 Maltepe / İSTANBUL",
+      "Unnamed: 3": "Esentepe Mah. Kır Gülü Sok. Metrocity İş Merkezi D Blok No:4 İç Kapı No:29 Şişli / İSTANBUL",
       "Unnamed: 4": "212-987 20 01",
       "Unnamed: 5": "212-987 20 02",
       "Unnamed: 6": "www.inveoportfoy.com",
@@ -14374,7 +14489,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 244,
+      "Shortcuts": 246,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "İDEALİST GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Kısıklı Mah. Hanımseti Sok. Hektaş Plaza No:38A Üsküdar / İSTANBUL",
@@ -14397,7 +14512,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 245,
+      "Shortcuts": 247,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "İNCİR PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Cumhuriyet Mah. Yeni yol 1 Sok. Now Bomonti No:2 İç Kapı No:17 Şişli / İSTANBUL",
@@ -14420,7 +14535,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 246,
+      "Shortcuts": 248,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "İSTANBUL PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Dereboyu Cad. No:78 Kat:4 Toyota Plaza 34347 Ortaköy Beşiktaş / İSTANBUL",
@@ -14443,7 +14558,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 247,
+      "Shortcuts": 249,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "İSRA GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Oruçreis Mah. Tekstilkent Cad. Koza Plaza B Blok Kat:34-35 No:12/A Esenler / İSTANBUL",
@@ -14466,7 +14581,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 248,
+      "Shortcuts": 250,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "İŞ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "İş Kuleleri Kule 1 Kat:7 34330 4. Levent Şişli / İSTANBUL",
@@ -14489,7 +14604,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 249,
+      "Shortcuts": 251,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "KALKINMA GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "İnkılap Mah. Esnaf Cad. A Blok Nisan Plaza No:10 İç Kapı No:8 34768 Ümraniye / İSTANBUL",
@@ -14512,7 +14627,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 250,
+      "Shortcuts": 252,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "KARE PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Altunizade Mah. Kısıklı Cad. Sarkuysan-Ak İş Merkezi No:4/2 İç Kapı No: 10 34662 Üsküdar / İSTANBUL",
@@ -14535,7 +14650,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 251,
+      "Shortcuts": 253,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "KIZILAY GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Küçükbakkalköy Mah. Rüstemağa Sok. İnmak Plaza Blok No:2 İç Kapı No:4 Ataşehir / İSTANBUL",
@@ -14558,7 +14673,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 252,
+      "Shortcuts": 254,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "KİSBU GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mah. Sülün Sok. No:5/1 Beşiktaş / İSTANBUL",
@@ -14581,7 +14696,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 253,
+      "Shortcuts": 255,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "KUVEYT TÜRK PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. Finans Merkezi Sitesi No: 22 İç Kapı No:61 Ümraniye / İSTANBUL",
@@ -14604,7 +14719,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 254,
+      "Shortcuts": 256,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "LETVEN CAPITAL GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Burhaniye Mah. Yunus Emre Sk. A Blok No:2A İç Kapı No:8 Üsküdar / İSTANBUL",
@@ -14627,7 +14742,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 255,
+      "Shortcuts": 257,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "LOGOS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Maslak Mah. Sanatkarlar Sok. Eclipse Maslak Sitesi No:2C D:27 Sarıyer / İSTANBUL",
@@ -14650,7 +14765,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 256,
+      "Shortcuts": 258,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "MARMARA CAPİTAL PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Baltalimanı Mah. Baltalimanı Hisar Cad. No:14 İç Kapı No:3 34470 Sarıyer / İSTANBUL",
@@ -14673,7 +14788,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 257,
+      "Shortcuts": 259,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "MAXİS GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mah. Meltem Sok. No: 10/3 İş Kuleleri Kule 2 Kat:2 34330 Beşiktaş / İSTANBUL",
@@ -14696,7 +14811,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 258,
+      "Shortcuts": 260,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "MEKSA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Şehit Teğmen Ali Yılmaz Sokak Güven Sazak Plaza No:13 A Blok Kat:4 Kavacık Beykoz / İSTANBUL",
@@ -14719,7 +14834,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 259,
+      "Shortcuts": 261,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "METRO PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No:171 Metrocity A Blok Kat: 17 1. Levent Şişli / İSTANBUL",
@@ -14742,7 +14857,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 260,
+      "Shortcuts": 262,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "MT PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. No:191 K:3 No:5 Apa Giz Plaza 34330 Şişli / İSTANBUL",
@@ -14765,7 +14880,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 261,
+      "Shortcuts": 263,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "NATURA GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Barbaros Mah. Ihlamur Bulvarı No:3 Upphill Towers B Blok İç Kapı No:89 Ataşehir / İSTANBUL",
@@ -14788,7 +14903,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 262,
+      "Shortcuts": 264,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "NEO PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mah. Gonca Sok. Emlak Bankası Pasajı No:22 İç Kapı No:40 Beşiktaş / İSTANBUL",
@@ -14811,7 +14926,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 263,
+      "Shortcuts": 265,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "NET VARLIK GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Altunizade Mah. Tophanelioğlu Cad. No:6/1 İç Kapı No:2 34662 Üsküdar / İSTANBUL",
@@ -14834,7 +14949,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 264,
+      "Shortcuts": 266,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "NUROL PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Maslak Mah. Büyükdere Cad. Nurol Plaza Sitesi No:255 İç Kapı No:1602 34398 Sarıyer / İSTANBUL",
@@ -14857,7 +14972,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 265,
+      "Shortcuts": 267,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "OMURGA GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Merkez Mah. Bağlar Cad. No: 14 Kağıthane Ofispark C/9 34406 Kağıthane / İSTANBUL",
@@ -14880,7 +14995,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 266,
+      "Shortcuts": 268,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ONE PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "İnkılap Mah. Dr. Adnan Büyükdeniz Cad. 2. Blok No:4 İç Kapı No:7 Ümraniye / İSTANBUL",
@@ -14903,7 +15018,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 267,
+      "Shortcuts": 269,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ORAGON GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ziya Gökalp Mah. Süleyman Demirel Bulvarı The Office Blok No:7/E İç Kapı No:171 Başakşehir / İSTANBUL",
@@ -14926,7 +15041,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 268,
+      "Shortcuts": 270,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "OSMANLI PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Maslak Mah. Büyükdere Cad. Nurol Plaza No:255 İç Kapı No:1202 34398 Sarıyer / İSTANBUL",
@@ -14949,7 +15064,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 269,
+      "Shortcuts": 271,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "OYAK PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ayazağa Mah. Kemerburgaz Cad. Vadi İstanbul Park Sitesi 7B Blok Apt. No:7C/86 Merkez Sarıyer / İSTANBUL",
@@ -14972,7 +15087,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 270,
+      "Shortcuts": 272,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "PARDUS PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Levent Plaza No:173 İç Kapı No:17 Şişli / İSTANBUL",
@@ -14995,7 +15110,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 271,
+      "Shortcuts": 273,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "PERFORM PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "19 Mayıs Mah. Dr. İsmet Öztürk Sok. Elit Rezidans No:3/63 Şişli /  İSTANBUL",
@@ -15018,7 +15133,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 272,
+      "Shortcuts": 274,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "PHİLLİP PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Harman 1 Sok. Nida Kule Kat:3 Levent Şişli / İSTANBUL ",
@@ -15041,7 +15156,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 273,
+      "Shortcuts": 275,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "PİRAMİT PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ömer Avni Mah. İnönü Cad. Tümşah Han No:36 Kat:6 D:14 Beyoğlu / İSTANBUL",
@@ -15064,7 +15179,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 274,
+      "Shortcuts": 276,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "PRM CAPITAL GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Maslak Mah. AOS 55. Sok. No:2 42 Maslak Multiofis A Blok No:263 (A1113) sarıyer / İSTANBUL",
@@ -15087,7 +15202,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 275,
+      "Shortcuts": 277,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "PUSULA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Kısıklı Mah. Seher Yeli Sok. Termikel No:4 İç Kapı No:4 Üsküdar / İSTANBUL",
@@ -15110,7 +15225,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 276,
+      "Shortcuts": 278,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "QNB PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mahallesi Büyükdere Caddesi Kristal Kule Binası No:215 Kat:6 34394 Şişli / İSTANBUL",
@@ -15133,7 +15248,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 277,
+      "Shortcuts": 279,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "RE-PIE PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Uniq İstanbul, Huzur Mah. Maslak Ayazağa Cad. No: 4/C No:107 34485 Sarıyer / İSTANBUL",
@@ -15156,7 +15271,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 278,
+      "Shortcuts": 280,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ROTA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Esentepe Mah. Büyükdere Cad. Ferko Signature Blok No:175 İç Kapı No:32 Esentepe Şişli / İSTANBUL",
@@ -15179,7 +15294,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 279,
+      "Shortcuts": 281,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "SPARTA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mah. Karanfil Sok. No:3 34330 Beşiktaş / İSTANBUL",
@@ -15202,7 +15317,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 280,
+      "Shortcuts": 282,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "STATECH PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Kültür Mah. Nispetiye Cad. Akmerkez B3 Kule Kat:8 Beşiktaş / İSTANBUL",
@@ -15225,7 +15340,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 281,
+      "Shortcuts": 283,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "STRATEJİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Büyükdere Cad. No:100-102 Maya Akar Center Kat:26 34394 Şişli / İSTANBUL",
@@ -15248,7 +15363,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 282,
+      "Shortcuts": 284,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "TACİRLER PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Akmerkez Nispetiye Caddesi B3 Blok Kat:9 Etiler / İSTANBUL",
@@ -15271,7 +15386,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 283,
+      "Shortcuts": 285,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "TEB PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Gayrettepe Mahallesi Yener Sokak No:1 34353 Beşiktaş / İSTANBUL",
@@ -15294,7 +15409,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 284,
+      "Shortcuts": 286,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "TERA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Maslak Mah. Eski Büyükdere Cad. Kapital Plaza No:17-19 İç Kapı No:6 Sarıyer / İSTANBUL",
@@ -15317,7 +15432,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 285,
+      "Shortcuts": 287,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "TRIVE PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Askerocağı Cad. No:6 Süzer Plaza 02. Kat No:73 Elmadağ Şişli / İSTANBUL",
@@ -15340,7 +15455,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 286,
+      "Shortcuts": 288,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "TUNA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "19 Mayıs Mah. Mercan Sok. No:4 34736 Kadıköy / İSTANBUL",
@@ -15363,7 +15478,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 287,
+      "Shortcuts": 289,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ÜNLÜ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ahi Evran Cad. Polaris Plaza B Blok No:21 K:1 No:1 34398 Maslak / İSTANBUL",
@@ -15386,7 +15501,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 288,
+      "Shortcuts": 290,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "V PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. Fınans Merkezı Sitesi No:30 İç Kapı No:18 Ümraniye/İSTANBUL",
@@ -15409,7 +15524,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 289,
+      "Shortcuts": 291,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "VAKIF KATILIM PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Atatürk Mah. Mektep Sok. No:2 İç Kapı No:5 Ümraniye / İSTANBUL",
@@ -15432,7 +15547,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 290,
+      "Shortcuts": 292,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "VEGA PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Ayazağa Mah. Mimar Sinan Sk. Seba Ofis  No:21D İç Kapı:69 34396 Sarıyer / İSTANBUL",
@@ -15455,7 +15570,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 291,
+      "Shortcuts": 293,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "WAM GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Teşvikiye Mah. Teşvikiye Cad. AVM Blok No:12 İç Kapı No:108 Şişli / İSTANBUL ",
@@ -15478,7 +15593,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 292,
+      "Shortcuts": 294,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "YAPI KREDİ PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Levent Mah. Cömert Sok. No: 1A/28 34330 Beşiktaş / İSTANBUL",
@@ -15501,7 +15616,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 293,
+      "Shortcuts": 295,
       "Unnamed: 1": "PYŞ",
       "Unnamed: 2": "ZİRAAT PORTFÖY YÖNETİMİ A.Ş.",
       "Unnamed: 3": "Finanskent Mah. Finans Cad. B Blok No:44B İç Kapı No:13 Ümraniye / İSTANBUL",
@@ -15593,7 +15708,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 294,
+      "Shortcuts": 296,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "ARDVENTURE KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Söğütözü Mah. Söğütözü Cad. No:2 Koç Kuleleri C Blok 17 Çankaya / ANKARA",
@@ -15616,7 +15731,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 295,
+      "Shortcuts": 297,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "BİRİKİM KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Yeşilköy Atatürk Cad. İDTM İş Blokları A1 Blok Kat No:7 Ofis No:267 34140 Bakırköy / İSTANBUL",
@@ -15639,7 +15754,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 296,
+      "Shortcuts": 298,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "ECOFOLIO KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Burhaniye Mah. Yunus Emre Sok. Litus İstanbul Ofis A Blok No:2/A K:2/9 Üsküdar / İSTANBUL",
@@ -15662,7 +15777,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 297,
+      "Shortcuts": 299,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "FONGOGO KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Cumhuriyet Cad. No:40/3 34367 Elmadağ / İSTANBUL",
@@ -15685,7 +15800,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 298,
+      "Shortcuts": 300,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "FONVENTURE KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Fatih Sultan Mehmet Mah. Şiir Sok. Relux Plaza No:10 K:14 34771 Ümraniye / İSTANBUL",
@@ -15708,7 +15823,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 299,
+      "Shortcuts": 301,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "FORTE KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Mustafa Kemal Mah. 2123.Cadde Cepa Sitesi Alışveriş Merkezi No:2/501 Çankaya / ANKARA",
@@ -15731,7 +15846,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 300,
+      "Shortcuts": 302,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "GİRİŞİM KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Bilişim Vadisi Muallimköy Mah. Deniz Cad.TGB 1.Etap B2 Blok Zemin Kat No:143/5 41400 Gebze / KOCAELİ",
@@ -15754,7 +15869,30 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 301,
+      "Shortcuts": 303,
+      "Unnamed: 1": "KFP",
+      "Unnamed: 2": "GLOBAL KİTLE FONLAMA PLATFORMU A.Ş.",
+      "Unnamed: 3": "Kızılırmak Mah. 1452. Sok. Next Level Loft Ofis No:6/A Çankaya / ANKARA",
+      "Unnamed: 4": "312-504 08 08",
+      "Unnamed: 5": null,
+      "Unnamed: 6": "www.fonbulucu.com",
+      "Unnamed: 7": null,
+      "Unnamed: 8": null,
+      "Unnamed: 9": null,
+      "Unnamed: 10": null,
+      "Unnamed: 11": null,
+      "Unnamed: 12": null,
+      "Unnamed: 13": null,
+      "Unnamed: 14": null,
+      "Unnamed: 15": null,
+      "Unnamed: 16": null,
+      "Unnamed: 17": null,
+      "Unnamed: 18": null,
+      "Unnamed: 19": null,
+      "_sheet": "Membersv1.1 ENG"
+    },
+    {
+      "Shortcuts": 304,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "MAG KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Ahi Evran Cad. 42 Maslak Ofis 3 Kat:1 İç Kapı No:1 34485 Sarıyer / İSTANBUL ",
@@ -15777,7 +15915,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 302,
+      "Shortcuts": 305,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "NAR KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Çifte Havuzlar Mah. Eski Londra Asfaltı Cad. Kuluçka Mrk. A1 Blok No:151/1C İç Kapı No:B35 Esenler / İSTANBUL",
@@ -15800,7 +15938,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 303,
+      "Shortcuts": 306,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "STARTUPCENTRUM KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Beşyol Mah. İnönü Cad. No:38 D Blok İç Kapı No:1 34295 Küçükçekmece / İSTANBUL",
@@ -15823,7 +15961,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 304,
+      "Shortcuts": 307,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "STARTUPFON KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Acıbadem Mah. Çeçen Sok. Akasya Kent Etabı A1 Kule D:95 Üsküdar / İSTANBUL",
@@ -15846,7 +15984,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 305,
+      "Shortcuts": 308,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "TOHUM KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Altunizade Mah. Ord. Prof. Fahrettin Kerim Gökay Cad. No:35/1 Üsküdar / İSTANBUL",
@@ -15869,7 +16007,7 @@
       "_sheet": "Membersv1.1 ENG"
     },
     {
-      "Shortcuts": 306,
+      "Shortcuts": 309,
       "Unnamed: 1": "KFP",
       "Unnamed: 2": "TRİNKFON KİTLE FONLAMA PLATFORMU A.Ş.",
       "Unnamed: 3": "Üniversiteler Mah. 1597. Cad. No:3/127 Bilkent Center Çankaya / ANKARA",
